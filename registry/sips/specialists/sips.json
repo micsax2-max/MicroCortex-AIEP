@@ -1,0 +1,26 @@
+{
+  "description": "Queen-hatched CLI drone for `sips` (6 actions, 1 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "convert to jpeg",
+    "convert to png",
+    "help",
+    "image dimensions",
+    "image info",
+    "resize image",
+    "sips",
+    "sips help",
+    "sips info",
+    "sips jpeg",
+    "sips png",
+    "sips resize",
+    "sips usage",
+    "sips version",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

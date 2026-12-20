@@ -1,0 +1,1200 @@
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+tv playpause	{"action":"playpause","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+playpause in tv	{"action":"playpause","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+tv previous track	{"action":"previous_track","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+previous track in tv	{"action":"previous_track","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+tv stop	{"action":"stop","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+stop in tv	{"action":"stop","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+status in tv	{"action":"status","cmd":"run"}
+tv status	{"action":"status","cmd":"run"}
+is tv running	{"action":"status","cmd":"run"}
+activate in tv	{"action":"activate","cmd":"run"}
+tv activate	{"action":"activate","cmd":"run"}
+open tv	{"action":"activate","cmd":"run"}
+launch tv	{"action":"activate","cmd":"run"}
+activate tv	{"action":"activate","cmd":"run"}
+show tv	{"action":"activate","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+tv open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+open file in tv	{"action":"open_file","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+tv list windows	{"action":"list_windows","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+list windows in tv	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+open windows in tv	{"action":"list_windows","cmd":"run"}
+what is open in tv	{"action":"list_windows","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+tv close	{"action":"close","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+close in tv	{"action":"close","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+tv save	{"action":"save","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+save in tv	{"action":"save","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+tv next track	{"action":"next_track","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+next track in tv	{"action":"next_track","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+tv pause	{"action":"pause","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+pause in tv	{"action":"pause","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}
+tv play	{"action":"play","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+play in tv	{"action":"play","cmd":"run"}

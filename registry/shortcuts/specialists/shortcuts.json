@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Shortcuts (4 actions, 1 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate shortcuts",
+    "is shortcuts running",
+    "launch shortcuts",
+    "list windows",
+    "open file",
+    "open file in shortcuts",
+    "open shortcuts",
+    "open windows",
+    "shortcuts",
+    "shortcuts status",
+    "show shortcuts",
+    "status",
+    "what is open in shortcuts"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

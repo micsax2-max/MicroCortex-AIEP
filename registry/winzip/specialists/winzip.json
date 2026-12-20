@@ -1,0 +1,27 @@
+{
+  "description": "Queen-hatched micro-AI drone for WinZip (6 actions, 34 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate winzip",
+    "close",
+    "close in winzip",
+    "is winzip running",
+    "launch winzip",
+    "list windows",
+    "open file",
+    "open file in winzip",
+    "open windows",
+    "open winzip",
+    "save",
+    "save in winzip",
+    "show winzip",
+    "status",
+    "what is open in winzip",
+    "winzip",
+    "winzip status"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

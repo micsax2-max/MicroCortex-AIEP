@@ -1,0 +1,65 @@
+{
+  "name": "sqlite3",
+  "app": "sqlite3",
+  "description": "Queen-hatched CLI drone for `sqlite3` (4 actions, 0 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/sqlite3",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed sqlite3 version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "sqlite3 version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show sqlite3 CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "sqlite3 help",
+        "sqlite3 usage"
+      ]
+    },
+    {
+      "name": "tables",
+      "description": "List tables in a SQLite database",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "{{arg}}",
+        ".tables"
+      ],
+      "phrases": [
+        "sqlite tables",
+        "list tables"
+      ]
+    },
+    {
+      "name": "schema",
+      "description": "Show SQLite database schema",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "{{arg}}",
+        ".schema"
+      ],
+      "phrases": [
+        "sqlite schema",
+        "show schema"
+      ]
+    }
+  ]
+}

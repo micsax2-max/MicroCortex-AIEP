@@ -1,0 +1,29 @@
+{
+  "description": "Queen-hatched micro-AI drone for Safari (6 actions, 10 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate safari",
+    "current tab",
+    "current url",
+    "go to",
+    "is safari running",
+    "launch safari",
+    "list windows",
+    "open file",
+    "open file in safari",
+    "open safari",
+    "open url",
+    "open windows",
+    "safari",
+    "safari status",
+    "show safari",
+    "status",
+    "visit",
+    "what is open in safari",
+    "what page"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

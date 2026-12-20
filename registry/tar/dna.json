@@ -1,0 +1,37 @@
+{
+  "name": "tar",
+  "app": "tar",
+  "description": "Queen-hatched CLI drone for `tar` (2 actions, 0 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/tar",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed tar version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "tar version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show tar CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "tar help",
+        "tar usage"
+      ]
+    }
+  ]
+}

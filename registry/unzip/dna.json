@@ -1,0 +1,37 @@
+{
+  "name": "unzip",
+  "app": "unzip",
+  "description": "Queen-hatched CLI drone for `unzip` (2 actions, 1 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/unzip",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed unzip version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "unzip version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show unzip CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "unzip help",
+        "unzip usage"
+      ]
+    }
+  ]
+}

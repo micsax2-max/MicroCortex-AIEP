@@ -1,0 +1,1200 @@
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+sips usage	{"action":"help","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips image info	{"action":"image_info","cmd":"run"}
+image info	{"action":"image_info","cmd":"run"}
+image info in sips	{"action":"image_info","cmd":"run"}
+sips info	{"action":"image_info","cmd":"run"}
+image dimensions	{"action":"image_info","cmd":"run"}
+image dimensions in sips	{"action":"image_info","cmd":"run"}
+resize 1024 in sips	{"action":"resize_1024","cmd":"run"}
+sips resize 1024	{"action":"resize_1024","cmd":"run"}
+resize image	{"action":"resize_1024","cmd":"run"}
+resize image in sips	{"action":"resize_1024","cmd":"run"}
+sips resize	{"action":"resize_1024","cmd":"run"}
+to png in sips	{"action":"to_png","cmd":"run"}
+sips to png	{"action":"to_png","cmd":"run"}
+convert to png	{"action":"to_png","cmd":"run"}
+convert to png in sips	{"action":"to_png","cmd":"run"}
+sips png	{"action":"to_png","cmd":"run"}
+to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg	{"action":"to_jpeg","cmd":"run"}
+convert to jpeg in sips	{"action":"to_jpeg","cmd":"run"}
+sips jpeg	{"action":"to_jpeg","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in sips	{"action":"version","cmd":"run"}
+sips version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in sips	{"action":"version","cmd":"run"}
+help in sips	{"action":"help","cmd":"run"}
+sips help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}

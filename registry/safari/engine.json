@@ -1,0 +1,24 @@
+{
+  "args": [
+    "--dna",
+    "/Users/annesaxon/.gemini/antigravity/scratch/aiep-swarm/registry/safari/dna.json",
+    "pipe"
+  ],
+  "command": "/Users/annesaxon/cache/cargo-targets/release/aiep-drone",
+  "description": "Queen-hatched micro-AI drone for Safari (6 actions, 10 sdef commands discovered)",
+  "domain": "safari",
+  "enabled": true,
+  "nl_fallback_cmd": "nl",
+  "policy": {
+    "allowed_paths": [],
+    "command_tiers": {
+      "actions": "read_only",
+      "info": "read_only",
+      "nl": "write",
+      "run": "write"
+    },
+    "default_tier": "write",
+    "deny_commands": [],
+    "max_auto_tier": "write"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "the_unarchiver",
+  "app": "The Unarchiver",
+  "description": "Queen-hatched micro-AI drone for The Unarchiver (5 actions, 9 sdef commands discovered)",
+  "kind": "applescript",
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if The Unarchiver is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "phrases": [
+        "status",
+        "the unarchiver status",
+        "is the unarchiver running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring The Unarchiver to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "phrases": [
+        "open the unarchiver",
+        "launch the unarchiver",
+        "activate the unarchiver",
+        "show the unarchiver"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in The Unarchiver",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open file in the unarchiver",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in The Unarchiver",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in the unarchiver"
+      ]
+    },
+    {
+      "name": "close",
+      "description": "Close a document.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to close\nreturn \"ok\"",
+      "phrases": [
+        "close",
+        "close in the unarchiver"
+      ]
+    }
+  ]
+}

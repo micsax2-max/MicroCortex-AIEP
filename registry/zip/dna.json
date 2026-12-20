@@ -1,0 +1,37 @@
+{
+  "name": "zip",
+  "app": "zip",
+  "description": "Queen-hatched CLI drone for `zip` (2 actions, 1 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/zip",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed zip version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "zip version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show zip CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "zip help",
+        "zip usage"
+      ]
+    }
+  ]
+}

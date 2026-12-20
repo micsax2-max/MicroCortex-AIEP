@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Reminders (4 actions, 1 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate reminders",
+    "is reminders running",
+    "launch reminders",
+    "list windows",
+    "open file",
+    "open file in reminders",
+    "open reminders",
+    "open windows",
+    "reminders",
+    "reminders status",
+    "show reminders",
+    "status",
+    "what is open in reminders"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

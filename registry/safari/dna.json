@@ -1,0 +1,74 @@
+{
+  "name": "safari",
+  "app": "Safari",
+  "description": "Queen-hatched micro-AI drone for Safari (6 actions, 10 sdef commands discovered)",
+  "kind": "applescript",
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Safari is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "phrases": [
+        "status",
+        "safari status",
+        "is safari running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Safari to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "phrases": [
+        "open safari",
+        "launch safari",
+        "activate safari",
+        "show safari"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Safari",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open file in safari",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Safari",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in safari"
+      ]
+    },
+    {
+      "name": "current_url",
+      "description": "Get the URL of the front Safari tab",
+      "tier": "read_only",
+      "script": "tell application \"Safari\" to return URL of current tab of front window",
+      "phrases": [
+        "current url",
+        "current tab",
+        "what page"
+      ]
+    },
+    {
+      "name": "open_url",
+      "description": "Open a URL in Safari",
+      "tier": "write",
+      "script": "tell application \"Safari\"\n    activate\n    open location \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open url",
+        "go to",
+        "visit"
+      ]
+    }
+  ]
+}

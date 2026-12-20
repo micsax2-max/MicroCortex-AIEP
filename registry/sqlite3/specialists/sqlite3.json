@@ -1,0 +1,21 @@
+{
+  "description": "Queen-hatched CLI drone for `sqlite3` (4 actions, 0 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "help",
+    "list tables",
+    "show schema",
+    "sqlite schema",
+    "sqlite tables",
+    "sqlite3",
+    "sqlite3 help",
+    "sqlite3 usage",
+    "sqlite3 version",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

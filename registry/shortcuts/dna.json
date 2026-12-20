@@ -1,0 +1,52 @@
+{
+  "name": "shortcuts",
+  "app": "Shortcuts",
+  "description": "Queen-hatched micro-AI drone for Shortcuts (4 actions, 1 sdef commands discovered)",
+  "kind": "applescript",
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Shortcuts is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "phrases": [
+        "status",
+        "shortcuts status",
+        "is shortcuts running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Shortcuts to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "phrases": [
+        "open shortcuts",
+        "launch shortcuts",
+        "activate shortcuts",
+        "show shortcuts"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Shortcuts",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open file in shortcuts",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Shortcuts",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in shortcuts"
+      ]
+    }
+  ]
+}

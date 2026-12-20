@@ -1,0 +1,26 @@
+{
+  "description": "Queen-hatched micro-AI drone for The Unarchiver (5 actions, 9 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate the unarchiver",
+    "close",
+    "close in the unarchiver",
+    "is the unarchiver running",
+    "launch the unarchiver",
+    "list windows",
+    "open file",
+    "open file in the unarchiver",
+    "open the unarchiver",
+    "open windows",
+    "show the unarchiver",
+    "status",
+    "the unarchiver",
+    "the unarchiver status",
+    "the_unarchiver",
+    "what is open in the unarchiver"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

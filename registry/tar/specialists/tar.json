@@ -1,0 +1,17 @@
+{
+  "description": "Queen-hatched CLI drone for `tar` (2 actions, 0 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "help",
+    "status",
+    "tar",
+    "tar help",
+    "tar usage",
+    "tar version",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

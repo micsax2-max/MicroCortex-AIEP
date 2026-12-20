@@ -1,0 +1,100 @@
+{
+  "name": "sips",
+  "app": "sips",
+  "description": "Queen-hatched CLI drone for `sips` (6 actions, 1 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/sips",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed sips version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-h"
+      ],
+      "phrases": [
+        "version",
+        "sips version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show sips CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-h"
+      ],
+      "phrases": [
+        "help",
+        "sips help",
+        "sips usage"
+      ]
+    },
+    {
+      "name": "image_info",
+      "description": "Inspect image dimensions and format",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-g",
+        "all",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "image info",
+        "sips info",
+        "image dimensions"
+      ]
+    },
+    {
+      "name": "resize_1024",
+      "description": "Resize image max dimension to 1024px",
+      "tier": "write",
+      "script": "",
+      "args": [
+        "-Z",
+        "1024",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "resize image",
+        "sips resize"
+      ]
+    },
+    {
+      "name": "to_png",
+      "description": "Convert image to PNG",
+      "tier": "write",
+      "script": "",
+      "args": [
+        "-s",
+        "format",
+        "png",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "convert to png",
+        "sips png"
+      ]
+    },
+    {
+      "name": "to_jpeg",
+      "description": "Convert image to JPEG",
+      "tier": "write",
+      "script": "",
+      "args": [
+        "-s",
+        "format",
+        "jpeg",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "convert to jpeg",
+        "sips jpeg"
+      ]
+    }
+  ]
+}
