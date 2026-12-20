@@ -1,0 +1,12 @@
+[package]
+name = "aiep-coach"
+version = "0.1.0"
+edition = "2021"
+description = "AIEP v0.2 Autonomous Drone Coach: hands-free self-exam, hard-example generation, retraining, and graduation for hatched drones"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+aiep-drone = { path = "../aiep-drone" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }

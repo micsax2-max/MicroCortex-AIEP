@@ -1,0 +1,11 @@
+[package]
+name = "aiep-dictate"
+version = "0.1.0"
+edition = "2021"
+description = "AIEP v0.2 Dictation Specialist: spoken punctuation formatting, clipboard/paste output, document saving & dictation history"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }

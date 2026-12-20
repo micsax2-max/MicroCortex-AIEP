@@ -1,0 +1,11 @@
+[package]
+name = "aiep-clip"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AIEP v0.2 web-to-document text clipper (lifts text from browser/URL/topic into a new or open document)"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

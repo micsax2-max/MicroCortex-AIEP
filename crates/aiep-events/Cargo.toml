@@ -1,0 +1,11 @@
+[package]
+name = "aiep-events"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AIEP v0.2 reactive event-stream engine (filesystem watcher, clipboard, battery threshold)"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
