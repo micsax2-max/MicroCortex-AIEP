@@ -1,0 +1,1368 @@
+{
+  "version": "0.1",
+  "max_steps": 8,
+  "max_retries": 1,
+  "max_loaded_models": 32,
+  "idle_timeout_secs": 60,
+  "flywheel_dir": "./flywheel_logs",
+  "registry_dir": "./registry",
+  "audit_log": "./audit.jsonl",
+  "audit_max_bytes": 1048576,
+  "safety": {
+    "lockfile": "./swarm.lock.json",
+    "require_pins": false,
+    "quarantine_dir": "./quarantine",
+    "state_file": "./colony_state.json",
+    "promote_after_ok": 10,
+    "alarm_error_threshold": 3,
+    "alarm_window_secs": 60,
+    "halt_on_tamper": true
+  },
+  "micro_ai_bin": "./target/release/micro-ai",
+  "medic_engine": "medic",
+  "router": {
+    "kind": "micro_ai",
+    "model": "./models/intent_mini_q8.mai",
+    "max_tokens": 192,
+    "fallback_engine": "fs"
+  },
+  "engines": [
+    {
+      "name": "fs",
+      "domain": "fs",
+      "description": "Local filesystem engine (read-only auto, writes require confirmation)",
+      "command": "./target/release/aiep-fs",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/fs_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "file",
+        "files",
+        "folder",
+        "dir",
+        "directory",
+        "list",
+        "ls",
+        "stat",
+        "search",
+        "find",
+        "recent",
+        "newest",
+        "latest",
+        "read",
+        "mkdir",
+        "copy",
+        "cp",
+        "paste",
+        "move",
+        "mv",
+        "tag"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "list": "read_only",
+          "stat": "read_only",
+          "search": "read_only",
+          "find_recent": "read_only",
+          "read_text": "read_only",
+          "stage_copy": "read_only",
+          "mkdir": "write",
+          "copy": "write",
+          "paste": "write",
+          "move": "write",
+          "tag": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "pcai",
+      "domain": "image",
+      "description": "PhotoCraft AI image engine controlled by micro-ai",
+      "command": "../photocraft-ai/bin/pcai",
+      "args": [
+        "pipe"
+      ],
+      "model": "../ai_train/micro-ai/pcai_nano_q8.mai",
+      "quorum": {
+        "voters": [
+          "../ai_train/micro-ai/pcai_micro_q8.mai",
+          "../ai_train/micro-ai/pcai_10m_v2_q8.mai"
+        ],
+        "min_agree": 2
+      },
+      "escalation": {
+        "kind": "micro_ai",
+        "model": "../ai_train/micro-ai/pcai_10m_v2_q8.mai",
+        "max_tokens": 160
+      },
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "blur",
+        "image",
+        "photo",
+        "layer",
+        "gradient",
+        "vignette",
+        "brightness",
+        "contrast",
+        "filter",
+        "canvas"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "inspect": "read_only",
+          "info": "read_only",
+          "render_scene": "write",
+          "export": "write",
+          "delete_file": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "sys",
+      "domain": "system",
+      "description": "Host system control (sysinfo, volume, battery, clipboard, notifications)",
+      "command": "./target/release/aiep-sys",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/sys_nano_q8.mai",
+      "max_tokens": 96,
+      "temperature": 0.0,
+      "keywords": [
+        "system",
+        "sysinfo",
+        "volume",
+        "mute",
+        "unmute",
+        "brightness",
+        "battery",
+        "clipboard",
+        "notify",
+        "notification",
+        "host",
+        "computer"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "info": "read_only",
+          "get_volume": "read_only",
+          "get_battery": "read_only",
+          "get_clipboard": "read_only",
+          "set_volume": "write",
+          "set_mute": "write",
+          "set_brightness": "write",
+          "set_clipboard": "write",
+          "notify": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "proc",
+      "domain": "process",
+      "description": "Local process control (list, status, launch, stop)",
+      "command": "./target/release/aiep-proc",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/proc_nano_q8.mai",
+      "max_tokens": 96,
+      "temperature": 0.0,
+      "keywords": [
+        "process",
+        "processes",
+        "ps",
+        "pid",
+        "running",
+        "launch",
+        "open",
+        "start",
+        "stop",
+        "kill"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "list": "read_only",
+          "status": "read_only",
+          "launch": "write",
+          "stop": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "spell",
+      "domain": "text",
+      "description": "Offline spelling & lightweight grammar checker (235k+ words + custom dict)",
+      "command": "./target/release/aiep-spell",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/spell_nano_q8.mai",
+      "nl_fallback_cmd": "fix",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "spell",
+        "spelling",
+        "spellcheck",
+        "grammar",
+        "grammarly",
+        "typo",
+        "typos",
+        "proofread",
+        "correct",
+        "dictionary"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "check": "read_only",
+          "fix": "read_only",
+          "list_dict": "read_only",
+          "add_word": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "wm",
+      "domain": "window",
+      "description": "Window manager (focus, tile, resize, minimize, workspace)",
+      "command": "./target/release/aiep-wm",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/wm_nano_q8.mai",
+      "max_tokens": 96,
+      "temperature": 0.0,
+      "keywords": [
+        "window",
+        "windows",
+        "open windows",
+        "list windows",
+        "list open windows",
+        "active window",
+        "focus",
+        "tile",
+        "snap",
+        "resize",
+        "minimize",
+        "workspace"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "info": "read_only",
+          "active": "read_only",
+          "list": "read_only",
+          "focus": "write",
+          "tile": "write",
+          "resize": "write",
+          "minimize": "write",
+          "workspace": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "mem",
+      "domain": "memory",
+      "description": "Shared breadcrumb memory & learning store (decay, trails, TSV consolidation)",
+      "command": "./target/release/aiep-mem",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/mem_nano_q8.mai",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "memory",
+        "remember",
+        "recall",
+        "breadcrumb",
+        "trail",
+        "forget",
+        "pin",
+        "prune",
+        "pref"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "get": "read_only",
+          "recall": "read_only",
+          "trail": "read_only",
+          "stats": "read_only",
+          "drop": "write",
+          "pin": "write",
+          "prune": "write",
+          "export_tsv": "write",
+          "forget": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "find",
+      "domain": "find",
+      "description": "Zero-bloat OS file finder with lightweight on-demand metadata index",
+      "command": "./target/release/aiep-find",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/find_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "find",
+        "locate",
+        "largest",
+        "biggest",
+        "reindex",
+        "index",
+        "pdfs",
+        "videos",
+        "photos",
+        "models",
+        "over"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "find": "read_only",
+          "recent": "read_only",
+          "largest": "read_only",
+          "nl": "read_only",
+          "stats": "read_only",
+          "index": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "open",
+      "domain": "open",
+      "description": "Open files/folders in default or named OS apps, or reveal in Finder",
+      "command": "./target/release/aiep-open",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/open_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "open",
+        "reveal",
+        "finder",
+        "preview"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "open": "write",
+          "reveal": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "settings",
+      "domain": "settings",
+      "description": "Cross-platform OS settings controller (macOS, Linux, Windows)",
+      "command": "./target/release/aiep-settings",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/settings_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "setting",
+        "settings",
+        "dark mode",
+        "light mode",
+        "wifi",
+        "bluetooth",
+        "dock",
+        "hidden files",
+        "extensions",
+        "autocorrect",
+        "low power",
+        "timezone"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "list_keys": "read_only",
+          "get": "read_only",
+          "raw_get": "read_only",
+          "set": "write",
+          "toggle": "write",
+          "nl": "write",
+          "raw_set": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "guard",
+      "domain": "guard",
+      "description": "Local security scanner, persistence auditor & quarantine (Colony Soldier)",
+      "command": "./target/release/aiep-guard",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/guard_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "scan",
+        "virus",
+        "malware",
+        "threat",
+        "threats",
+        "security",
+        "guard",
+        "persistence",
+        "startup",
+        "launchagent",
+        "quarantine"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "scan_file": "read_only",
+          "scan_dir": "read_only",
+          "audit_persistence": "read_only",
+          "nl": "read_only",
+          "quarantine": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "medic",
+      "domain": "medic",
+      "description": "Self-healing Colony Medic: diagnoses failed lookups/opens, recovers files, and stores solutions",
+      "command": "./target/release/aiep-medic",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/medic_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "diagnose",
+        "medic",
+        "recover",
+        "why",
+        "missing",
+        "solutions",
+        "troubleshoot"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "diagnose": "write",
+          "recall_solutions": "read_only",
+          "stats": "read_only",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "web",
+      "domain": "web",
+      "description": "Web search & browser launcher (Google, DuckDuckGo, Wikipedia, YouTube, GitHub)",
+      "command": "./target/release/aiep-web",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/web_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "google",
+        "internet",
+        "web",
+        "online",
+        "youtube",
+        "wikipedia",
+        "github",
+        "duckduckgo",
+        "browser",
+        "look up"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "search": "write",
+          "open_url": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "clip",
+      "domain": "clip",
+      "description": "Web-to-document text clipper (lifts text from browser/URL/topic into a new or open doc)",
+      "command": "./target/release/aiep-clip",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/clip_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "lift",
+        "clip",
+        "document",
+        "new doc",
+        "open doc",
+        "this page",
+        "browser page",
+        "grab text"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "fetch_url": "read_only",
+          "fetch_topic": "read_only",
+          "from_browser": "read_only",
+          "to_new_doc": "write",
+          "to_open_doc": "write",
+          "lift_to_doc": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "ask",
+      "domain": "ask",
+      "description": "Messenger AI: asks frontier AIs (Gemini, ChatGPT, Claude, Perplexity, Ollama) via API, web, or desktop app",
+      "command": "./target/release/aiep-ask",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/ask_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "ask",
+        "gemini",
+        "chatgpt",
+        "claude",
+        "perplexity",
+        "ollama",
+        "frontier",
+        "messenger",
+        "help"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "providers": "read_only",
+          "ask": "write",
+          "ask_web": "write",
+          "ask_app": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "pixelmator",
+      "domain": "pixelmator",
+      "description": "Pixelmator Pro specialist: ML Remove Background, Super Resolution, Enhance, Denoise, transforms, presets & export",
+      "command": "./target/release/aiep-pixelmator",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/pixelmator_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "pixelmator",
+        "remove background",
+        "super resolution",
+        "upscale",
+        "denoise",
+        "deband",
+        "select subject",
+        "export",
+        "trim canvas",
+        "merge layers"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "status": "read_only",
+          "open": "write",
+          "new_doc": "write",
+          "ml_action": "write",
+          "transform": "write",
+          "preset": "write",
+          "export": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "queen",
+      "domain": "queen",
+      "description": "Queen Ant: inspects macOS apps (.sdef), hatches DNA-driven micro-AI drones, trains .mai models & registers them in probation",
+      "command": "./target/release/aiep-queen",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/queen_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "queen",
+        "hatch",
+        "spawn",
+        "drone",
+        "drones",
+        "nursery",
+        "discover",
+        "scriptable",
+        "retire"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "discover_apps": "read_only",
+          "discover_cli": "read_only",
+          "inspect_app": "read_only",
+          "inspect_cli": "read_only",
+          "list_drones": "read_only",
+          "hatch": "write",
+          "hatch_cli": "write",
+          "retire": "destructive",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "scout",
+      "domain": "scout",
+      "description": "Scout Ant: forages OS apps, calls Queen to hatch missing drones, runs safe dry-run tests & logs pheromone trails",
+      "command": "./target/release/aiep-scout",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/scout_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "scout",
+        "forage",
+        "integrate",
+        "unintegrated",
+        "test drone",
+        "auto-hatch",
+        "onboard"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "scan": "read_only",
+          "scan_cli": "read_only",
+          "test_drone": "read_only",
+          "forage": "write",
+          "forage_cli": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "dream",
+      "domain": "dream",
+      "description": "Colony Nurse / Dreamer: replays failed logs while idle, tightens .mai models, and promotes proven probation drones to active",
+      "command": "./target/release/aiep-dream",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/dream_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "dream",
+        "nurse",
+        "idle",
+        "promote",
+        "probation",
+        "tighten",
+        "replay",
+        "failed logs",
+        "maintenance"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "status": "read_only",
+          "review_failed": "read_only",
+          "promote": "write",
+          "tighten": "write",
+          "dream": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "teach",
+      "domain": "teach",
+      "description": "Colony Teacher / Scholar: researches facts (.sdef, memory, web) and teaches drones by enriching DNA, datasets, and .mai models",
+      "command": "./target/release/aiep-teach",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/teach_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "teach",
+        "teacher",
+        "learn",
+        "research",
+        "facts",
+        "study",
+        "lesson",
+        "curriculum",
+        "scholar"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "research": "write",
+          "teach_drone": "write",
+          "add_phrase": "write",
+          "curriculum": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "voice",
+      "domain": "voice",
+      "description": "Voice / Ear Specialist: local wake-word settings, on-device speech-to-swarm, and macOS TTS (say)",
+      "command": "./target/release/aiep-voice",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/voice_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "voice",
+        "say",
+        "speak",
+        "aloud",
+        "wake word",
+        "voices",
+        "stop speaking",
+        "ear",
+        "listen"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "status": "read_only",
+          "voices": "read_only",
+          "strip_wake": "read_only",
+          "speak": "write",
+          "read_file": "write",
+          "read_clipboard": "write",
+          "narrate": "write",
+          "stop": "write",
+          "configure": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "coach",
+      "domain": "coach",
+      "description": "Autonomous Drone Coach: hands-free self-exam, hard-negative repair, retraining & graduation for hatched drones",
+      "command": "./target/release/aiep-coach",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/coach_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "coach",
+        "autonomous",
+        "coaching",
+        "drill",
+        "eval",
+        "evaluate",
+        "self-train",
+        "graduate",
+        "improve drones"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "status": "read_only",
+          "eval_drone": "read_only",
+          "coach_drone": "write",
+          "coach_batch": "write",
+          "start": "write",
+          "stop": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "mesh",
+      "domain": "mesh",
+      "description": "Cross-Machine Colony Sync & LAN Federation: share SHA-256 verified drones in probation and collaborate across machines",
+      "command": "./target/release/aiep-mesh",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/mesh_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "mesh",
+        "sync",
+        "peer",
+        "peers",
+        "lan",
+        "delegate",
+        "fanout",
+        "export drone",
+        "adopt bundle",
+        "federation"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "peers": "read_only",
+          "ping": "read_only",
+          "add_peer": "write",
+          "remove_peer": "write",
+          "export_drone": "write",
+          "adopt_bundle": "write",
+          "sync_from_peer": "write",
+          "delegate": "write",
+          "fanout": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "hive",
+      "domain": "hive",
+      "description": "Pinhead Brain: 256-dim pure-Rust Vector Thalamus, Hebbian Synaptic Graph & Multi-Wave Global Workspace",
+      "command": "./target/release/aiep-hive",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/hive_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "hive",
+        "brain",
+        "think",
+        "synapse",
+        "synapses",
+        "thalamus",
+        "neuron",
+        "neurons",
+        "wire",
+        "prune"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "brain_stats": "read_only",
+          "synapses": "read_only",
+          "benchmark": "read_only",
+          "reindex": "write",
+          "grow_cortex": "write",
+          "think": "write",
+          "wire": "write",
+          "sleep_prune": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "dictate",
+      "domain": "dictate",
+      "description": "Dictation Specialist: spoken punctuation formatting, clipboard/paste output & document saving",
+      "command": "./target/release/aiep-dictate",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/dictate_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "dictate",
+        "dictation",
+        "transcribe",
+        "scribe",
+        "save dictation",
+        "paste dictation",
+        "dictation history"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "history": "read_only",
+          "format": "write",
+          "save": "write",
+          "paste": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "plan",
+      "domain": "plan",
+      "description": "Task-Splitter & Multi-Step Planner: breaks compound requests into ordered Blackboard-linked specialist chains",
+      "command": "./target/release/aiep-plan",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/plan_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "plan",
+        "split",
+        "split task",
+        "break down",
+        "decompose",
+        "workflow",
+        "multi-step"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "split": "read_only",
+          "plan": "read_only",
+          "nl": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "wuerfel",
+      "domain": "music",
+      "description": "Wuerfel 10M Q8 combinatorial & proportional symbolic music composition AI",
+      "command": "./target/release/wuerfel-ai",
+      "args": [
+        "pipe"
+      ],
+      "model": "../wuerfel/models/wuerfel_10m_q8.mai",
+      "max_tokens": 160,
+      "temperature": 0.0,
+      "keywords": [
+        "wuerfel",
+        "compose",
+        "composition",
+        "melody",
+        "midi",
+        "score",
+        "bar",
+        "rhythm"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "inspect": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "wuerfel_piano",
+      "domain": "music",
+      "description": "Wuerfel Piano 10M Q8 solo piano composition AI",
+      "command": "./target/release/wuerfel-ai",
+      "args": [
+        "pipe"
+      ],
+      "model": "../wuerfel/models/wuerfel_piano_10m_q8.mai",
+      "max_tokens": 160,
+      "temperature": 0.0,
+      "keywords": [
+        "piano",
+        "wuerfel piano",
+        "keyboard",
+        "sonata",
+        "etude"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "inspect": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "violin",
+      "domain": "audio",
+      "description": "Violin AI (micro Q8): playable AIEP solo violin sample & expressive DSP engine",
+      "command": "./target/release/violin-engine",
+      "args": [
+        "pipe"
+      ],
+      "model": "../Violin_AI/violin-engine/models/violinist_micro_q8.mai",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "violin",
+        "violinist",
+        "strings",
+        "bow",
+        "vibrato",
+        "staccato",
+        "legato"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "inspect": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "violin_live",
+      "domain": "audio",
+      "description": "Violin AI (live performance model): expressive solo violin DSP specialist",
+      "command": "./target/release/violin-engine",
+      "args": [
+        "pipe"
+      ],
+      "model": "../Violin_AI/violin-engine/models/violinist_micro_live.mai",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "violin live",
+        "live violin",
+        "perform violin"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "inspect": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "violin_full",
+      "domain": "audio",
+      "description": "Violin AI (FP32 reference model): full-precision solo violin DSP specialist",
+      "command": "./target/release/violin-engine",
+      "args": [
+        "pipe"
+      ],
+      "model": "../Violin_AI/violin-engine/models/violinist_micro.mai",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "violin full",
+        "violin reference"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "inspect": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "pcai_10m",
+      "domain": "image",
+      "description": "PhotoCraft AI 10M Q8 flagship image specialist",
+      "command": "../photocraft-ai/bin/pcai",
+      "args": [
+        "pipe"
+      ],
+      "model": "../photocraft-ai/models/pcai_10m_q8.mai",
+      "max_tokens": 160,
+      "temperature": 0.0,
+      "keywords": [
+        "pcai 10m",
+        "photocraft 10m",
+        "photocraft flagship"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "inspect": "read_only",
+          "info": "read_only",
+          "render_scene": "write",
+          "export": "write",
+          "delete_file": "destructive"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "space_editor",
+      "domain": "video",
+      "description": "Space Editor mini Q8 specialist (registered & pinned in colony)",
+      "command": "./target/release/aiep-drone",
+      "args": [
+        "pipe"
+      ],
+      "model": "../space_editor/assets/models/editor_mini_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "space editor",
+        "timeline",
+        "cut",
+        "video edit"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "info": "read_only",
+          "actions": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "conductor",
+      "domain": "audio",
+      "description": "Conductor micro Q8 audio specialist (registered & pinned in colony)",
+      "command": "./target/release/aiep-drone",
+      "args": [
+        "pipe"
+      ],
+      "model": "../ai_train/micro-ai/conductor_micro_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "conductor",
+        "tempo",
+        "conduct",
+        "chord",
+        "orchestra"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "info": "read_only",
+          "actions": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "conductor_hybrid",
+      "domain": "audio",
+      "description": "Conductor hybrid audio specialist (registered & pinned in colony)",
+      "command": "./target/release/aiep-drone",
+      "args": [
+        "pipe"
+      ],
+      "model": "../ai_train/micro-ai/conductor_micro_hybrid.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "conductor hybrid",
+        "hybrid conductor"
+      ],
+      "policy": {
+        "default_tier": "read_only",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "info": "read_only",
+          "actions": "read_only"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    }
+  ]
+}
