@@ -1,0 +1,11 @@
+[package]
+name = "aiep-ask"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AIEP v0.2 Messenger AI: escalates hard questions to frontier AIs via API (Gemini/OpenAI/Anthropic/Ollama) or Web/Desktop AI apps"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
