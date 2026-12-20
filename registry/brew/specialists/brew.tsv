@@ -1,0 +1,1200 @@
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+brew usage	{"action":"help","cmd":"run"}
+list in brew	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+brew list	{"action":"list","cmd":"run"}
+installed packages	{"action":"list","cmd":"run"}
+installed packages in brew	{"action":"list","cmd":"run"}
+outdated in brew	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+brew outdated	{"action":"outdated","cmd":"run"}
+check updates	{"action":"outdated","cmd":"run"}
+check updates in brew	{"action":"outdated","cmd":"run"}
+info in brew	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+brew info	{"action":"info","cmd":"run"}
+package info	{"action":"info","cmd":"run"}
+package info in brew	{"action":"info","cmd":"run"}
+search in brew	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+brew search	{"action":"search","cmd":"run"}
+search brew	{"action":"search","cmd":"run"}
+doctor in brew	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+brew doctor	{"action":"doctor","cmd":"run"}
+check brew	{"action":"doctor","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+version in brew	{"action":"version","cmd":"run"}
+brew version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+status in brew	{"action":"version","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+help in brew	{"action":"help","cmd":"run"}
+brew help	{"action":"help","cmd":"run"}

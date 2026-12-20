@@ -1,0 +1,105 @@
+{
+  "name": "brew",
+  "app": "brew",
+  "description": "Queen-hatched CLI drone for `brew` (7 actions, 2 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/opt/homebrew/bin/brew",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed brew version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "brew version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show brew CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "brew help",
+        "brew usage"
+      ]
+    },
+    {
+      "name": "list",
+      "description": "List installed Homebrew packages",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "list",
+        "--versions"
+      ],
+      "phrases": [
+        "brew list",
+        "installed packages"
+      ]
+    },
+    {
+      "name": "outdated",
+      "description": "List outdated Homebrew packages",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "outdated"
+      ],
+      "phrases": [
+        "brew outdated",
+        "check updates"
+      ]
+    },
+    {
+      "name": "info",
+      "description": "Show Homebrew package info",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "info",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "brew info",
+        "package info"
+      ]
+    },
+    {
+      "name": "search",
+      "description": "Search Homebrew formulae",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "search",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "brew search",
+        "search brew"
+      ]
+    },
+    {
+      "name": "doctor",
+      "description": "Check Homebrew system health",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "doctor"
+      ],
+      "phrases": [
+        "brew doctor",
+        "check brew"
+      ]
+    }
+  ]
+}

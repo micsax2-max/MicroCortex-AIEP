@@ -1,0 +1,27 @@
+{
+  "description": "Queen-hatched CLI drone for `brew` (7 actions, 2 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "brew",
+    "brew doctor",
+    "brew help",
+    "brew info",
+    "brew list",
+    "brew outdated",
+    "brew search",
+    "brew usage",
+    "brew version",
+    "check brew",
+    "check updates",
+    "help",
+    "installed packages",
+    "package info",
+    "search brew",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}
