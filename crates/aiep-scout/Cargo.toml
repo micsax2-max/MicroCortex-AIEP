@@ -1,0 +1,13 @@
+[package]
+name = "aiep-scout"
+version = "0.1.0"
+edition = "2021"
+description = "AIEP v0.2 Scout Ant: forages OS apps, hatches missing drones via Queen, tests them safely, and logs pheromone trails"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+aiep-drone = { path = "../aiep-drone" }
+aiep-queen = { path = "../aiep-queen" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }

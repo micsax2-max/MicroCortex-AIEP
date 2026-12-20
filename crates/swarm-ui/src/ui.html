@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>aiep-swarm — Colony Control Centre</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131823;
+    --panel2: #192030;
+    --border: #252f45;
+    --text: #e6ecf8;
+    --muted: #8a96b0;
+    --accent: #5b9cf6;
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --bad: #f87171;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 22px;
+    background: rgba(19, 24, 35, 0.9);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    z-index: 10;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand h1 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: 0.2px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    border: 1px solid var(--border); background: var(--panel2);
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .dot.ok { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+  .dot.bad { background: var(--bad); box-shadow: 0 0 8px var(--bad); }
+  .dot.warn { background: var(--warn); }
+  .dot.muted { background: #4b5563; }
+
+  .toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  button {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 500;
+    cursor: pointer; transition: 0.12s;
+  }
+  button:hover { border-color: var(--accent); background: #202a40; }
+  button.primary { background: var(--accent); color: #08101e; border-color: var(--accent); font-weight: 600; }
+  button.primary:hover { filter: brightness(1.08); }
+  button.danger { background: rgba(248,113,113,0.14); color: var(--bad); border-color: rgba(248,113,113,0.45); }
+  button.danger:hover { background: rgba(248,113,113,0.25); }
+  button.good { background: rgba(52,211,153,0.14); color: var(--ok); border-color: rgba(52,211,153,0.45); }
+  button.sm { padding: 3px 8px; font-size: 11px; border-radius: 6px; }
+
+  main { max-width: 1360px; margin: 0 auto; padding: 18px 22px 40px; }
+
+  .kpis {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+    margin-bottom: 16px;
+  }
+  .kpi {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .kpi .label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; }
+  .kpi .val { font-size: 22px; font-weight: 700; margin-top: 4px; }
+  .kpi .sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+  .cmdbar {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 16px;
+  }
+  .cmdrow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .cmdrow input[type="text"] {
+    flex: 1; min-width: 240px; background: var(--bg); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 13px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .cmdrow input[type="text"]:focus { outline: none; border-color: var(--accent); }
+  .cmdrow label { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  #runOut {
+    margin-top: 10px; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 12px; font-size: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    white-space: pre-wrap; max-height: 220px; overflow: auto; display: none;
+  }
+
+  .grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 16px; align-items: start; }
+  .tel-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; margin-bottom: 16px; align-items: stretch; }
+  .chart-wrap { padding: 12px 16px 14px; position: relative; }
+  .chart-legend { display: flex; gap: 14px; font-size: 11px; color: var(--muted); align-items: center; }
+  .swatch { width: 9px; height: 9px; border-radius: 3px; display: inline-block; margin-right: 5px; vertical-align: middle; }
+  .tel-body { padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 10px; }
+  .tel-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .tel-box { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .tel-box .tl { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .tel-box .tv { font-size: 14px; font-weight: 700; margin-top: 2px; }
+  .tel-box .ts { font-size: 11px; color: var(--muted); }
+  .bar-row { display: flex; align-items: center; gap: 8px; font-size: 11px; margin-bottom: 5px; }
+  .bar-name { width: 92px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .bar-track { flex: 1; height: 8px; background: var(--bg); border-radius: 4px; overflow: hidden; border: 1px solid rgba(37,47,69,0.7); }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--ok)); border-radius: 4px; transition: width 0.25s ease; }
+  .bar-meta { width: 74px; text-align: right; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden;
+  }
+  .card-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 16px; border-bottom: 1px solid var(--border);
+  }
+  .card-head h2 { margin: 0; font-size: 14px; font-weight: 600; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th {
+    text-align: left; color: var(--muted); font-weight: 500; font-size: 11px;
+    text-transform: uppercase; letter-spacing: 0.4px;
+    padding: 9px 12px; border-bottom: 1px solid var(--border);
+  }
+  td { padding: 9px 12px; border-bottom: 1px solid rgba(37,47,69,0.55); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  tr.disabled { opacity: 0.45; }
+
+  .badge {
+    display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 600;
+  }
+  .b-ok { background: rgba(52,211,153,0.14); color: var(--ok); }
+  .b-warn { background: rgba(251,191,36,0.14); color: var(--warn); }
+  .b-bad { background: rgba(248,113,113,0.16); color: var(--bad); }
+  .b-info { background: rgba(91,156,246,0.16); color: var(--accent); }
+  .b-purple { background: rgba(167,139,250,0.16); color: var(--purple); }
+
+  .tabs { display: flex; gap: 6px; }
+  .tab { padding: 4px 10px; border-radius: 6px; font-size: 12px; cursor: pointer; color: var(--muted); }
+  .tab.active { background: var(--panel2); color: var(--text); border: 1px solid var(--border); }
+
+  .feed { max-height: 520px; overflow: auto; }
+  .feed-item {
+    padding: 10px 14px; border-bottom: 1px solid rgba(37,47,69,0.55); font-size: 12px;
+  }
+  .feed-item:last-child { border-bottom: none; }
+  .feed-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .feed-prompt {
+    margin-top: 4px; color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+    word-break: break-word;
+  }
+  .meta { color: var(--muted); font-size: 11px; }
+  .toast {
+    position: fixed; bottom: 18px; right: 18px; background: var(--panel2);
+    border: 1px solid var(--accent); padding: 10px 14px; border-radius: 10px;
+    font-size: 12px; display: none; z-index: 50;
+  }
+  @media (max-width: 960px) {
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .tel-grid { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>aiep-swarm · Colony Control Centre</h1>
+    <span id="haltPill" class="pill"><span class="dot ok"></span> ACTIVE</span>
+    <span id="routerPill" class="pill">router: ...</span>
+    <span id="uptimePill" class="pill">⏱ up 00:00:00</span>
+  </div>
+  <div class="toolbar">
+    <button onclick="doPin()">Pin SHA-256</button>
+    <button onclick="doVerify()">Verify Nestmates</button>
+    <button id="haltBtn" class="danger" onclick="toggleHalt()">Emergency HALT</button>
+    <button onclick="refresh()">Refresh</button>
+  </div>
+</header>
+
+<main>
+  <section class="kpis">
+    <div class="kpi">
+      <div class="label">Micro-AI Models</div>
+      <div id="kpiModels" class="val">—</div>
+      <div id="kpiPool" class="sub">LRU cache: —</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Swarm Runs</div>
+      <div id="kpiRuns" class="val">—</div>
+      <div id="kpiSuccess" class="sub">—</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Latency</div>
+      <div id="kpiLatency" class="val">—</div>
+      <div id="kpiPercentiles" class="sub">—</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Colony Health</div>
+      <div id="kpiHealth" class="val">—</div>
+      <div id="kpiRework" class="sub">—</div>
+    </div>
+  </section>
+
+  <section class="tel-grid">
+    <div class="card">
+      <div class="card-head">
+        <h2>Activity vs Time Up</h2>
+        <div class="chart-legend">
+          <span><span class="swatch" style="background:var(--ok)"></span>OK runs</span>
+          <span><span class="swatch" style="background:var(--bad)"></span>Errors</span>
+          <span><span class="swatch" style="background:var(--accent)"></span>Avg Latency (ms)</span>
+          <span id="chartWindow" class="meta">window: —</span>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <svg id="activitySvg" viewBox="0 0 720 210" width="100%" height="210" style="display:block;"></svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Live Colony Telemetry</h2>
+        <span id="telHostMeta" class="meta">—</span>
+      </div>
+      <div class="tel-body">
+        <div class="tel-row">
+          <div class="tel-box">
+            <div class="tl">Throughput (10m)</div>
+            <div id="telRate" class="tv">—</div>
+            <div id="telUptimeSub" class="ts">uptime: —</div>
+          </div>
+          <div class="tel-box">
+            <div class="tl">Host Load &amp; RAM</div>
+            <div id="telLoad" class="tv">—</div>
+            <div id="telMem" class="ts">—</div>
+          </div>
+          <div class="tel-box">
+            <div class="tl">Autonomous Coach</div>
+            <div id="telCoach" class="tv">—</div>
+            <div id="telCoachSub" class="ts">—</div>
+          </div>
+          <div class="tel-box">
+            <div class="tl">Colony Memory</div>
+            <div id="telBreadcrumbs" class="tv">—</div>
+            <div class="ts">breadcrumbs stored</div>
+          </div>
+        </div>
+        <div>
+          <div class="meta" style="margin-bottom:6px;text-transform:uppercase;letter-spacing:0.5px;">Busiest Specialists</div>
+          <div id="topEnginesBars" class="meta">No activity yet</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cmdbar">
+    <div class="cmdrow">
+      <input id="promptInput" type="text" placeholder="Run a swarm command… e.g. list files in /tmp/shots and show system info" />
+      <label><input id="dryRun" type="checkbox" /> Dry run</label>
+      <label><input id="autoConfirm" type="checkbox" /> Auto-confirm</label>
+      <button class="primary" onclick="runPrompt()">Run</button>
+      <button id="toggleJsonBtn" style="display:none" onclick="toggleRunJson()">Details {}</button>
+    </div>
+    <div id="runSummary" style="display:none;margin-top:10px;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13.5px;white-space:pre-wrap;color:var(--text);"></div>
+    <pre id="runOut"></pre>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="card-head">
+        <h2>Specialists &amp; Safety Monitor</h2>
+        <span class="meta">Auto-refreshes every 2s</span>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Specialist</th>
+              <th>Maturity</th>
+              <th>Nestmate Pin</th>
+              <th>OK / Err</th>
+              <th>Flywheel</th>
+              <th>Controls</th>
+            </tr>
+          </thead>
+          <tbody id="enginesBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="tabs">
+          <div id="tabAudit" class="tab active" onclick="setTab('audit')">Activity Feed</div>
+          <div id="tabMem" class="tab" onclick="setTab('mem')">Breadcrumbs</div>
+        </div>
+        <span id="feedCount" class="meta">0 items</span>
+      </div>
+      <div id="feedBody" class="feed"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script>
+let currentState = null;
+let activeTab = 'audit';
+
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(window._t);
+  window._t = setTimeout(() => el.style.display = 'none', 3200);
+}
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function setTab(t) {
+  activeTab = t;
+  document.getElementById('tabAudit').classList.toggle('active', t === 'audit');
+  document.getElementById('tabMem').classList.toggle('active', t === 'mem');
+  if (currentState) renderFeed(currentState);
+}
+
+async function api(path, body) {
+  const opts = body !== undefined
+    ? { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body) }
+    : { method: 'GET' };
+  const r = await fetch(path, opts);
+  return r.json();
+}
+
+async function refresh() {
+  try {
+    currentState = await api('/api/state');
+    render(currentState);
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+function render(st) {
+  const pill = document.getElementById('haltPill');
+  const hbtn = document.getElementById('haltBtn');
+  if (st.halted) {
+    pill.innerHTML = '<span class="dot bad"></span> HALTED';
+    hbtn.textContent = 'Resume Colony';
+    hbtn.className = 'good';
+  } else {
+    pill.innerHTML = '<span class="dot ok"></span> ACTIVE';
+    hbtn.textContent = 'Emergency HALT';
+    hbtn.className = 'danger';
+  }
+  document.getElementById('routerPill').textContent = 'router: ' + st.router_kind;
+
+  const kb = (st.stats.total_model_bytes / 1024).toFixed(1);
+  document.getElementById('kpiModels').textContent = `${st.stats.registered_models} (${kb} KB)`;
+  document.getElementById('kpiPool').textContent =
+    `LRU loaded: ${st.model_pool.loaded}/${st.model_pool.capacity} · evictions: ${st.model_pool.evictions}`;
+
+  const total = st.stats.total_runs;
+  const pct = total ? Math.round((st.stats.succeeded / total) * 100) : 100;
+  document.getElementById('kpiRuns').textContent = `${total}`;
+  document.getElementById('kpiSuccess').textContent =
+    `${st.stats.succeeded} ok · ${st.stats.failed} failed · ${st.stats.escalated_runs} escalated (${pct}%)`;
+
+  document.getElementById('kpiLatency').textContent = total ? `${st.stats.avg_ms.toFixed(1)} ms` : '—';
+  document.getElementById('kpiPercentiles').textContent =
+    total ? `p50 ${st.stats.p50_ms} ms · p95 ${st.stats.p95_ms} ms` : 'no runs recorded yet';
+
+  const enabled = st.engines.filter(e => e.enabled);
+  const rework = enabled.filter(e => e.needs_rework).length;
+  document.getElementById('kpiHealth').textContent = `${enabled.length} / ${st.engines.length} online`;
+  document.getElementById('kpiRework').textContent =
+    rework ? `${rework} specialist(s) flagged NEEDS REWORK` : 'all specialists healthy';
+
+  const tbody = document.getElementById('enginesBody');
+  tbody.innerHTML = st.engines.map(e => {
+    const matClass = e.maturity === 'active' ? 'b-ok' : (e.maturity === 'probation' ? 'b-warn' : 'b-purple');
+    const pinRaw = e.pin?.model_status;
+    let pinBadge = '<span class="badge b-warn">unpinned</span>';
+    if (!e.enabled) pinBadge = '<span class="meta">disabled</span>';
+    else if (pinRaw === 'ok') pinBadge = '<span class="badge b-ok">SHA-256 OK</span>';
+    else if (pinRaw && typeof pinRaw === 'object' && pinRaw.tampered) pinBadge = '<span class="badge b-bad">TAMPERED</span>';
+    else if (pinRaw && typeof pinRaw === 'object' && pinRaw.missing) pinBadge = '<span class="badge b-bad">MISSING</span>';
+
+    const dot = e.model_loaded ? '<span class="dot ok" title="Loaded in LRU RAM"></span>' : '<span class="dot muted" title="Sleeping on disk"></span>';
+    const qBadge = e.quorum_voters > 0 ? ` <span class="badge b-info">${e.quorum_voters + 1}-voter</span>` : '';
+    const rwBadge = e.needs_rework ? ' <span class="badge b-bad">REWORK</span>' : '';
+    const controls = e.enabled ? `
+      <button class="sm" onclick="promote('${esc(e.name)}')">Promote</button>
+      <button class="sm" onclick="demote('${esc(e.name)}')">Demote</button>
+      <button class="sm danger" onclick="quarantine('${esc(e.name)}')">Quarantine</button>
+    ` : '<span class="meta">—</span>';
+
+    return `<tr class="${e.enabled ? '' : 'disabled'}">
+      <td>${dot} <strong>${esc(e.name)}</strong> <span class="meta">(${esc(e.domain)})</span>${qBadge}${rwBadge}</td>
+      <td><span class="badge ${matClass}">${esc(e.maturity)}</span></td>
+      <td>${pinBadge}</td>
+      <td>${e.total_ok} / <span style="color:${e.total_errors ? 'var(--bad)' : 'var(--muted)'}">${e.total_errors}</span></td>
+      <td>${e.flywheel_rows} rows</td>
+      <td>${controls}</td>
+    </tr>`;
+  }).join('');
+
+  renderFeed(st);
+  if (st.telemetry) renderTelemetry(st.telemetry);
+}
+
+function fmtUptime(secs) {
+  const s = Math.max(0, Number(secs) || 0);
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const sec = s % 60;
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(h)}:${pad(m)}:${pad(sec)}`;
+}
+
+function renderTelemetry(t) {
+  const up = fmtUptime(t.uptime_secs);
+  document.getElementById('uptimePill').textContent = `⏱ up ${up}`;
+  document.getElementById('telUptimeSub').textContent = `uptime: ${up}`;
+  document.getElementById('telRate').textContent = `${t.throughput_per_min} runs/min`;
+
+  const h = t.host || {};
+  document.getElementById('telHostMeta').textContent = `${h.os || 'os'}/${h.arch || ''} · ${h.cpus || '?'}c`;
+  document.getElementById('telLoad').textContent = `load ${h.load_1m ?? 0} / ${h.load_5m ?? 0}`;
+  document.getElementById('telMem').textContent = `${h.mem_gb ?? '?'} GB system RAM`;
+
+  const c = t.coach || {};
+  document.getElementById('telCoach').innerHTML = c.autonomous_enabled
+    ? '<span style="color:var(--ok)">● RUNNING</span>'
+    : '<span style="color:var(--muted)">○ STANDBY</span>';
+  document.getElementById('telCoachSub').textContent =
+    `${c.coached_drones || 0} coached · avg ${c.avg_score_pct || 0}%`;
+
+  document.getElementById('telBreadcrumbs').textContent = `${t.breadcrumbs_total ?? 0}`;
+
+  const winMin = Math.round(((t.bucket_secs || 60) * (t.buckets?.length || 24)) / 60);
+  document.getElementById('chartWindow').textContent =
+    winMin >= 120 ? `window: ${Math.round(winMin / 60)}h` : `window: ${winMin}m`;
+
+  renderActivityChart(t.buckets || []);
+
+  const top = t.top_engines || [];
+  const barsEl = document.getElementById('topEnginesBars');
+  if (!top.length) {
+    barsEl.innerHTML = '<div class="meta">Run commands to populate specialist telemetry.</div>';
+  } else {
+    const maxCalls = Math.max(1, ...top.map(x => x.calls));
+    barsEl.innerHTML = top.slice(0, 6).map(x => {
+      const w = Math.max(4, Math.round((x.calls / maxCalls) * 100));
+      return `<div class="bar-row">
+        <div class="bar-name" title="${esc(x.name)}">${esc(x.name)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${w}%"></div></div>
+        <div class="bar-meta">${x.calls} · ${x.avg_ms}ms</div>
+      </div>`;
+    }).join('');
+  }
+}
+
+function renderActivityChart(buckets) {
+  const svg = document.getElementById('activitySvg');
+  const W = 720, H = 210;
+  const padL = 36, padR = 42, padT = 16, padB = 28;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const n = Math.max(1, buckets.length);
+
+  const maxRuns = Math.max(4, ...buckets.map(b => b.total || 0));
+  const maxMs = Math.max(20, ...buckets.map(b => b.avg_ms || 0));
+
+  let out = '';
+  // Horizontal grid lines & Y-axis labels
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + (plotH * i) / 4;
+    const valRuns = Math.round(maxRuns * (1 - i / 4));
+    const valMs = Math.round(maxMs * (1 - i / 4));
+    out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#252f45" stroke-width="1" stroke-dasharray="3,4"/>`;
+    out += `<text x="${padL - 6}" y="${y + 3}" text-anchor="end" fill="#8a96b0" font-size="10">${valRuns}</text>`;
+    out += `<text x="${W - padR + 6}" y="${y + 3}" text-anchor="start" fill="#5b9cf6" font-size="10">${valMs}ms</text>`;
+  }
+
+  const slotW = plotW / n;
+  const barW = Math.max(6, slotW * 0.56);
+  const latPts = [];
+
+  buckets.forEach((b, i) => {
+    const cx = padL + slotW * i + slotW / 2;
+    const okH = ((b.ok || 0) / maxRuns) * plotH;
+    const errH = ((b.err || 0) / maxRuns) * plotH;
+    const yOk = padT + plotH - okH;
+    const yErr = yOk - errH;
+
+    if (okH > 0) {
+      out += `<rect x="${cx - barW / 2}" y="${yOk}" width="${barW}" height="${okH}" rx="2.5" fill="#34d399" fill-opacity="0.82"><title>${esc(b.label)}: ${b.ok} ok, ${b.err} err, avg ${b.avg_ms}ms</title></rect>`;
+    }
+    if (errH > 0) {
+      out += `<rect x="${cx - barW / 2}" y="${yErr}" width="${barW}" height="${errH}" rx="2.5" fill="#f87171" fill-opacity="0.9"><title>${esc(b.label)}: ${b.ok} ok, ${b.err} err, avg ${b.avg_ms}ms</title></rect>`;
+    }
+    if (okH === 0 && errH === 0) {
+      out += `<rect x="${cx - barW / 2}" y="${padT + plotH - 2}" width="${barW}" height="2" rx="1" fill="#252f45"><title>${esc(b.label)}: 0 runs</title></rect>`;
+    }
+
+    const latY = padT + plotH - ((b.avg_ms || 0) / maxMs) * plotH;
+    latPts.push(`${cx.toFixed(1)},${latY.toFixed(1)}`);
+
+    if (i % 4 === 0 || i === n - 1) {
+      out += `<text x="${cx}" y="${H - 8}" text-anchor="middle" fill="#8a96b0" font-size="10">${esc(b.label)}</text>`;
+    }
+  });
+
+  // Latency overlay polyline + dots
+  if (latPts.length > 1) {
+    out += `<polyline fill="none" stroke="#5b9cf6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${latPts.join(' ')}"/>`;
+    buckets.forEach((b, i) => {
+      if ((b.total || 0) > 0) {
+        const cx = padL + slotW * i + slotW / 2;
+        const latY = padT + plotH - ((b.avg_ms || 0) / maxMs) * plotH;
+        out += `<circle cx="${cx}" cy="${latY}" r="3" fill="#0b0e14" stroke="#5b9cf6" stroke-width="2"><title>${esc(b.label)}: avg ${b.avg_ms}ms (max ${b.max_ms}ms)</title></circle>`;
+      }
+    });
+  }
+
+  svg.innerHTML = out;
+}
+
+function renderFeed(st) {
+  const el = document.getElementById('feedBody');
+  if (activeTab === 'audit') {
+    const items = st.recent_audit || [];
+    document.getElementById('feedCount').textContent = `${items.length} recent runs`;
+    if (!items.length) {
+      el.innerHTML = '<div class="feed-item meta">No audit entries yet. Run a prompt above!</div>';
+      return;
+    }
+    el.innerHTML = items.map(a => {
+      const ts = new Date(a.ts_ms).toLocaleTimeString();
+      const dot = a.ok ? '<span class="dot ok"></span>' : '<span class="dot bad"></span>';
+      const engs = (a.engines || []).map(n => `<span class="badge b-info">${esc(n)}</span>`).join(' ');
+      return `<div class="feed-item">
+        <div class="feed-top">
+          <div>${dot} ${engs} ${a.escalated ? '<span class="badge b-purple">escalated</span>' : ''}</div>
+          <div class="meta">${a.elapsed_ms} ms · ${ts}</div>
+        </div>
+        <div class="feed-prompt">${esc(a.prompt)}</div>
+      </div>`;
+    }).join('');
+  } else {
+    const items = st.breadcrumbs || [];
+    document.getElementById('feedCount').textContent = `${items.length} breadcrumbs`;
+    if (!items.length) {
+      el.innerHTML = '<div class="feed-item meta">No breadcrumbs stored yet.</div>';
+      return;
+    }
+    el.innerHTML = items.map(b => {
+      const pin = b.pinned ? '<span class="badge b-warn">pinned</span>' : '';
+      return `<div class="feed-item">
+        <div class="feed-top">
+          <div><strong>${esc(b.key)}</strong> ${pin}</div>
+          <div class="meta">hits=${b.hits} · str=${Number(b.strength).toFixed(1)}</div>
+        </div>
+        <div class="feed-prompt">${esc(JSON.stringify(b.value))}</div>
+      </div>`;
+    }).join('');
+  }
+}
+
+let lastRunFullJson = '';
+let showingRunJson = false;
+
+function formatFriendlyRun(res) {
+  const steps = res?.steps || [];
+  if (!steps.length) return res?.error ? `Error: ${res.error}` : (res?.ok ? 'Done.' : 'No output.');
+  const lines = [];
+  for (const s of steps) {
+    const t = s.target || 'swarm';
+    const o = s.outcome || {};
+    if (o.status === 'needs_confirm') {
+      lines.push(`⚠ ${t}: ${o.reason || 'Confirmation required'} (tick Auto-confirm to run)`);
+      continue;
+    }
+    if (o.status === 'dry_run') { lines.push(`Dry run → ${t}`); continue; }
+    if (o.message && o.status !== 'executed') { lines.push(`✗ ${t}: ${o.message}`); continue; }
+    const r = o.result || {};
+    if (r.corrected) lines.push(`${r.corrected}${r.copied_to_clipboard ? '  (Copied to clipboard ✓)' : ''}`);
+    else if (r.answer) lines.push(r.answer);
+    else if (r.output) lines.push(`${r.app || t}: ${r.output}`);
+    else if (r.top_path) lines.push(`Found ${r.count || 1} match(es):\n${r.top_path}`);
+    else if (r.path) lines.push(`Saved / opened:\n${r.path}`);
+    else if (r.recommended_lead) lines.push(`Pinhead Brain lead: ${r.recommended_lead} (${r.neurons_indexed} neurons · ${r.thalamus_latency_us} µs)`);
+    else if (r.neurons_total !== undefined) lines.push(`Pinhead Brain: ${r.neurons_total} neurons · ${r.approx_ram_mb} MB RAM · ${r.synapses_count} synapses`);
+    else if (r.active_count !== undefined && r.probation_count !== undefined) lines.push(`Colony Nurse: ${r.active_count} active · ${r.probation_count} probation`);
+    else if (r.note) lines.push(r.note);
+    else if (r.url) lines.push(`Opened: ${r.url}`);
+    else {
+      const kv = Object.entries(r).filter(([,v]) => typeof v !== 'object' && String(v).length < 120).slice(0, 6).map(([k,v]) => `${k}: ${v}`);
+      lines.push(kv.length ? kv.join('\n') : `✓ ${t} completed.`);
+    }
+  }
+  return lines.join('\n\n') || 'Done.';
+}
+
+function toggleRunJson() {
+  showingRunJson = !showingRunJson;
+  const out = document.getElementById('runOut');
+  const sum = document.getElementById('runSummary');
+  const btn = document.getElementById('toggleJsonBtn');
+  if (showingRunJson) {
+    out.style.display = 'block';
+    sum.style.display = 'none';
+    btn.textContent = 'Summary';
+  } else {
+    out.style.display = 'none';
+    sum.style.display = 'block';
+    btn.textContent = 'Details {}';
+  }
+}
+
+async function runPrompt() {
+  const prompt = document.getElementById('promptInput').value.trim();
+  if (!prompt) return;
+  const out = document.getElementById('runOut');
+  const sum = document.getElementById('runSummary');
+  const btn = document.getElementById('toggleJsonBtn');
+  showingRunJson = false;
+  out.style.display = 'none';
+  sum.style.display = 'block';
+  sum.textContent = 'Running…';
+  btn.style.display = 'none';
+  const res = await api('/api/run', {
+    prompt,
+    dry_run: document.getElementById('dryRun').checked,
+    auto_confirm: document.getElementById('autoConfirm').checked,
+  });
+  lastRunFullJson = JSON.stringify(res, null, 2);
+  out.textContent = lastRunFullJson;
+  sum.textContent = formatFriendlyRun(res);
+  btn.textContent = 'Details {}';
+  btn.style.display = 'inline-block';
+  refresh();
+}
+
+document.getElementById('promptInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') runPrompt();
+});
+
+async function toggleHalt() {
+  if (currentState?.halted) {
+    await api('/api/resume', {});
+    toast('Colony resumed');
+  } else {
+    await api('/api/halt', { reason: 'halted from Control Centre' });
+    toast('Emergency HALT activated');
+  }
+  refresh();
+}
+
+async function doPin() {
+  const res = await api('/api/safety/pin', {});
+  toast(res.ok ? `Pinned ${res.pinned} engines` : `Pin failed: ${res.error}`);
+  refresh();
+}
+
+async function doVerify() {
+  const res = await api('/api/safety/verify', {});
+  toast(res.ok ? `Verified ${res.entries.length} engines` : `Verify error`);
+  refresh();
+}
+
+async function promote(engine) {
+  const res = await api('/api/safety/promote', { engine });
+  toast(res.ok ? `Promoted ${engine} -> ${res.maturity}` : res.error);
+  refresh();
+}
+
+async function demote(engine) {
+  const res = await api('/api/safety/demote', { engine, reason: 'demoted from Control Centre' });
+  toast(res.ok ? `Demoted ${engine} -> ${res.maturity}` : res.error);
+  refresh();
+}
+
+async function quarantine(engine) {
+  if (!confirm(`Quarantine '${engine}' model? This moves its .mai file into quarantine/.`)) return;
+  const res = await api('/api/safety/quarantine', { engine, reason: 'quarantined from Control Centre' });
+  toast(res.ok ? `Quarantined ${engine}` : res.error);
+  refresh();
+}
+
+refresh();
+setInterval(refresh, 2000);
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[package]
+name = "aiep-mem"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AIEP v0.2 breadcrumb memory & learning store for aiep-swarm (pheromone decay, trails, TSV consolidation)"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
