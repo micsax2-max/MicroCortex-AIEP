@@ -1,0 +1,56 @@
+{
+  "version": "0.1",
+  "max_steps": 4,
+  "max_retries": 0,
+  "max_loaded_models": 16,
+  "idle_timeout_secs": 30,
+  "router": {
+    "kind": "rules",
+    "fallback_engine": "fs"
+  },
+  "guard": {
+    "dedup_window_secs": 10,
+    "max_actions_per_minute": 20,
+    "max_hops": 3,
+    "halt_file": "/tmp/aiep_swarm_demo.halt"
+  },
+  "event_sources": [
+    {
+      "name": "local-events",
+      "command": "/Users/annesaxon/cache/cargo-targets/release/aiep-events",
+      "args": ["events"],
+      "env": {
+        "AIEP_WATCH_DIRS": "/tmp/inbox",
+        "AIEP_POLL_MS": "200"
+      },
+      "enabled": true
+    }
+  ],
+  "triggers": [
+    {
+      "name": "stat-new-file",
+      "event": "fs.created",
+      "prompt": "@fs {\"cmd\":\"stat\",\"path\":{{event.data.path|json}}}",
+      "auto_confirm": false,
+      "enabled": true
+    }
+  ],
+  "engines": [
+    {
+      "name": "fs",
+      "domain": "fs",
+      "command": "/Users/annesaxon/cache/cargo-targets/release/aiep-fs",
+      "args": ["pipe"],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "read_only",
+        "command_tiers": {
+          "stat": "read_only",
+          "list": "read_only"
+        },
+        "allowed_paths": ["/tmp/inbox"]
+      },
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "max_steps": 8,
+  "max_retries": 1,
+  "max_loaded_models": 32,
+  "idle_timeout_secs": 60,
+  "registry_dir": "./registry",
+  "flywheel_dir": "../flywheel_logs",
+  "micro_ai_bin": "/Users/annesaxon/cache/cargo-targets/release/micro-ai",
+  "router": {
+    "kind": "hierarchical",
+    "max_tokens": 32,
+    "fallback_engine": "fs/recent"
+  },
+  "engines": []
+}

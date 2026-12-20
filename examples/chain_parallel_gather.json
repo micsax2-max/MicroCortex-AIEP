@@ -1,0 +1,26 @@
+[
+  {
+    "save_as": "gathered",
+    "parallel": [
+      {
+        "target": "fs",
+        "task": "list files in /tmp/shots",
+        "save_as": "files"
+      },
+      {
+        "target": "sys",
+        "task": "show system info",
+        "save_as": "sys"
+      },
+      {
+        "target": "spell",
+        "task": "{\"cmd\":\"fix\",\"text\":\"teh sworm is posible\"}",
+        "save_as": "fixed"
+      }
+    ]
+  },
+  {
+    "target": "mem",
+    "task": "{\"cmd\":\"drop\",\"key\":\"colony.snapshot\",\"value\":{\"files_count\":{{files.count}},\"os\":{{sys.os|json}},\"cpus\":{{sys.cpus}},\"text\":{{fixed.corrected|json}}},\"tags\":[\"colony\",\"parallel\"],\"source\":\"swarm\"}"
+  }
+]

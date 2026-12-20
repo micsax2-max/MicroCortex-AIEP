@@ -1,0 +1,16 @@
+[
+  {
+    "target": "mem",
+    "task": "{\"cmd\":\"drop\",\"key\":\"pref.blur\",\"value\":6,\"tags\":[\"pref\",\"image\"],\"source\":\"user\",\"pin\":true}",
+    "save_as": "pref"
+  },
+  {
+    "target": "mem",
+    "task": "{\"cmd\":\"drop\",\"key\":\"last.shot\",\"value\":\"/tmp/shots/latest_shot.png\",\"tags\":[\"image\"],\"source\":\"fs\",\"parent_id\":{{pref.id|json}}}",
+    "save_as": "shot"
+  },
+  {
+    "target": "mem",
+    "task": "{\"cmd\":\"trail\",\"id\":{{shot.id|json}}}"
+  }
+]

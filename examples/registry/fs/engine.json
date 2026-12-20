@@ -1,0 +1,18 @@
+{
+  "domain": "fs",
+  "description": "Local filesystem engine (registry base)",
+  "command": "/Users/annesaxon/cache/cargo-targets/release/aiep-fs",
+  "args": ["pipe"],
+  "policy": {
+    "default_tier": "write",
+    "max_auto_tier": "read_only",
+    "command_tiers": {
+      "list": "read_only",
+      "stat": "read_only",
+      "search": "read_only",
+      "find_recent": "read_only",
+      "read_text": "read_only"
+    },
+    "allowed_paths": ["/tmp/shots", "/tmp/demo", "/tmp/inbox"]
+  }
+}

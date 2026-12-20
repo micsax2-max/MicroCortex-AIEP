@@ -1,0 +1,11 @@
+[
+  {
+    "target": "fs",
+    "task": "newest png in /tmp/shots",
+    "save_as": "shot"
+  },
+  {
+    "target": "pcai",
+    "task": "{\"cmd\":\"render_scene\",\"scene\":{\"width\":512,\"height\":512,\"coords\":\"norm\",\"background\":\"#0b1020\",\"layers\":[{\"name\":\"photo\",\"ops\":[{\"op\":\"image\",\"path\":\"{{shot.path}}\",\"x\":0,\"y\":0,\"w\":1,\"h\":1},{\"op\":\"filter\",\"kind\":\"gaussian\",\"radius\":6},{\"op\":\"filter\",\"kind\":\"vignette\",\"strength\":0.45}]}],\"output\":\"/tmp/out/edited_shot.png\"}}"
+  }
+]

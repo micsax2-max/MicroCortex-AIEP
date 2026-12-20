@@ -1,0 +1,12 @@
+[Unit]
+Description=AIEP Swarm Reactive Host Daemon
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/swarm-host --config %h/.config/aiep-swarm/swarm.json watch
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

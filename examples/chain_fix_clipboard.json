@@ -1,0 +1,16 @@
+[
+  {
+    "target": "sys",
+    "task": "{\"cmd\":\"get_clipboard\"}",
+    "save_as": "clip"
+  },
+  {
+    "target": "spell",
+    "task": "{\"cmd\":\"fix\",\"text\":{{clip.content|json}},\"grammar\":true}",
+    "save_as": "fixed"
+  },
+  {
+    "target": "sys",
+    "task": "{\"cmd\":\"set_clipboard\",\"text\":{{fixed.corrected|json}}}"
+  }
+]
