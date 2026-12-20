@@ -1,0 +1,700 @@
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 save in google chrome 2	{"action":"save","cmd":"run"}
+run save in google chrome 2	{"action":"save","cmd":"run"}
+please run save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 run save in google chrome 2	{"action":"save","cmd":"run"}
+please please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 please save in google chrome 2	{"action":"save","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+google chrome 2 close	{"action":"close","cmd":"run"}
+close in google chrome 2	{"action":"close","cmd":"run"}
+please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 close in google chrome 2	{"action":"close","cmd":"run"}
+run close in google chrome 2	{"action":"close","cmd":"run"}
+please run close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 run close in google chrome 2	{"action":"close","cmd":"run"}
+please please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 please close in google chrome 2	{"action":"close","cmd":"run"}
+undo	{"action":"undo","cmd":"run"}
+please undo	{"action":"undo","cmd":"run"}
+google chrome 2 undo	{"action":"undo","cmd":"run"}
+undo in google chrome 2	{"action":"undo","cmd":"run"}
+please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 undo in google chrome 2	{"action":"undo","cmd":"run"}
+run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please run undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 please undo in google chrome 2	{"action":"undo","cmd":"run"}
+redo	{"action":"redo","cmd":"run"}
+please redo	{"action":"redo","cmd":"run"}
+google chrome 2 redo	{"action":"redo","cmd":"run"}
+redo in google chrome 2	{"action":"redo","cmd":"run"}
+please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 redo in google chrome 2	{"action":"redo","cmd":"run"}
+run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please run redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 please redo in google chrome 2	{"action":"redo","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+google chrome 2 stop	{"action":"stop","cmd":"run"}
+stop in google chrome 2	{"action":"stop","cmd":"run"}
+please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 stop in google chrome 2	{"action":"stop","cmd":"run"}
+run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please run stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 please stop in google chrome 2	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 save in google chrome 2	{"action":"save","cmd":"run"}
+run save in google chrome 2	{"action":"save","cmd":"run"}
+please run save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 run save in google chrome 2	{"action":"save","cmd":"run"}
+please please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 please save in google chrome 2	{"action":"save","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+google chrome 2 close	{"action":"close","cmd":"run"}
+close in google chrome 2	{"action":"close","cmd":"run"}
+please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 close in google chrome 2	{"action":"close","cmd":"run"}
+run close in google chrome 2	{"action":"close","cmd":"run"}
+please run close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 run close in google chrome 2	{"action":"close","cmd":"run"}
+please please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 please close in google chrome 2	{"action":"close","cmd":"run"}
+undo	{"action":"undo","cmd":"run"}
+please undo	{"action":"undo","cmd":"run"}
+google chrome 2 undo	{"action":"undo","cmd":"run"}
+undo in google chrome 2	{"action":"undo","cmd":"run"}
+please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 undo in google chrome 2	{"action":"undo","cmd":"run"}
+run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please run undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 please undo in google chrome 2	{"action":"undo","cmd":"run"}
+redo	{"action":"redo","cmd":"run"}
+please redo	{"action":"redo","cmd":"run"}
+google chrome 2 redo	{"action":"redo","cmd":"run"}
+redo in google chrome 2	{"action":"redo","cmd":"run"}
+please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 redo in google chrome 2	{"action":"redo","cmd":"run"}
+run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please run redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 please redo in google chrome 2	{"action":"redo","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+google chrome 2 stop	{"action":"stop","cmd":"run"}
+stop in google chrome 2	{"action":"stop","cmd":"run"}
+please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 stop in google chrome 2	{"action":"stop","cmd":"run"}
+run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please run stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 please stop in google chrome 2	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 save in google chrome 2	{"action":"save","cmd":"run"}
+run save in google chrome 2	{"action":"save","cmd":"run"}
+please run save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 run save in google chrome 2	{"action":"save","cmd":"run"}
+please please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 please save in google chrome 2	{"action":"save","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+google chrome 2 close	{"action":"close","cmd":"run"}
+close in google chrome 2	{"action":"close","cmd":"run"}
+please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 close in google chrome 2	{"action":"close","cmd":"run"}
+run close in google chrome 2	{"action":"close","cmd":"run"}
+please run close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 run close in google chrome 2	{"action":"close","cmd":"run"}
+please please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 please close in google chrome 2	{"action":"close","cmd":"run"}
+undo	{"action":"undo","cmd":"run"}
+please undo	{"action":"undo","cmd":"run"}
+google chrome 2 undo	{"action":"undo","cmd":"run"}
+undo in google chrome 2	{"action":"undo","cmd":"run"}
+please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 undo in google chrome 2	{"action":"undo","cmd":"run"}
+run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please run undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 please undo in google chrome 2	{"action":"undo","cmd":"run"}
+redo	{"action":"redo","cmd":"run"}
+please redo	{"action":"redo","cmd":"run"}
+google chrome 2 redo	{"action":"redo","cmd":"run"}
+redo in google chrome 2	{"action":"redo","cmd":"run"}
+please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 redo in google chrome 2	{"action":"redo","cmd":"run"}
+run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please run redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 please redo in google chrome 2	{"action":"redo","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+google chrome 2 stop	{"action":"stop","cmd":"run"}
+stop in google chrome 2	{"action":"stop","cmd":"run"}
+please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 stop in google chrome 2	{"action":"stop","cmd":"run"}
+run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please run stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 please stop in google chrome 2	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 save in google chrome 2	{"action":"save","cmd":"run"}
+run save in google chrome 2	{"action":"save","cmd":"run"}
+please run save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 run save in google chrome 2	{"action":"save","cmd":"run"}
+please please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 please save in google chrome 2	{"action":"save","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+google chrome 2 close	{"action":"close","cmd":"run"}
+close in google chrome 2	{"action":"close","cmd":"run"}
+please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 close in google chrome 2	{"action":"close","cmd":"run"}
+run close in google chrome 2	{"action":"close","cmd":"run"}
+please run close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 run close in google chrome 2	{"action":"close","cmd":"run"}
+please please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 please close in google chrome 2	{"action":"close","cmd":"run"}
+undo	{"action":"undo","cmd":"run"}
+please undo	{"action":"undo","cmd":"run"}
+google chrome 2 undo	{"action":"undo","cmd":"run"}
+undo in google chrome 2	{"action":"undo","cmd":"run"}
+please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 undo in google chrome 2	{"action":"undo","cmd":"run"}
+run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please run undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 please undo in google chrome 2	{"action":"undo","cmd":"run"}
+redo	{"action":"redo","cmd":"run"}
+please redo	{"action":"redo","cmd":"run"}
+google chrome 2 redo	{"action":"redo","cmd":"run"}
+redo in google chrome 2	{"action":"redo","cmd":"run"}
+please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 redo in google chrome 2	{"action":"redo","cmd":"run"}
+run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please run redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 please redo in google chrome 2	{"action":"redo","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+google chrome 2 stop	{"action":"stop","cmd":"run"}
+stop in google chrome 2	{"action":"stop","cmd":"run"}
+please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 stop in google chrome 2	{"action":"stop","cmd":"run"}
+run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please run stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 please stop in google chrome 2	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 save in google chrome 2	{"action":"save","cmd":"run"}
+run save in google chrome 2	{"action":"save","cmd":"run"}
+please run save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 run save in google chrome 2	{"action":"save","cmd":"run"}
+please please save in google chrome 2	{"action":"save","cmd":"run"}
+google chrome 2 please save in google chrome 2	{"action":"save","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+google chrome 2 close	{"action":"close","cmd":"run"}
+close in google chrome 2	{"action":"close","cmd":"run"}
+please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 close in google chrome 2	{"action":"close","cmd":"run"}
+run close in google chrome 2	{"action":"close","cmd":"run"}
+please run close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 run close in google chrome 2	{"action":"close","cmd":"run"}
+please please close in google chrome 2	{"action":"close","cmd":"run"}
+google chrome 2 please close in google chrome 2	{"action":"close","cmd":"run"}
+undo	{"action":"undo","cmd":"run"}
+please undo	{"action":"undo","cmd":"run"}
+google chrome 2 undo	{"action":"undo","cmd":"run"}
+undo in google chrome 2	{"action":"undo","cmd":"run"}
+please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 undo in google chrome 2	{"action":"undo","cmd":"run"}
+run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please run undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 run undo in google chrome 2	{"action":"undo","cmd":"run"}
+please please undo in google chrome 2	{"action":"undo","cmd":"run"}
+google chrome 2 please undo in google chrome 2	{"action":"undo","cmd":"run"}
+redo	{"action":"redo","cmd":"run"}
+please redo	{"action":"redo","cmd":"run"}
+google chrome 2 redo	{"action":"redo","cmd":"run"}
+redo in google chrome 2	{"action":"redo","cmd":"run"}
+please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 redo in google chrome 2	{"action":"redo","cmd":"run"}
+run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please run redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 run redo in google chrome 2	{"action":"redo","cmd":"run"}
+please please redo in google chrome 2	{"action":"redo","cmd":"run"}
+google chrome 2 please redo in google chrome 2	{"action":"redo","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+google chrome 2 stop	{"action":"stop","cmd":"run"}
+stop in google chrome 2	{"action":"stop","cmd":"run"}
+please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 stop in google chrome 2	{"action":"stop","cmd":"run"}
+run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please run stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 run stop in google chrome 2	{"action":"stop","cmd":"run"}
+please please stop in google chrome 2	{"action":"stop","cmd":"run"}
+google chrome 2 please stop in google chrome 2	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+google chrome 2 status	{"action":"status","cmd":"run"}
+please google chrome 2 status	{"action":"status","cmd":"run"}
+google chrome 2 google chrome 2 status	{"action":"status","cmd":"run"}
+is google chrome 2 running	{"action":"status","cmd":"run"}
+please is google chrome 2 running	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 running	{"action":"status","cmd":"run"}
+check google chrome 2	{"action":"status","cmd":"run"}
+please check google chrome 2	{"action":"status","cmd":"run"}
+google chrome 2 check google chrome 2	{"action":"status","cmd":"run"}
+check if google chrome 2 is open	{"action":"status","cmd":"run"}
+please check if google chrome 2 is open	{"action":"status","cmd":"run"}
+google chrome 2 check if google chrome 2 is open	{"action":"status","cmd":"run"}
+is google chrome 2 open	{"action":"status","cmd":"run"}
+please is google chrome 2 open	{"action":"status","cmd":"run"}
+google chrome 2 is google chrome 2 open	{"action":"status","cmd":"run"}
+open google chrome 2	{"action":"activate","cmd":"run"}
+please open google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 open google chrome 2	{"action":"activate","cmd":"run"}
+launch google chrome 2	{"action":"activate","cmd":"run"}
+please launch google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 launch google chrome 2	{"action":"activate","cmd":"run"}
+activate google chrome 2	{"action":"activate","cmd":"run"}
+please activate google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 activate google chrome 2	{"action":"activate","cmd":"run"}
+show google chrome 2	{"action":"activate","cmd":"run"}
+please show google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 show google chrome 2	{"action":"activate","cmd":"run"}
+start google chrome 2	{"action":"activate","cmd":"run"}
+please start google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 start google chrome 2	{"action":"activate","cmd":"run"}
+switch to google chrome 2	{"action":"activate","cmd":"run"}
+please switch to google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 switch to google chrome 2	{"action":"activate","cmd":"run"}
+bring up google chrome 2	{"action":"activate","cmd":"run"}
+please bring up google chrome 2	{"action":"activate","cmd":"run"}
+google chrome 2 bring up google chrome 2	{"action":"activate","cmd":"run"}
+bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+please bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+google chrome 2 bring google chrome 2 to front	{"action":"activate","cmd":"run"}
+open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 open file in google chrome 2	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+google chrome 2 open file	{"action":"open_file","cmd":"run"}
+run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 run open file in google chrome 2	{"action":"open_file","cmd":"run"}
+please please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+google chrome 2 please open file in google chrome 2	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 open windows	{"action":"list_windows","cmd":"run"}
+what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 what is open in google chrome 2	{"action":"list_windows","cmd":"run"}
+show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+please show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+google chrome 2 show google chrome 2 windows	{"action":"list_windows","cmd":"run"}
+which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+please which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+google chrome 2 which windows are open in google chrome 2	{"action":"list_windows","cmd":"run"}
+what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+please what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+google chrome 2 what windows does google chrome 2 have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+google chrome 2 save	{"action":"save","cmd":"run"}
+save in google chrome 2	{"action":"save","cmd":"run"}
+please save in google chrome 2	{"action":"save","cmd":"run"}

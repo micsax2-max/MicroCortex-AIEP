@@ -1,0 +1,22 @@
+{
+  "description": "Queen-hatched CLI drone for `jq` (4 actions, 6 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "format json",
+    "help",
+    "jq",
+    "jq help",
+    "jq keys",
+    "jq pretty",
+    "jq usage",
+    "jq version",
+    "json keys",
+    "pretty json",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

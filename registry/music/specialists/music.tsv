@@ -1,0 +1,700 @@
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}
+please please pause music	{"action":"pause","cmd":"run"}
+music please pause music	{"action":"pause","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+please play	{"action":"play","cmd":"run"}
+music play	{"action":"play","cmd":"run"}
+play in music	{"action":"play","cmd":"run"}
+please play in music	{"action":"play","cmd":"run"}
+music play in music	{"action":"play","cmd":"run"}
+please play music	{"action":"play","cmd":"run"}
+please please play music	{"action":"play","cmd":"run"}
+music please play music	{"action":"play","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+please playpause	{"action":"playpause","cmd":"run"}
+music playpause	{"action":"playpause","cmd":"run"}
+playpause in music	{"action":"playpause","cmd":"run"}
+please playpause in music	{"action":"playpause","cmd":"run"}
+music playpause in music	{"action":"playpause","cmd":"run"}
+please playpause music	{"action":"playpause","cmd":"run"}
+please please playpause music	{"action":"playpause","cmd":"run"}
+music please playpause music	{"action":"playpause","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+please previous track	{"action":"previous_track","cmd":"run"}
+music previous track	{"action":"previous_track","cmd":"run"}
+previous track in music	{"action":"previous_track","cmd":"run"}
+please previous track in music	{"action":"previous_track","cmd":"run"}
+music previous track in music	{"action":"previous_track","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+music stop	{"action":"stop","cmd":"run"}
+stop in music	{"action":"stop","cmd":"run"}
+please stop in music	{"action":"stop","cmd":"run"}
+music stop in music	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}
+please please pause music	{"action":"pause","cmd":"run"}
+music please pause music	{"action":"pause","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+please play	{"action":"play","cmd":"run"}
+music play	{"action":"play","cmd":"run"}
+play in music	{"action":"play","cmd":"run"}
+please play in music	{"action":"play","cmd":"run"}
+music play in music	{"action":"play","cmd":"run"}
+please play music	{"action":"play","cmd":"run"}
+please please play music	{"action":"play","cmd":"run"}
+music please play music	{"action":"play","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+please playpause	{"action":"playpause","cmd":"run"}
+music playpause	{"action":"playpause","cmd":"run"}
+playpause in music	{"action":"playpause","cmd":"run"}
+please playpause in music	{"action":"playpause","cmd":"run"}
+music playpause in music	{"action":"playpause","cmd":"run"}
+please playpause music	{"action":"playpause","cmd":"run"}
+please please playpause music	{"action":"playpause","cmd":"run"}
+music please playpause music	{"action":"playpause","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+please previous track	{"action":"previous_track","cmd":"run"}
+music previous track	{"action":"previous_track","cmd":"run"}
+previous track in music	{"action":"previous_track","cmd":"run"}
+please previous track in music	{"action":"previous_track","cmd":"run"}
+music previous track in music	{"action":"previous_track","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+music stop	{"action":"stop","cmd":"run"}
+stop in music	{"action":"stop","cmd":"run"}
+please stop in music	{"action":"stop","cmd":"run"}
+music stop in music	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}
+please please pause music	{"action":"pause","cmd":"run"}
+music please pause music	{"action":"pause","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+please play	{"action":"play","cmd":"run"}
+music play	{"action":"play","cmd":"run"}
+play in music	{"action":"play","cmd":"run"}
+please play in music	{"action":"play","cmd":"run"}
+music play in music	{"action":"play","cmd":"run"}
+please play music	{"action":"play","cmd":"run"}
+please please play music	{"action":"play","cmd":"run"}
+music please play music	{"action":"play","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+please playpause	{"action":"playpause","cmd":"run"}
+music playpause	{"action":"playpause","cmd":"run"}
+playpause in music	{"action":"playpause","cmd":"run"}
+please playpause in music	{"action":"playpause","cmd":"run"}
+music playpause in music	{"action":"playpause","cmd":"run"}
+please playpause music	{"action":"playpause","cmd":"run"}
+please please playpause music	{"action":"playpause","cmd":"run"}
+music please playpause music	{"action":"playpause","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+please previous track	{"action":"previous_track","cmd":"run"}
+music previous track	{"action":"previous_track","cmd":"run"}
+previous track in music	{"action":"previous_track","cmd":"run"}
+please previous track in music	{"action":"previous_track","cmd":"run"}
+music previous track in music	{"action":"previous_track","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+music stop	{"action":"stop","cmd":"run"}
+stop in music	{"action":"stop","cmd":"run"}
+please stop in music	{"action":"stop","cmd":"run"}
+music stop in music	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}
+please please pause music	{"action":"pause","cmd":"run"}
+music please pause music	{"action":"pause","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+please play	{"action":"play","cmd":"run"}
+music play	{"action":"play","cmd":"run"}
+play in music	{"action":"play","cmd":"run"}
+please play in music	{"action":"play","cmd":"run"}
+music play in music	{"action":"play","cmd":"run"}
+please play music	{"action":"play","cmd":"run"}
+please please play music	{"action":"play","cmd":"run"}
+music please play music	{"action":"play","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+please playpause	{"action":"playpause","cmd":"run"}
+music playpause	{"action":"playpause","cmd":"run"}
+playpause in music	{"action":"playpause","cmd":"run"}
+please playpause in music	{"action":"playpause","cmd":"run"}
+music playpause in music	{"action":"playpause","cmd":"run"}
+please playpause music	{"action":"playpause","cmd":"run"}
+please please playpause music	{"action":"playpause","cmd":"run"}
+music please playpause music	{"action":"playpause","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+please previous track	{"action":"previous_track","cmd":"run"}
+music previous track	{"action":"previous_track","cmd":"run"}
+previous track in music	{"action":"previous_track","cmd":"run"}
+please previous track in music	{"action":"previous_track","cmd":"run"}
+music previous track in music	{"action":"previous_track","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+music stop	{"action":"stop","cmd":"run"}
+stop in music	{"action":"stop","cmd":"run"}
+please stop in music	{"action":"stop","cmd":"run"}
+music stop in music	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}
+please please pause music	{"action":"pause","cmd":"run"}
+music please pause music	{"action":"pause","cmd":"run"}
+play	{"action":"play","cmd":"run"}
+please play	{"action":"play","cmd":"run"}
+music play	{"action":"play","cmd":"run"}
+play in music	{"action":"play","cmd":"run"}
+please play in music	{"action":"play","cmd":"run"}
+music play in music	{"action":"play","cmd":"run"}
+please play music	{"action":"play","cmd":"run"}
+please please play music	{"action":"play","cmd":"run"}
+music please play music	{"action":"play","cmd":"run"}
+playpause	{"action":"playpause","cmd":"run"}
+please playpause	{"action":"playpause","cmd":"run"}
+music playpause	{"action":"playpause","cmd":"run"}
+playpause in music	{"action":"playpause","cmd":"run"}
+please playpause in music	{"action":"playpause","cmd":"run"}
+music playpause in music	{"action":"playpause","cmd":"run"}
+please playpause music	{"action":"playpause","cmd":"run"}
+please please playpause music	{"action":"playpause","cmd":"run"}
+music please playpause music	{"action":"playpause","cmd":"run"}
+previous track	{"action":"previous_track","cmd":"run"}
+please previous track	{"action":"previous_track","cmd":"run"}
+music previous track	{"action":"previous_track","cmd":"run"}
+previous track in music	{"action":"previous_track","cmd":"run"}
+please previous track in music	{"action":"previous_track","cmd":"run"}
+music previous track in music	{"action":"previous_track","cmd":"run"}
+stop	{"action":"stop","cmd":"run"}
+please stop	{"action":"stop","cmd":"run"}
+music stop	{"action":"stop","cmd":"run"}
+stop in music	{"action":"stop","cmd":"run"}
+please stop in music	{"action":"stop","cmd":"run"}
+music stop in music	{"action":"stop","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+music status	{"action":"status","cmd":"run"}
+please music status	{"action":"status","cmd":"run"}
+music music status	{"action":"status","cmd":"run"}
+is music running	{"action":"status","cmd":"run"}
+please is music running	{"action":"status","cmd":"run"}
+music is music running	{"action":"status","cmd":"run"}
+open music	{"action":"activate","cmd":"run"}
+please open music	{"action":"activate","cmd":"run"}
+music open music	{"action":"activate","cmd":"run"}
+launch music	{"action":"activate","cmd":"run"}
+please launch music	{"action":"activate","cmd":"run"}
+music launch music	{"action":"activate","cmd":"run"}
+activate music	{"action":"activate","cmd":"run"}
+please activate music	{"action":"activate","cmd":"run"}
+music activate music	{"action":"activate","cmd":"run"}
+show music	{"action":"activate","cmd":"run"}
+please show music	{"action":"activate","cmd":"run"}
+music show music	{"action":"activate","cmd":"run"}
+bring music to front	{"action":"activate","cmd":"run"}
+please bring music to front	{"action":"activate","cmd":"run"}
+music bring music to front	{"action":"activate","cmd":"run"}
+open file in music	{"action":"open_file","cmd":"run"}
+please open file in music	{"action":"open_file","cmd":"run"}
+music open file in music	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+music open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+music list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+music open windows	{"action":"list_windows","cmd":"run"}
+what is open in music	{"action":"list_windows","cmd":"run"}
+please what is open in music	{"action":"list_windows","cmd":"run"}
+music what is open in music	{"action":"list_windows","cmd":"run"}
+what windows does music have	{"action":"list_windows","cmd":"run"}
+please what windows does music have	{"action":"list_windows","cmd":"run"}
+music what windows does music have	{"action":"list_windows","cmd":"run"}
+play pause	{"action":"play_pause","cmd":"run"}
+please play pause	{"action":"play_pause","cmd":"run"}
+music play pause	{"action":"play_pause","cmd":"run"}
+pause music	{"action":"play_pause","cmd":"run"}
+please pause music	{"action":"play_pause","cmd":"run"}
+music pause music	{"action":"play_pause","cmd":"run"}
+play music	{"action":"play_pause","cmd":"run"}
+please play music	{"action":"play_pause","cmd":"run"}
+music play music	{"action":"play_pause","cmd":"run"}
+play pause in music	{"action":"play_pause","cmd":"run"}
+please play pause in music	{"action":"play_pause","cmd":"run"}
+music play pause in music	{"action":"play_pause","cmd":"run"}
+next track	{"action":"next_track","cmd":"run"}
+please next track	{"action":"next_track","cmd":"run"}
+music next track	{"action":"next_track","cmd":"run"}
+skip song	{"action":"next_track","cmd":"run"}
+please skip song	{"action":"next_track","cmd":"run"}
+music skip song	{"action":"next_track","cmd":"run"}
+next song	{"action":"next_track","cmd":"run"}
+please next song	{"action":"next_track","cmd":"run"}
+music next song	{"action":"next_track","cmd":"run"}
+now playing	{"action":"now_playing","cmd":"run"}
+please now playing	{"action":"now_playing","cmd":"run"}
+music now playing	{"action":"now_playing","cmd":"run"}
+current track	{"action":"now_playing","cmd":"run"}
+please current track	{"action":"now_playing","cmd":"run"}
+music current track	{"action":"now_playing","cmd":"run"}
+what song	{"action":"now_playing","cmd":"run"}
+please what song	{"action":"now_playing","cmd":"run"}
+music what song	{"action":"now_playing","cmd":"run"}
+close	{"action":"close","cmd":"run"}
+please close	{"action":"close","cmd":"run"}
+music close	{"action":"close","cmd":"run"}
+close in music	{"action":"close","cmd":"run"}
+please close in music	{"action":"close","cmd":"run"}
+music close in music	{"action":"close","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+music save	{"action":"save","cmd":"run"}
+save in music	{"action":"save","cmd":"run"}
+please save in music	{"action":"save","cmd":"run"}
+music save in music	{"action":"save","cmd":"run"}
+pause	{"action":"pause","cmd":"run"}
+please pause	{"action":"pause","cmd":"run"}
+music pause	{"action":"pause","cmd":"run"}
+pause in music	{"action":"pause","cmd":"run"}
+please pause in music	{"action":"pause","cmd":"run"}
+music pause in music	{"action":"pause","cmd":"run"}
+please pause music	{"action":"pause","cmd":"run"}

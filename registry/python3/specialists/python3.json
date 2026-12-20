@@ -1,0 +1,21 @@
+{
+  "description": "Queen-hatched CLI drone for `python3` (4 actions, 26 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "check python syntax",
+    "compile check",
+    "help",
+    "pip list",
+    "python packages",
+    "python3",
+    "python3 help",
+    "python3 usage",
+    "python3 version",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

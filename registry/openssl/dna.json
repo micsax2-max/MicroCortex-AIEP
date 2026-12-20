@@ -1,0 +1,37 @@
+{
+  "name": "openssl",
+  "app": "openssl",
+  "description": "Queen-hatched CLI drone for `openssl` (2 actions, 0 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/openssl",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed openssl version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "openssl version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show openssl CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "openssl help",
+        "openssl usage"
+      ]
+    }
+  ]
+}

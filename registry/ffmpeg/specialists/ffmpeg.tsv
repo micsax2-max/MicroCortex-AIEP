@@ -1,0 +1,700 @@
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg how do i use ffmpeg	{"action":"help","cmd":"run"}
+ffmpeg formats	{"action":"formats","cmd":"run"}
+please ffmpeg formats	{"action":"formats","cmd":"run"}
+ffmpeg ffmpeg formats	{"action":"formats","cmd":"run"}
+list formats	{"action":"formats","cmd":"run"}
+please list formats	{"action":"formats","cmd":"run"}
+ffmpeg list formats	{"action":"formats","cmd":"run"}
+ffmpeg codecs	{"action":"codecs","cmd":"run"}
+please ffmpeg codecs	{"action":"codecs","cmd":"run"}
+ffmpeg ffmpeg codecs	{"action":"codecs","cmd":"run"}
+list codecs	{"action":"codecs","cmd":"run"}
+please list codecs	{"action":"codecs","cmd":"run"}
+ffmpeg list codecs	{"action":"codecs","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+ffmpeg version	{"action":"version","cmd":"run"}
+please ffmpeg version	{"action":"version","cmd":"run"}
+ffmpeg ffmpeg version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+ffmpeg status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+ffmpeg help	{"action":"help","cmd":"run"}
+please ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg help	{"action":"help","cmd":"run"}
+ffmpeg usage	{"action":"help","cmd":"run"}
+please ffmpeg usage	{"action":"help","cmd":"run"}
+ffmpeg ffmpeg usage	{"action":"help","cmd":"run"}
+how do i use ffmpeg	{"action":"help","cmd":"run"}
+please how do i use ffmpeg	{"action":"help","cmd":"run"}

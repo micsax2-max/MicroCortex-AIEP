@@ -1,0 +1,112 @@
+{
+  "name": "git",
+  "app": "git",
+  "description": "Queen-hatched CLI drone for `git` (7 actions, 24 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/git",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed git version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "git version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show git CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "git help",
+        "git usage",
+        "how do i use git"
+      ]
+    },
+    {
+      "name": "status",
+      "description": "Show working tree git status",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "status",
+        "-sb"
+      ],
+      "phrases": [
+        "git status",
+        "repo status"
+      ]
+    },
+    {
+      "name": "branch",
+      "description": "List git branches",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "branch",
+        "-a"
+      ],
+      "phrases": [
+        "git branch",
+        "list branches"
+      ]
+    },
+    {
+      "name": "log",
+      "description": "Show last 10 git commits",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "log",
+        "--oneline",
+        "-n",
+        "10"
+      ],
+      "phrases": [
+        "git log",
+        "recent commits",
+        "show commit history"
+      ]
+    },
+    {
+      "name": "diff",
+      "description": "Show git diff stat",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "diff",
+        "--stat"
+      ],
+      "phrases": [
+        "git diff",
+        "show changes",
+        "what files changed"
+      ]
+    },
+    {
+      "name": "remotes",
+      "description": "List git remotes",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "remote",
+        "-v"
+      ],
+      "phrases": [
+        "git remotes",
+        "list remotes"
+      ]
+    }
+  ]
+}

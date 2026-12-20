@@ -1,0 +1,67 @@
+{
+  "name": "jq",
+  "app": "jq",
+  "description": "Queen-hatched CLI drone for `jq` (4 actions, 6 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/jq",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed jq version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "jq version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show jq CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "jq help",
+        "jq usage",
+        "how do i use jq"
+      ]
+    },
+    {
+      "name": "pretty",
+      "description": "Pretty-print a JSON file",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        ".",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "pretty json",
+        "format json",
+        "jq pretty"
+      ]
+    },
+    {
+      "name": "keys",
+      "description": "List top-level keys of a JSON file",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "keys",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "json keys",
+        "jq keys"
+      ]
+    }
+  ]
+}

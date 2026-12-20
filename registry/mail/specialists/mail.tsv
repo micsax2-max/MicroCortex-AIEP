@@ -1,0 +1,700 @@
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}
+please mail status	{"action":"status","cmd":"run"}
+mail mail status	{"action":"status","cmd":"run"}
+is mail running	{"action":"status","cmd":"run"}
+please is mail running	{"action":"status","cmd":"run"}
+mail is mail running	{"action":"status","cmd":"run"}
+open mail	{"action":"activate","cmd":"run"}
+please open mail	{"action":"activate","cmd":"run"}
+mail open mail	{"action":"activate","cmd":"run"}
+launch mail	{"action":"activate","cmd":"run"}
+please launch mail	{"action":"activate","cmd":"run"}
+mail launch mail	{"action":"activate","cmd":"run"}
+activate mail	{"action":"activate","cmd":"run"}
+please activate mail	{"action":"activate","cmd":"run"}
+mail activate mail	{"action":"activate","cmd":"run"}
+show mail	{"action":"activate","cmd":"run"}
+please show mail	{"action":"activate","cmd":"run"}
+mail show mail	{"action":"activate","cmd":"run"}
+bring mail to front	{"action":"activate","cmd":"run"}
+please bring mail to front	{"action":"activate","cmd":"run"}
+mail bring mail to front	{"action":"activate","cmd":"run"}
+open file in mail	{"action":"open_file","cmd":"run"}
+please open file in mail	{"action":"open_file","cmd":"run"}
+mail open file in mail	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+mail open file	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+mail list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+mail open windows	{"action":"list_windows","cmd":"run"}
+what is open in mail	{"action":"list_windows","cmd":"run"}
+please what is open in mail	{"action":"list_windows","cmd":"run"}
+mail what is open in mail	{"action":"list_windows","cmd":"run"}
+what windows does mail have	{"action":"list_windows","cmd":"run"}
+please what windows does mail have	{"action":"list_windows","cmd":"run"}
+mail what windows does mail have	{"action":"list_windows","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+mail status	{"action":"status","cmd":"run"}

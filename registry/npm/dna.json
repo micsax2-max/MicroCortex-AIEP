@@ -1,0 +1,38 @@
+{
+  "name": "npm",
+  "app": "npm",
+  "description": "Queen-hatched CLI drone for `npm` (2 actions, 0 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/local/bin/npm",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed npm version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "npm version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show npm CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "npm help",
+        "npm usage",
+        "how do i use npm"
+      ]
+    }
+  ]
+}

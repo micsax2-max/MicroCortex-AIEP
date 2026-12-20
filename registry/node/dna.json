@@ -1,0 +1,38 @@
+{
+  "name": "node",
+  "app": "node",
+  "description": "Queen-hatched CLI drone for `node` (2 actions, 40 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/local/bin/node",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed node version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "node version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show node CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "node help",
+        "node usage",
+        "how do i use node"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+calendar list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+calendar open windows	{"action":"list_windows","cmd":"run"}
+what is open in calendar	{"action":"list_windows","cmd":"run"}
+please what is open in calendar	{"action":"list_windows","cmd":"run"}
+calendar what is open in calendar	{"action":"list_windows","cmd":"run"}
+show calendar windows	{"action":"list_windows","cmd":"run"}
+please show calendar windows	{"action":"list_windows","cmd":"run"}
+calendar show calendar windows	{"action":"list_windows","cmd":"run"}
+which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+please which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+calendar which windows are open in calendar	{"action":"list_windows","cmd":"run"}
+what windows does calendar have	{"action":"list_windows","cmd":"run"}
+please what windows does calendar have	{"action":"list_windows","cmd":"run"}
+calendar what windows does calendar have	{"action":"list_windows","cmd":"run"}
+save	{"action":"save","cmd":"run"}
+please save	{"action":"save","cmd":"run"}
+calendar save	{"action":"save","cmd":"run"}
+save in calendar	{"action":"save","cmd":"run"}
+please save in calendar	{"action":"save","cmd":"run"}
+calendar save in calendar	{"action":"save","cmd":"run"}
+run save in calendar	{"action":"save","cmd":"run"}
+please run save in calendar	{"action":"save","cmd":"run"}
+calendar run save in calendar	{"action":"save","cmd":"run"}
+please please save in calendar	{"action":"save","cmd":"run"}
+calendar please save in calendar	{"action":"save","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+calendar status	{"action":"status","cmd":"run"}
+please calendar status	{"action":"status","cmd":"run"}
+calendar calendar status	{"action":"status","cmd":"run"}
+is calendar running	{"action":"status","cmd":"run"}
+please is calendar running	{"action":"status","cmd":"run"}
+calendar is calendar running	{"action":"status","cmd":"run"}
+check calendar	{"action":"status","cmd":"run"}
+please check calendar	{"action":"status","cmd":"run"}
+calendar check calendar	{"action":"status","cmd":"run"}
+check if calendar is open	{"action":"status","cmd":"run"}
+please check if calendar is open	{"action":"status","cmd":"run"}
+calendar check if calendar is open	{"action":"status","cmd":"run"}
+is calendar open	{"action":"status","cmd":"run"}
+please is calendar open	{"action":"status","cmd":"run"}
+calendar is calendar open	{"action":"status","cmd":"run"}
+open calendar	{"action":"activate","cmd":"run"}
+please open calendar	{"action":"activate","cmd":"run"}
+calendar open calendar	{"action":"activate","cmd":"run"}
+launch calendar	{"action":"activate","cmd":"run"}
+please launch calendar	{"action":"activate","cmd":"run"}
+calendar launch calendar	{"action":"activate","cmd":"run"}
+activate calendar	{"action":"activate","cmd":"run"}
+please activate calendar	{"action":"activate","cmd":"run"}
+calendar activate calendar	{"action":"activate","cmd":"run"}
+show calendar	{"action":"activate","cmd":"run"}
+please show calendar	{"action":"activate","cmd":"run"}
+calendar show calendar	{"action":"activate","cmd":"run"}
+start calendar	{"action":"activate","cmd":"run"}
+please start calendar	{"action":"activate","cmd":"run"}
+calendar start calendar	{"action":"activate","cmd":"run"}
+switch to calendar	{"action":"activate","cmd":"run"}
+please switch to calendar	{"action":"activate","cmd":"run"}
+calendar switch to calendar	{"action":"activate","cmd":"run"}
+bring up calendar	{"action":"activate","cmd":"run"}
+please bring up calendar	{"action":"activate","cmd":"run"}
+calendar bring up calendar	{"action":"activate","cmd":"run"}
+bring calendar to front	{"action":"activate","cmd":"run"}
+please bring calendar to front	{"action":"activate","cmd":"run"}
+calendar bring calendar to front	{"action":"activate","cmd":"run"}
+open file in calendar	{"action":"open_file","cmd":"run"}
+please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar open file in calendar	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+calendar open file	{"action":"open_file","cmd":"run"}
+run open file in calendar	{"action":"open_file","cmd":"run"}
+please run open file in calendar	{"action":"open_file","cmd":"run"}
+calendar run open file in calendar	{"action":"open_file","cmd":"run"}
+please please open file in calendar	{"action":"open_file","cmd":"run"}
+calendar please open file in calendar	{"action":"open_file","cmd":"run"}

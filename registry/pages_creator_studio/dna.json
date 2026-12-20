@@ -1,0 +1,52 @@
+{
+  "name": "pages_creator_studio",
+  "app": "Pages Creator Studio",
+  "description": "Queen-hatched micro-AI drone for Pages Creator Studio (4 actions, 10 sdef commands discovered)",
+  "kind": "applescript",
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Pages Creator Studio is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "phrases": [
+        "status",
+        "pages creator studio status",
+        "is pages creator studio running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Pages Creator Studio to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "phrases": [
+        "open pages creator studio",
+        "launch pages creator studio",
+        "activate pages creator studio",
+        "show pages creator studio"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Pages Creator Studio",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open file in pages creator studio",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Pages Creator Studio",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in pages creator studio"
+      ]
+    }
+  ]
+}

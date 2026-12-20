@@ -1,0 +1,82 @@
+{
+  "name": "contacts",
+  "app": "Contacts",
+  "description": "Queen-hatched micro-AI drone for Contacts (5 actions, 8 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Contacts is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "contacts status",
+        "is contacts running",
+        "check contacts",
+        "check if contacts is open",
+        "is contacts open"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Contacts to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open contacts",
+        "launch contacts",
+        "activate contacts",
+        "show contacts",
+        "start contacts",
+        "switch to contacts",
+        "bring up contacts",
+        "bring contacts to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Contacts",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in contacts",
+        "open file",
+        "run open file in contacts",
+        "please open file in contacts"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Contacts",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in contacts",
+        "show contacts windows",
+        "which windows are open in contacts",
+        "what windows does contacts have"
+      ]
+    },
+    {
+      "name": "save",
+      "description": "Save all Contacts changes. Also see the unsaved property for the application class.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to save\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "save",
+        "save in contacts",
+        "run save in contacts",
+        "please save in contacts"
+      ]
+    }
+  ]
+}

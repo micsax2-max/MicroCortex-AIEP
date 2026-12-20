@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Mail (4 actions, 16 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate mail",
+    "is mail running",
+    "launch mail",
+    "list windows",
+    "mail",
+    "mail status",
+    "open file",
+    "open file in mail",
+    "open mail",
+    "open windows",
+    "show mail",
+    "status",
+    "what is open in mail"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

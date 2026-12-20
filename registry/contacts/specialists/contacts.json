@@ -1,0 +1,25 @@
+{
+  "description": "Queen-hatched micro-AI drone for Contacts (5 actions, 8 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate contacts",
+    "contacts",
+    "contacts status",
+    "is contacts running",
+    "launch contacts",
+    "list windows",
+    "open contacts",
+    "open file",
+    "open file in contacts",
+    "open windows",
+    "save",
+    "save in contacts",
+    "show contacts",
+    "status",
+    "what is open in contacts"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

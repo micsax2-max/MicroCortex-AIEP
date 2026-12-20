@@ -1,0 +1,64 @@
+{
+  "name": "ffmpeg",
+  "app": "ffmpeg",
+  "description": "Queen-hatched CLI drone for `ffmpeg` (4 actions, 0 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/opt/homebrew/bin/ffmpeg",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed ffmpeg version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-version"
+      ],
+      "phrases": [
+        "version",
+        "ffmpeg version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show ffmpeg CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-h"
+      ],
+      "phrases": [
+        "help",
+        "ffmpeg help",
+        "ffmpeg usage",
+        "how do i use ffmpeg"
+      ]
+    },
+    {
+      "name": "formats",
+      "description": "List supported media formats",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-formats"
+      ],
+      "phrases": [
+        "ffmpeg formats",
+        "list formats"
+      ]
+    },
+    {
+      "name": "codecs",
+      "description": "List supported codecs",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-codecs"
+      ],
+      "phrases": [
+        "ffmpeg codecs",
+        "list codecs"
+      ]
+    }
+  ]
+}

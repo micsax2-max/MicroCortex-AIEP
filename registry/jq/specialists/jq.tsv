@@ -1,0 +1,700 @@
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}
+please pretty json	{"action":"pretty","cmd":"run"}
+jq pretty json	{"action":"pretty","cmd":"run"}
+format json	{"action":"pretty","cmd":"run"}
+please format json	{"action":"pretty","cmd":"run"}
+jq format json	{"action":"pretty","cmd":"run"}
+jq pretty	{"action":"pretty","cmd":"run"}
+please jq pretty	{"action":"pretty","cmd":"run"}
+jq jq pretty	{"action":"pretty","cmd":"run"}
+json keys	{"action":"keys","cmd":"run"}
+please json keys	{"action":"keys","cmd":"run"}
+jq json keys	{"action":"keys","cmd":"run"}
+jq keys	{"action":"keys","cmd":"run"}
+please jq keys	{"action":"keys","cmd":"run"}
+jq jq keys	{"action":"keys","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+jq version	{"action":"version","cmd":"run"}
+please jq version	{"action":"version","cmd":"run"}
+jq jq version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+jq status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+jq help	{"action":"help","cmd":"run"}
+please jq help	{"action":"help","cmd":"run"}
+jq jq help	{"action":"help","cmd":"run"}
+jq usage	{"action":"help","cmd":"run"}
+please jq usage	{"action":"help","cmd":"run"}
+jq jq usage	{"action":"help","cmd":"run"}
+how do i use jq	{"action":"help","cmd":"run"}
+please how do i use jq	{"action":"help","cmd":"run"}
+jq how do i use jq	{"action":"help","cmd":"run"}
+pretty json	{"action":"pretty","cmd":"run"}

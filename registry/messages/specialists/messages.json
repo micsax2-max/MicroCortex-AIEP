@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Messages (4 actions, 3 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate messages",
+    "is messages running",
+    "launch messages",
+    "list windows",
+    "messages",
+    "messages status",
+    "open file",
+    "open file in messages",
+    "open messages",
+    "open windows",
+    "show messages",
+    "status",
+    "what is open in messages"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

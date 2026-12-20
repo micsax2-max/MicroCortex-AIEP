@@ -1,0 +1,176 @@
+{
+  "name": "music",
+  "app": "Music",
+  "description": "Queen-hatched micro-AI drone for Music (14 actions, 31 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Music is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "music status",
+        "is music running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Music to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open music",
+        "launch music",
+        "activate music",
+        "show music",
+        "bring music to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Music",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in music",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Music",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in music",
+        "what windows does music have"
+      ]
+    },
+    {
+      "name": "play_pause",
+      "description": "Toggle play/pause in Music",
+      "tier": "write",
+      "script": "tell application \"Music\" to playpause\nreturn \"toggled\"",
+      "args": [],
+      "phrases": [
+        "play pause",
+        "pause music",
+        "play music",
+        "play pause in music"
+      ]
+    },
+    {
+      "name": "next_track",
+      "description": "Skip to the next track",
+      "tier": "write",
+      "script": "tell application \"Music\"\n    next track\n    return name of current track\nend tell",
+      "args": [],
+      "phrases": [
+        "next track",
+        "skip song",
+        "next song"
+      ]
+    },
+    {
+      "name": "now_playing",
+      "description": "Show currently playing track",
+      "tier": "read_only",
+      "script": "tell application \"Music\" to return (name of current track) & \" — \" & (artist of current track)",
+      "args": [],
+      "phrases": [
+        "now playing",
+        "current track",
+        "what song"
+      ]
+    },
+    {
+      "name": "close",
+      "description": "Close an object",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to close\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "close",
+        "close in music"
+      ]
+    },
+    {
+      "name": "save",
+      "description": "Save the specified object(s)",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to save\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "save",
+        "save in music"
+      ]
+    },
+    {
+      "name": "pause",
+      "description": "pause playback",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to pause\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "pause",
+        "pause in music",
+        "please pause music"
+      ]
+    },
+    {
+      "name": "play",
+      "description": "play the current track or the specified track or file.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to play\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "play",
+        "play in music",
+        "please play music"
+      ]
+    },
+    {
+      "name": "playpause",
+      "description": "toggle the playing/paused state of the current track",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to playpause\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "playpause",
+        "playpause in music",
+        "please playpause music"
+      ]
+    },
+    {
+      "name": "previous_track",
+      "description": "return to the previous track in the current playlist",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to previous track\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "previous track",
+        "previous track in music"
+      ]
+    },
+    {
+      "name": "stop",
+      "description": "stop playback",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to stop\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "stop",
+        "stop in music"
+      ]
+    }
+  ]
+}

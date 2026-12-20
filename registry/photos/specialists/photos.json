@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Photos (4 actions, 18 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate photos",
+    "is photos running",
+    "launch photos",
+    "list windows",
+    "open file",
+    "open file in photos",
+    "open photos",
+    "open windows",
+    "photos",
+    "photos status",
+    "show photos",
+    "status",
+    "what is open in photos"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

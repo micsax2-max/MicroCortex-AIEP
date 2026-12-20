@@ -1,0 +1,21 @@
+{
+  "description": "Queen-hatched CLI drone for `ffmpeg` (4 actions, 0 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "ffmpeg",
+    "ffmpeg codecs",
+    "ffmpeg formats",
+    "ffmpeg help",
+    "ffmpeg usage",
+    "ffmpeg version",
+    "help",
+    "list codecs",
+    "list formats",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

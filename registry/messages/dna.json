@@ -1,0 +1,59 @@
+{
+  "name": "messages",
+  "app": "Messages",
+  "description": "Queen-hatched micro-AI drone for Messages (4 actions, 3 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Messages is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "messages status",
+        "is messages running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Messages to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open messages",
+        "launch messages",
+        "activate messages",
+        "show messages",
+        "bring messages to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Messages",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in messages",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Messages",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in messages",
+        "what windows does messages have"
+      ]
+    }
+  ]
+}

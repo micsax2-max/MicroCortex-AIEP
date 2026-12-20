@@ -1,0 +1,100 @@
+{
+  "name": "notes",
+  "app": "Notes",
+  "description": "Queen-hatched micro-AI drone for Notes (6 actions, 2 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Notes is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "notes status",
+        "is notes running",
+        "check notes",
+        "check if notes is open",
+        "is notes open"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Notes to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open notes",
+        "launch notes",
+        "activate notes",
+        "show notes",
+        "start notes",
+        "switch to notes",
+        "bring up notes",
+        "bring notes to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Notes",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in notes",
+        "open file",
+        "run open file in notes",
+        "please open file in notes"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Notes",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in notes",
+        "show notes windows",
+        "which windows are open in notes",
+        "what windows does notes have"
+      ]
+    },
+    {
+      "name": "new_note",
+      "description": "Create a new Apple Note",
+      "tier": "write",
+      "script": "tell application \"Notes\"\n    activate\n    make new note at folder \"Notes\" with properties {body:\"{{arg}}\"}\n    return \"created note\"\nend tell",
+      "args": [],
+      "phrases": [
+        "new note",
+        "create note",
+        "add note",
+        "jot down",
+        "write a note",
+        "take a note",
+        "make a note"
+      ]
+    },
+    {
+      "name": "list_notes",
+      "description": "List recent note titles",
+      "tier": "read_only",
+      "script": "tell application \"Notes\" to return name of notes 1 thru (min of {10, count of notes})",
+      "args": [],
+      "phrases": [
+        "list notes",
+        "show notes",
+        "recent notes",
+        "my notes",
+        "check my notes",
+        "hey notes show notes"
+      ]
+    }
+  ]
+}

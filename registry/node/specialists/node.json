@@ -1,0 +1,17 @@
+{
+  "description": "Queen-hatched CLI drone for `node` (2 actions, 40 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "help",
+    "node",
+    "node help",
+    "node usage",
+    "node version",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

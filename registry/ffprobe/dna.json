@@ -1,0 +1,62 @@
+{
+  "name": "ffprobe",
+  "app": "ffprobe",
+  "description": "Queen-hatched CLI drone for `ffprobe` (3 actions, 40 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/opt/homebrew/bin/ffprobe",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed ffprobe version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-version"
+      ],
+      "phrases": [
+        "version",
+        "ffprobe version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show ffprobe CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-h"
+      ],
+      "phrases": [
+        "help",
+        "ffprobe help",
+        "ffprobe usage",
+        "help in ffprobe",
+        "please help ffprobe",
+        "can you run help for ffprobe",
+        "how do i use ffprobe"
+      ]
+    },
+    {
+      "name": "probe",
+      "description": "Inspect media file metadata as JSON",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-v",
+        "quiet",
+        "-print_format",
+        "json",
+        "-show_format",
+        "-show_streams",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "probe media",
+        "media info",
+        "video info",
+        "inspect video metadata"
+      ]
+    }
+  ]
+}

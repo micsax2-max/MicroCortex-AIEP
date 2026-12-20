@@ -1,0 +1,700 @@
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}
+git diff	{"action":"diff","cmd":"run"}
+please git diff	{"action":"diff","cmd":"run"}
+git git diff	{"action":"diff","cmd":"run"}
+show changes	{"action":"diff","cmd":"run"}
+please show changes	{"action":"diff","cmd":"run"}
+git show changes	{"action":"diff","cmd":"run"}
+what files changed	{"action":"diff","cmd":"run"}
+please what files changed	{"action":"diff","cmd":"run"}
+git what files changed	{"action":"diff","cmd":"run"}
+git remotes	{"action":"remotes","cmd":"run"}
+please git remotes	{"action":"remotes","cmd":"run"}
+git git remotes	{"action":"remotes","cmd":"run"}
+list remotes	{"action":"remotes","cmd":"run"}
+please list remotes	{"action":"remotes","cmd":"run"}
+git list remotes	{"action":"remotes","cmd":"run"}
+version	{"action":"version","cmd":"run"}
+please version	{"action":"version","cmd":"run"}
+git version	{"action":"version","cmd":"run"}
+please git version	{"action":"version","cmd":"run"}
+git git version	{"action":"version","cmd":"run"}
+status	{"action":"version","cmd":"run"}
+please status	{"action":"version","cmd":"run"}
+git status	{"action":"version","cmd":"run"}
+help	{"action":"help","cmd":"run"}
+please help	{"action":"help","cmd":"run"}
+git help	{"action":"help","cmd":"run"}
+please git help	{"action":"help","cmd":"run"}
+git git help	{"action":"help","cmd":"run"}
+git usage	{"action":"help","cmd":"run"}
+please git usage	{"action":"help","cmd":"run"}
+git git usage	{"action":"help","cmd":"run"}
+how do i use git	{"action":"help","cmd":"run"}
+please how do i use git	{"action":"help","cmd":"run"}
+git how do i use git	{"action":"help","cmd":"run"}
+git status	{"action":"status","cmd":"run"}
+please git status	{"action":"status","cmd":"run"}
+git git status	{"action":"status","cmd":"run"}
+repo status	{"action":"status","cmd":"run"}
+please repo status	{"action":"status","cmd":"run"}
+git repo status	{"action":"status","cmd":"run"}
+git branch	{"action":"branch","cmd":"run"}
+please git branch	{"action":"branch","cmd":"run"}
+git git branch	{"action":"branch","cmd":"run"}
+list branches	{"action":"branch","cmd":"run"}
+please list branches	{"action":"branch","cmd":"run"}
+git list branches	{"action":"branch","cmd":"run"}
+git log	{"action":"log","cmd":"run"}
+please git log	{"action":"log","cmd":"run"}
+git git log	{"action":"log","cmd":"run"}
+recent commits	{"action":"log","cmd":"run"}
+please recent commits	{"action":"log","cmd":"run"}
+git recent commits	{"action":"log","cmd":"run"}
+show commit history	{"action":"log","cmd":"run"}
+please show commit history	{"action":"log","cmd":"run"}
+git show commit history	{"action":"log","cmd":"run"}

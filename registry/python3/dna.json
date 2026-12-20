@@ -1,0 +1,67 @@
+{
+  "name": "python3",
+  "app": "python3",
+  "description": "Queen-hatched CLI drone for `python3` (4 actions, 26 --help tokens parsed)",
+  "kind": "cli",
+  "binary": "/usr/bin/python3",
+  "actions": [
+    {
+      "name": "version",
+      "description": "Show installed python3 version",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--version"
+      ],
+      "phrases": [
+        "version",
+        "python3 version",
+        "status"
+      ]
+    },
+    {
+      "name": "help",
+      "description": "Show python3 CLI help summary",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "--help"
+      ],
+      "phrases": [
+        "help",
+        "python3 help",
+        "python3 usage"
+      ]
+    },
+    {
+      "name": "list_packages",
+      "description": "List installed Python packages",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-m",
+        "pip",
+        "list"
+      ],
+      "phrases": [
+        "pip list",
+        "python packages"
+      ]
+    },
+    {
+      "name": "check_syntax",
+      "description": "Check Python file syntax with py_compile",
+      "tier": "read_only",
+      "script": "",
+      "args": [
+        "-m",
+        "py_compile",
+        "{{arg}}"
+      ],
+      "phrases": [
+        "check python syntax",
+        "compile check"
+      ]
+    }
+  ]
+}

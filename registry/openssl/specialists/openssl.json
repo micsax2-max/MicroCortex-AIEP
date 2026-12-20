@@ -1,0 +1,17 @@
+{
+  "description": "Queen-hatched CLI drone for `openssl` (2 actions, 0 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "help",
+    "openssl",
+    "openssl help",
+    "openssl usage",
+    "openssl version",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

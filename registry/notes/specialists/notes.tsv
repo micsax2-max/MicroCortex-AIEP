@@ -1,0 +1,700 @@
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}
+notes open file	{"action":"open_file","cmd":"run"}
+run open file in notes	{"action":"open_file","cmd":"run"}
+please run open file in notes	{"action":"open_file","cmd":"run"}
+notes run open file in notes	{"action":"open_file","cmd":"run"}
+please please open file in notes	{"action":"open_file","cmd":"run"}
+notes please open file in notes	{"action":"open_file","cmd":"run"}
+list windows	{"action":"list_windows","cmd":"run"}
+please list windows	{"action":"list_windows","cmd":"run"}
+notes list windows	{"action":"list_windows","cmd":"run"}
+open windows	{"action":"list_windows","cmd":"run"}
+please open windows	{"action":"list_windows","cmd":"run"}
+notes open windows	{"action":"list_windows","cmd":"run"}
+what is open in notes	{"action":"list_windows","cmd":"run"}
+please what is open in notes	{"action":"list_windows","cmd":"run"}
+notes what is open in notes	{"action":"list_windows","cmd":"run"}
+show notes windows	{"action":"list_windows","cmd":"run"}
+please show notes windows	{"action":"list_windows","cmd":"run"}
+notes show notes windows	{"action":"list_windows","cmd":"run"}
+which windows are open in notes	{"action":"list_windows","cmd":"run"}
+please which windows are open in notes	{"action":"list_windows","cmd":"run"}
+notes which windows are open in notes	{"action":"list_windows","cmd":"run"}
+what windows does notes have	{"action":"list_windows","cmd":"run"}
+please what windows does notes have	{"action":"list_windows","cmd":"run"}
+notes what windows does notes have	{"action":"list_windows","cmd":"run"}
+new note	{"action":"new_note","cmd":"run"}
+please new note	{"action":"new_note","cmd":"run"}
+notes new note	{"action":"new_note","cmd":"run"}
+create note	{"action":"new_note","cmd":"run"}
+please create note	{"action":"new_note","cmd":"run"}
+notes create note	{"action":"new_note","cmd":"run"}
+add note	{"action":"new_note","cmd":"run"}
+please add note	{"action":"new_note","cmd":"run"}
+notes add note	{"action":"new_note","cmd":"run"}
+jot down	{"action":"new_note","cmd":"run"}
+please jot down	{"action":"new_note","cmd":"run"}
+notes jot down	{"action":"new_note","cmd":"run"}
+write a note	{"action":"new_note","cmd":"run"}
+please write a note	{"action":"new_note","cmd":"run"}
+notes write a note	{"action":"new_note","cmd":"run"}
+take a note	{"action":"new_note","cmd":"run"}
+please take a note	{"action":"new_note","cmd":"run"}
+notes take a note	{"action":"new_note","cmd":"run"}
+make a note	{"action":"new_note","cmd":"run"}
+please make a note	{"action":"new_note","cmd":"run"}
+notes make a note	{"action":"new_note","cmd":"run"}
+list notes	{"action":"list_notes","cmd":"run"}
+please list notes	{"action":"list_notes","cmd":"run"}
+notes list notes	{"action":"list_notes","cmd":"run"}
+show notes	{"action":"list_notes","cmd":"run"}
+please show notes	{"action":"list_notes","cmd":"run"}
+notes show notes	{"action":"list_notes","cmd":"run"}
+recent notes	{"action":"list_notes","cmd":"run"}
+please recent notes	{"action":"list_notes","cmd":"run"}
+notes recent notes	{"action":"list_notes","cmd":"run"}
+my notes	{"action":"list_notes","cmd":"run"}
+please my notes	{"action":"list_notes","cmd":"run"}
+notes my notes	{"action":"list_notes","cmd":"run"}
+check my notes	{"action":"list_notes","cmd":"run"}
+please check my notes	{"action":"list_notes","cmd":"run"}
+notes check my notes	{"action":"list_notes","cmd":"run"}
+hey notes show notes	{"action":"list_notes","cmd":"run"}
+please hey notes show notes	{"action":"list_notes","cmd":"run"}
+notes hey notes show notes	{"action":"list_notes","cmd":"run"}
+status	{"action":"status","cmd":"run"}
+please status	{"action":"status","cmd":"run"}
+notes status	{"action":"status","cmd":"run"}
+please notes status	{"action":"status","cmd":"run"}
+notes notes status	{"action":"status","cmd":"run"}
+is notes running	{"action":"status","cmd":"run"}
+please is notes running	{"action":"status","cmd":"run"}
+notes is notes running	{"action":"status","cmd":"run"}
+check notes	{"action":"status","cmd":"run"}
+please check notes	{"action":"status","cmd":"run"}
+notes check notes	{"action":"status","cmd":"run"}
+check if notes is open	{"action":"status","cmd":"run"}
+please check if notes is open	{"action":"status","cmd":"run"}
+notes check if notes is open	{"action":"status","cmd":"run"}
+is notes open	{"action":"status","cmd":"run"}
+please is notes open	{"action":"status","cmd":"run"}
+notes is notes open	{"action":"status","cmd":"run"}
+open notes	{"action":"activate","cmd":"run"}
+please open notes	{"action":"activate","cmd":"run"}
+notes open notes	{"action":"activate","cmd":"run"}
+launch notes	{"action":"activate","cmd":"run"}
+please launch notes	{"action":"activate","cmd":"run"}
+notes launch notes	{"action":"activate","cmd":"run"}
+activate notes	{"action":"activate","cmd":"run"}
+please activate notes	{"action":"activate","cmd":"run"}
+notes activate notes	{"action":"activate","cmd":"run"}
+show notes	{"action":"activate","cmd":"run"}
+please show notes	{"action":"activate","cmd":"run"}
+notes show notes	{"action":"activate","cmd":"run"}
+start notes	{"action":"activate","cmd":"run"}
+please start notes	{"action":"activate","cmd":"run"}
+notes start notes	{"action":"activate","cmd":"run"}
+switch to notes	{"action":"activate","cmd":"run"}
+please switch to notes	{"action":"activate","cmd":"run"}
+notes switch to notes	{"action":"activate","cmd":"run"}
+bring up notes	{"action":"activate","cmd":"run"}
+please bring up notes	{"action":"activate","cmd":"run"}
+notes bring up notes	{"action":"activate","cmd":"run"}
+bring notes to front	{"action":"activate","cmd":"run"}
+please bring notes to front	{"action":"activate","cmd":"run"}
+notes bring notes to front	{"action":"activate","cmd":"run"}
+open file in notes	{"action":"open_file","cmd":"run"}
+please open file in notes	{"action":"open_file","cmd":"run"}
+notes open file in notes	{"action":"open_file","cmd":"run"}
+open file	{"action":"open_file","cmd":"run"}
+please open file	{"action":"open_file","cmd":"run"}

@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for QuickEditor (4 actions, 3 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate quickeditor",
+    "is quickeditor running",
+    "launch quickeditor",
+    "list windows",
+    "open file",
+    "open file in quickeditor",
+    "open quickeditor",
+    "open windows",
+    "quickeditor",
+    "quickeditor status",
+    "show quickeditor",
+    "status",
+    "what is open in quickeditor"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

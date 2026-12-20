@@ -1,0 +1,82 @@
+{
+  "name": "quicktime_player",
+  "app": "QuickTime Player",
+  "description": "Queen-hatched micro-AI drone for QuickTime Player (7 actions, 15 sdef commands discovered)",
+  "kind": "applescript",
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if QuickTime Player is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "phrases": [
+        "status",
+        "quicktime player status",
+        "is quicktime player running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring QuickTime Player to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "phrases": [
+        "open quicktime player",
+        "launch quicktime player",
+        "activate quicktime player",
+        "show quicktime player"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in QuickTime Player",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "phrases": [
+        "open file in quicktime player",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in QuickTime Player",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in quicktime player"
+      ]
+    },
+    {
+      "name": "play",
+      "description": "Play the movie.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to play\nreturn \"ok\"",
+      "phrases": [
+        "play",
+        "play in quicktime player"
+      ]
+    },
+    {
+      "name": "pause",
+      "description": "Pause the recording.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to pause\nreturn \"ok\"",
+      "phrases": [
+        "pause",
+        "pause in quicktime player"
+      ]
+    },
+    {
+      "name": "stop",
+      "description": "Stop the movie or recording.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to stop\nreturn \"ok\"",
+      "phrases": [
+        "stop",
+        "stop in quicktime player"
+      ]
+    }
+  ]
+}

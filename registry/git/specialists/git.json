@@ -1,0 +1,27 @@
+{
+  "description": "Queen-hatched CLI drone for `git` (7 actions, 24 --help tokens parsed)",
+  "enabled": true,
+  "keywords": [
+    "git",
+    "git branch",
+    "git diff",
+    "git help",
+    "git log",
+    "git remotes",
+    "git status",
+    "git usage",
+    "git version",
+    "help",
+    "list branches",
+    "list remotes",
+    "recent commits",
+    "repo status",
+    "show changes",
+    "status",
+    "version"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

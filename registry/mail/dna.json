@@ -1,0 +1,59 @@
+{
+  "name": "mail",
+  "app": "Mail",
+  "description": "Queen-hatched micro-AI drone for Mail (4 actions, 16 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Mail is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "mail status",
+        "is mail running"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Mail to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open mail",
+        "launch mail",
+        "activate mail",
+        "show mail",
+        "bring mail to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Mail",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in mail",
+        "open file"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Mail",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in mail",
+        "what windows does mail have"
+      ]
+    }
+  ]
+}

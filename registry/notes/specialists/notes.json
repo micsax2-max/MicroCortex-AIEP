@@ -1,0 +1,29 @@
+{
+  "description": "Queen-hatched micro-AI drone for Notes (6 actions, 2 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate notes",
+    "add note",
+    "create note",
+    "is notes running",
+    "jot down",
+    "launch notes",
+    "list notes",
+    "list windows",
+    "new note",
+    "notes",
+    "notes status",
+    "open file",
+    "open file in notes",
+    "open notes",
+    "open windows",
+    "recent notes",
+    "show notes",
+    "status",
+    "what is open in notes"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Queen-hatched micro-AI drone for Pages Creator Studio (4 actions, 10 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate pages creator studio",
+    "is pages creator studio running",
+    "launch pages creator studio",
+    "list windows",
+    "open file",
+    "open file in pages creator studio",
+    "open pages creator studio",
+    "open windows",
+    "pages creator studio",
+    "pages creator studio status",
+    "pages_creator_studio",
+    "show pages creator studio",
+    "status",
+    "what is open in pages creator studio"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

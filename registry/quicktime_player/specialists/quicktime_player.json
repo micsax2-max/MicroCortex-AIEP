@@ -1,0 +1,30 @@
+{
+  "description": "Queen-hatched micro-AI drone for QuickTime Player (7 actions, 15 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate quicktime player",
+    "is quicktime player running",
+    "launch quicktime player",
+    "list windows",
+    "open file",
+    "open file in quicktime player",
+    "open quicktime player",
+    "open windows",
+    "pause",
+    "pause in quicktime player",
+    "play",
+    "play in quicktime player",
+    "quicktime player",
+    "quicktime player status",
+    "quicktime_player",
+    "show quicktime player",
+    "status",
+    "stop",
+    "stop in quicktime player",
+    "what is open in quicktime player"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

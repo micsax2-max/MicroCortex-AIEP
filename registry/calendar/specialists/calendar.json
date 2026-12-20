@@ -1,0 +1,25 @@
+{
+  "description": "Queen-hatched micro-AI drone for Calendar (5 actions, 8 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate calendar",
+    "calendar",
+    "calendar status",
+    "is calendar running",
+    "launch calendar",
+    "list windows",
+    "open calendar",
+    "open file",
+    "open file in calendar",
+    "open windows",
+    "save",
+    "save in calendar",
+    "show calendar",
+    "status",
+    "what is open in calendar"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}

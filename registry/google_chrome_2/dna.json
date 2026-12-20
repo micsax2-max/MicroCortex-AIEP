@@ -1,0 +1,134 @@
+{
+  "name": "google_chrome_2",
+  "app": "Google Chrome 2",
+  "description": "Queen-hatched micro-AI drone for Google Chrome 2 (9 actions, 23 sdef commands discovered)",
+  "kind": "applescript",
+  "binary": null,
+  "actions": [
+    {
+      "name": "status",
+      "description": "Check if Google Chrome 2 is running and count open windows",
+      "tier": "read_only",
+      "script": "if application \"{{app}}\" is running then\n    tell application \"{{app}}\" to return \"running|windows=\" & (count of windows)\nelse\n    return \"stopped\"\nend if",
+      "args": [],
+      "phrases": [
+        "status",
+        "google chrome 2 status",
+        "is google chrome 2 running",
+        "check google chrome 2",
+        "check if google chrome 2 is open",
+        "is google chrome 2 open"
+      ]
+    },
+    {
+      "name": "activate",
+      "description": "Open or bring Google Chrome 2 to the front",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to activate\nreturn \"activated\"",
+      "args": [],
+      "phrases": [
+        "open google chrome 2",
+        "launch google chrome 2",
+        "activate google chrome 2",
+        "show google chrome 2",
+        "start google chrome 2",
+        "switch to google chrome 2",
+        "bring up google chrome 2",
+        "bring google chrome 2 to front"
+      ]
+    },
+    {
+      "name": "open_file",
+      "description": "Open a file in Google Chrome 2",
+      "tier": "write",
+      "script": "tell application \"{{app}}\"\n    activate\n    open POSIX file \"{{arg}}\"\nend tell\nreturn \"opened\"",
+      "args": [],
+      "phrases": [
+        "open file in google chrome 2",
+        "open file",
+        "run open file in google chrome 2",
+        "please open file in google chrome 2"
+      ]
+    },
+    {
+      "name": "list_windows",
+      "description": "List open window titles in Google Chrome 2",
+      "tier": "read_only",
+      "script": "tell application \"{{app}}\" to return name of every window",
+      "args": [],
+      "phrases": [
+        "list windows",
+        "open windows",
+        "what is open in google chrome 2",
+        "show google chrome 2 windows",
+        "which windows are open in google chrome 2",
+        "what windows does google chrome 2 have"
+      ]
+    },
+    {
+      "name": "save",
+      "description": "Save an object.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to save\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "save",
+        "save in google chrome 2",
+        "run save in google chrome 2",
+        "please save in google chrome 2"
+      ]
+    },
+    {
+      "name": "close",
+      "description": "Close a window.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to close\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "close",
+        "close in google chrome 2",
+        "run close in google chrome 2",
+        "please close in google chrome 2"
+      ]
+    },
+    {
+      "name": "undo",
+      "description": "Undo the last change.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to undo\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "undo",
+        "undo in google chrome 2",
+        "run undo in google chrome 2",
+        "please undo in google chrome 2"
+      ]
+    },
+    {
+      "name": "redo",
+      "description": "Redo the last change.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to redo\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "redo",
+        "redo in google chrome 2",
+        "run redo in google chrome 2",
+        "please redo in google chrome 2"
+      ]
+    },
+    {
+      "name": "stop",
+      "description": "Stop the current tab from loading.",
+      "tier": "write",
+      "script": "tell application \"{{app}}\" to stop\nreturn \"ok\"",
+      "args": [],
+      "phrases": [
+        "stop",
+        "stop in google chrome 2",
+        "run stop in google chrome 2",
+        "please stop in google chrome 2"
+      ]
+    }
+  ]
+}

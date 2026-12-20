@@ -1,0 +1,23 @@
+{
+  "description": "Queen-hatched micro-AI drone for Pages (4 actions, 10 sdef commands discovered)",
+  "enabled": true,
+  "keywords": [
+    "activate pages",
+    "is pages running",
+    "launch pages",
+    "list windows",
+    "open file",
+    "open file in pages",
+    "open pages",
+    "open windows",
+    "pages",
+    "pages status",
+    "show pages",
+    "status",
+    "what is open in pages"
+  ],
+  "maturity": "active",
+  "max_tokens": 128,
+  "nl_fallback_cmd": "nl",
+  "temperature": 0.0
+}
