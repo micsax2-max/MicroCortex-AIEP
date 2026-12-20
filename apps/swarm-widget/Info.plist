@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>SwarmWidget</string>
+    <key>CFBundleDisplayName</key>
+    <string>Swarm Widget</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.aiep.swarm-widget</string>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleExecutable</key>
+    <string>SwarmWidget</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Swarm Widget listens locally for your wake word ("Hey Swarm") to run hands-free commands.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Swarm Widget uses on-device speech recognition to convert your spoken commands for aiep-swarm.</string>
+</dict>
+</plist>

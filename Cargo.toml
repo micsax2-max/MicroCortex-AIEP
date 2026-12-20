@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/swarm-host",
+    "crates/aiep-fs",
+    "crates/aiep-sys",
+    "crates/aiep-proc",
+    "crates/aiep-spell",
+    "crates/aiep-events",
+    "crates/aiep-wm",
+    "crates/aiep-mem",
+    "crates/aiep-find",
+    "crates/aiep-open",
+    "crates/aiep-settings",
+    "crates/aiep-guard",
+    "crates/aiep-medic",
+    "crates/aiep-web",
+    "crates/aiep-clip",
+    "crates/aiep-ask",
+    "crates/aiep-pixelmator",
+    "crates/aiep-drone",
+    "crates/aiep-queen",
+    "crates/aiep-scout",
+    "crates/aiep-dream",
+    "crates/aiep-teach",
+    "crates/aiep-voice",
+    "crates/aiep-coach",
+    "crates/aiep-mesh",
+    "crates/aiep-hive",
+    "crates/aiep-dictate",
+    "crates/aiep-plan",
+    "crates/swarm-ui",
+    "vendor/micro-ai",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
