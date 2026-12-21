@@ -10,7 +10,7 @@ use aiep_core::{
     RenderOptions,
 };
 use aiep_drone::DroneDna;
-use hnsw::{HnswIndex, EMBED_DIM};
+use hnsw::{BinVec, HnswIndex, EMBED_DIM, L0_STRIDE};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 
@@ -236,6 +236,13 @@ impl HiveEngine {
         }
     }
 
+    fn reload_graph(&mut self) {
+        let fresh = load_graph(&self.synapse_path);
+        if !fresh.edges.is_empty() || !fresh.fire_counts.is_empty() || fresh.total_thoughts > 0 {
+            self.graph = fresh;
+        }
+    }
+
     fn save_graph(&self) {
         if let Some(parent) = self.synapse_path.parent() {
             let _ = fs::create_dir_all(parent);
@@ -321,13 +328,15 @@ impl HiveEngine {
         self.index.len()
     }
 
-    /// Grow the Pinhead Brain cortex by inserting up to 1,000,000 specialized micro-neurons into HNSW.
+    /// Grow the Pinhead Brain cortex by inserting up to 10,000,000 binary-quantized micro-neurons into HNSW.
     fn exec_grow_cortex(&mut self, count: usize) -> Result<Value, EngineError> {
-        let n = count.clamp(100, 1_000_000);
+        let n = count.clamp(100, 10_000_000);
         let t0 = Instant::now();
         self.index.reserve_additional(n);
-        if n >= 50_000 && self.index.ef_construction > 32 {
-            self.index.ef_construction = 32;
+        if n >= 500_000 {
+            self.index.ef_construction = 16;
+        } else if n >= 50_000 && self.index.ef_construction > 24 {
+            self.index.ef_construction = 24;
         }
 
         let regions: &[(&str, &[&str], &[&str])] = &[
@@ -342,26 +351,37 @@ impl HiveEngine {
             ("writing", &["grammar", "spelling", "outline", "draft", "email", "notes", "markdown", "report", "title", "tone"], &["proofread", "rewrite", "condense", "expand", "format", "polish", "check", "organize", "tag", "export"]),
             ("network", &["lan", "peer", "mesh", "socket", "dns", "ping", "latency", "packet", "sync", "tunnel"], &["discover", "connect", "delegate", "broadcast", "measure", "route", "mirror", "probe", "verify", "bridge"]),
         ];
-        let modifiers = [
-            "fast", "local", "offline", "precise", "batch", "adaptive", "safe", "minimal",
-            "realtime", "parallel", "verified", "lowpower", "compact", "streaming", "incremental",
-            "semantic", "cached", "guarded", "reactive", "autonomous",
-        ];
+
+        // Precompute domain IDs and 1000 base semantic binary prototypes (10 regions * 10 nouns * 10 verbs)
+        // so growing 10,000,000 neurons performs ZERO heap String allocations in the hot loop!
+        let mut dom_ids = Vec::with_capacity(regions.len());
+        let mut prototypes: Vec<(u32, BinVec)> = Vec::with_capacity(1000);
+        for (region, nouns, verbs) in regions {
+            let did = self.index.ensure_domain(region);
+            dom_ids.push(did);
+            for &noun in *nouns {
+                for &verb in *verbs {
+                    let corpus = format!("{region} {verb} {noun} micro neuron shard");
+                    prototypes.push((did, BinVec::quantize(&embed_text(&corpus))));
+                }
+            }
+        }
 
         let before = self.index.len();
+        let proto_len = prototypes.len();
         for i in 0..n {
-            let (region, nouns, verbs) = regions[i % regions.len()];
-            let noun = nouns[(i / regions.len()) % nouns.len()];
-            let verb = verbs[(i / (regions.len() * nouns.len())) % verbs.len()];
-            let modi = modifiers[(i / (regions.len() * nouns.len() * verbs.len())) % modifiers.len()];
-            let id = format!("cortex/{region}/{verb}_{noun}_{modi}_{i:05}");
-            let corpus = format!("{region} {verb} {noun} {modi} micro neuron shard {id}");
-            self.index.insert(
-                id,
-                "cortex_shard".to_string(),
-                region.to_string(),
-                &embed_text(&corpus),
-            );
+            let (dom_idx, base) = prototypes[i % proto_len];
+            // Deterministically perturb 12 sparse bits per shard so every neuron has a unique
+            // semantic neighborhood around its region/verb/noun prototype.
+            let mut words = base.0;
+            let mut h = (i as u64).wrapping_mul(0x9E37_79B9_7F4A_7C15).wrapping_add(0xBF58_476D_1CE4_E5B9);
+            for _ in 0..12 {
+                h ^= h >> 30;
+                h = h.wrapping_mul(0xBF58_476D_1CE4_E5B9);
+                let bit = (h & 255) as usize;
+                words[bit >> 6] ^= 1u64 << (bit & 63);
+            }
+            self.index.insert_shard(dom_idx, BinVec(words));
         }
 
         let build_ms = t0.elapsed().as_millis();
@@ -369,15 +389,23 @@ impl HiveEngine {
             .index
             .save(&self.hnsw_path)
             .map_err(EngineError::io)?;
+        let ram_bytes = self.index.approx_ram_bytes();
+        let bpn = if !self.index.is_empty() {
+            ram_bytes / self.index.len()
+        } else {
+            0
+        };
 
         Ok(json!({
             "grown": true,
+            "phase": "Phase 3 (1-bit Binary Quantized + Flat u32 Arena)",
             "neurons_before": before,
             "neurons_added": n,
             "neurons_total": self.index.len(),
             "hnsw_max_level": self.index.max_level,
             "build_ms": build_ms,
-            "approx_ram_mb": ((self.index.approx_ram_bytes() as f64 / 1_048_576.0) * 100.0).round() / 100.0,
+            "bytes_per_neuron": bpn,
+            "approx_ram_mb": ((ram_bytes as f64 / 1_048_576.0) * 100.0).round() / 100.0,
             "disk_file": self.hnsw_path.to_string_lossy(),
             "disk_mb": ((disk_bytes as f64 / 1_048_576.0) * 100.0).round() / 100.0,
         }))
@@ -420,8 +448,9 @@ impl HiveEngine {
             brute_us_total += t1.elapsed().as_micros();
 
             let b_set: HashSet<usize> = b_res.iter().map(|(idx, _)| *idx).collect();
-            for (idx, _) in &h_res {
-                if b_set.contains(idx) {
+            let b_cutoff = b_res.last().map(|(_, s)| *s).unwrap_or(0.0);
+            for (idx, sim) in &h_res {
+                if b_set.contains(idx) || *sim >= b_cutoff - 1e-6 {
                     recall_hits += 1;
                 }
             }
@@ -487,10 +516,7 @@ impl HiveEngine {
 
         let wave1: Vec<(String, f32, String)> = raw_hits
             .iter()
-            .map(|&(idx, sim)| {
-                let n = &self.index.nodes[idx];
-                (n.id.clone(), sim, n.kind.clone())
-            })
+            .map(|&(idx, sim)| (self.index.node_id(idx), sim, self.index.node_kind(idx)))
             .collect();
 
         let mut activations: BTreeMap<String, f32> = BTreeMap::new();
@@ -611,7 +637,12 @@ impl HiveEngine {
         let low = trimmed.to_ascii_lowercase();
 
         if low.contains("brain stats") || low.contains("hive stats") || low == "hive status" {
+            self.reload_graph();
             return Ok(self.brain_stats_json());
+        }
+        if low.contains("habits") || low.contains("learned workflows") || low.starts_with("what follows ") {
+            self.reload_graph();
+            return Ok(self.habits_json(trimmed));
         }
         if low.contains("benchmark") {
             return Ok(self.exec_benchmark(default_bench_queries(), default_top_k()));
@@ -631,6 +662,7 @@ impl HiveEngine {
             return Ok(self.exec_sleep_prune(default_decay(), default_min_weight()));
         }
         if low.contains("synapses") || low.contains("show wiring") {
+            self.reload_graph();
             return Ok(self.synapses_json(default_limit()));
         }
         if low.starts_with("wire ") && low.contains(" to ") {
@@ -660,23 +692,71 @@ impl HiveEngine {
     }
 
     fn brain_stats_json(&self) -> Value {
-        let core = self.index.nodes.iter().filter(|n| n.kind == "core").count();
-        let drones = self.index.nodes.iter().filter(|n| n.kind.starts_with("drone:")).count();
-        let shards = self.index.nodes.iter().filter(|n| n.kind == "cortex_shard").count();
+        let (core, drones, shards) = self.index.count_by_kind();
+        let ram_bytes = self.index.approx_ram_bytes();
+        let bpn = if !self.index.is_empty() {
+            ram_bytes / self.index.len()
+        } else {
+            0
+        };
         json!({
+            "phase": "Phase 3 (Binary Quantized + Flat u32 Arena)",
             "neurons_total": self.index.len(),
             "core_neurons": core,
             "drone_neurons": drones,
             "cortex_shards": shards,
             "embedding_dim": EMBED_DIM,
-            "quantization": "int8",
-            "edge_index_type": "u32 (4 bytes)",
+            "quantization": "1-bit binary ([u64; 4], 32 bytes/neuron)",
+            "edge_layout": format!("flat u32 arena (L0_STRIDE={L0_STRIDE})"),
+            "bytes_per_neuron": bpn,
             "hnsw_max_level": self.index.max_level,
-            "approx_ram_mb": ((self.index.approx_ram_bytes() as f64 / 1_048_576.0) * 100.0).round() / 100.0,
+            "approx_ram_mb": ((ram_bytes as f64 / 1_048_576.0) * 100.0).round() / 100.0,
             "synapses_count": self.graph.edges.len(),
             "total_thoughts": self.graph.total_thoughts,
             "hnsw_file": self.hnsw_path.to_string_lossy(),
             "synapse_file": self.synapse_path.to_string_lossy(),
+        })
+    }
+
+    fn habits_json(&self, raw: &str) -> Value {
+        let low = raw.to_ascii_lowercase();
+        if let Some(rest) = low.strip_prefix("what follows ") {
+            let target = rest.trim().trim_end_matches('?').trim();
+            let prefix = format!("{target}->");
+            let mut next: Vec<(String, f32)> = self
+                .graph
+                .edges
+                .iter()
+                .filter_map(|(k, &w)| k.strip_prefix(&prefix).map(|to| (to.to_string(), w)))
+                .collect();
+            next.sort_by(|a, b| b.1.partial_cmp(&a.1).unwrap_or(std::cmp::Ordering::Equal));
+            return json!({
+                "from": target,
+                "predicted_next": next.into_iter().take(8).map(|(to, w)| json!({
+                    "specialist": to,
+                    "weight": ((w as f64) * 100.0).round() / 100.0,
+                })).collect::<Vec<_>>(),
+            });
+        }
+
+        let mut top_fired: Vec<(&String, &u64)> = self.graph.fire_counts.iter().collect();
+        top_fired.sort_by(|a, b| b.1.cmp(a.1));
+        top_fired.truncate(10);
+
+        let mut top_edges: Vec<(&String, &f32)> = self.graph.edges.iter().collect();
+        top_edges.sort_by(|a, b| b.1.partial_cmp(a.1).unwrap_or(std::cmp::Ordering::Equal));
+        top_edges.truncate(12);
+
+        json!({
+            "total_thoughts": self.graph.total_thoughts,
+            "most_active_specialists": top_fired.into_iter().map(|(k, c)| json!({
+                "specialist": k,
+                "fires": c,
+            })).collect::<Vec<_>>(),
+            "strongest_pathways": top_edges.into_iter().map(|(k, w)| json!({
+                "pathway": k,
+                "weight": ((*w as f64) * 100.0).round() / 100.0,
+            })).collect::<Vec<_>>(),
         })
     }
 
