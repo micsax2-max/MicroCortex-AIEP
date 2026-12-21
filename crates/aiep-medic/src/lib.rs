@@ -158,6 +158,123 @@ impl MedicEngine {
         let mut candidates: Vec<(i64, String)> = Vec::new();
         let mut from_memory = false;
 
+        let failure_class = classify_failure(engine, error, explicit_path);
+
+        // Fast-path A: macOS / OS Permission error (never waste time scanning files!)
+        if failure_class == "permission_denied" {
+            let err_low = error.to_ascii_lowercase();
+            let pane = if err_low.contains("screen") || err_low.contains("display") {
+                "System Settings → Privacy & Security → Screen & System Audio Recording"
+            } else if err_low.contains("assistive") || err_low.contains("accessibility") {
+                "System Settings → Privacy & Security → Accessibility"
+            } else {
+                "System Settings → Privacy & Security → Automation"
+            };
+            reasons.push(format!("OS permission blocked '{engine}': {error}"));
+            suggestions.push(format!("Enable permission for SwarmWidget / Terminal in {pane}"));
+            let report = json!({
+                "failure_class": failure_class,
+                "recovered": false,
+                "retry_recommended": false,
+                "recovered_path": Value::Null,
+                "from_memory": false,
+                "stored_solution_key": Value::Null,
+                "query": "",
+                "reasons": reasons,
+                "suggestions": suggestions,
+                "candidates": [],
+            });
+            self.last_diagnosis = Some(report.clone());
+            return Ok(report);
+        }
+
+        // Fast-path B: Target app not running / needs launch -> auto-heal by launching the app!
+        if failure_class == "app_not_running" {
+            let app_name = infer_app_name(engine, error);
+            let mut launched = false;
+            if let Some(ref app) = app_name {
+                #[cfg(target_os = "macos")]
+                {
+                    if let Ok(status) = std::process::Command::new("/usr/bin/open")
+                        .arg("-a")
+                        .arg(app)
+                        .status()
+                    {
+                        if status.success() {
+                            std::thread::sleep(std::time::Duration::from_millis(450));
+                            launched = true;
+                        }
+                    }
+                }
+                if launched {
+                    reasons.push(format!("'{app}' was not running; auto-launched it for retry"));
+                    suggestions.push(format!("retrying '{engine}' now that '{app}' is open"));
+                } else {
+                    reasons.push(format!("'{app}' appears closed or has no open document ({error})"));
+                    suggestions.push(format!("Open '{app}' (with a document if editing) and retry"));
+                }
+            } else {
+                reasons.push(format!("target app not running or no active document ({error})"));
+                suggestions.push("Open the target application and retry".to_string());
+            }
+            let report = json!({
+                "failure_class": failure_class,
+                "recovered": launched,
+                "auto_repaired": launched,
+                "retry_recommended": launched,
+                "repair_action": app_name.map(|a| format!("open -a {a}")),
+                "recovered_path": Value::Null,
+                "from_memory": false,
+                "stored_solution_key": Value::Null,
+                "query": "",
+                "reasons": reasons,
+                "suggestions": suggestions,
+                "candidates": [],
+            });
+            self.last_diagnosis = Some(report.clone());
+            return Ok(report);
+        }
+
+        // Fast-path C: Network / web / peer lookup failure (never scan local disk!)
+        if failure_class == "network_error" {
+            reasons.push(format!("network or web lookup failed for '{engine}': {error}"));
+            suggestions.push("Check internet/LAN connectivity, try `google <topic>`, or run `ping peers`".to_string());
+            let report = json!({
+                "failure_class": failure_class,
+                "recovered": false,
+                "retry_recommended": false,
+                "recovered_path": Value::Null,
+                "from_memory": false,
+                "stored_solution_key": Value::Null,
+                "query": "",
+                "reasons": reasons,
+                "suggestions": suggestions,
+                "candidates": [],
+            });
+            self.last_diagnosis = Some(report.clone());
+            return Ok(report);
+        }
+
+        // Fast-path D: Invalid input / non-file command error (don't scan disk for JSON!)
+        if failure_class == "invalid_command" {
+            reasons.push(format!("command rejected by '{engine}': {error}"));
+            suggestions.push("Rephrase the command or prefix with `plan:` to inspect how the swarm splits it".to_string());
+            let report = json!({
+                "failure_class": failure_class,
+                "recovered": false,
+                "retry_recommended": false,
+                "recovered_path": Value::Null,
+                "from_memory": false,
+                "stored_solution_key": Value::Null,
+                "query": "",
+                "reasons": reasons,
+                "suggestions": suggestions,
+                "candidates": [],
+            });
+            self.last_diagnosis = Some(report.clone());
+            return Ok(report);
+        }
+
         let needle = extract_needle(task, explicit_path);
 
         // 1. Check stored Medic solutions in memory.jsonl first.
@@ -289,7 +406,9 @@ impl MedicEngine {
             .collect();
 
         let report = json!({
+            "failure_class": failure_class,
             "recovered": recovered_path.is_some(),
+            "retry_recommended": recovered_path.is_some(),
             "recovered_path": recovered_path,
             "from_memory": from_memory,
             "stored_solution_key": stored_key,
@@ -604,6 +723,101 @@ fn expand_tilde(raw: &str) -> PathBuf {
     PathBuf::from(trimmed)
 }
 
+fn classify_failure(engine: &str, error: &str, explicit_path: Option<&str>) -> &'static str {
+    let err = error.to_ascii_lowercase();
+    let eng = engine.to_ascii_lowercase();
+
+    if err.contains("-1743")
+        || err.contains("-10827")
+        || err.contains("not authorized")
+        || err.contains("operation not permitted")
+        || err.contains("permission denied")
+        || err.contains("screen recording")
+        || err.contains("not allowed assistive")
+        || err.contains("accessibility")
+    {
+        return "permission_denied";
+    }
+
+    if err.contains("isn't running")
+        || err.contains("isn’t running")
+        || err.contains("not running")
+        || err.contains("-600")
+        || err.contains("can't get document 1")
+        || err.contains("can’t get document 1")
+        || err.contains("no open document")
+    {
+        return "app_not_running";
+    }
+
+    if err.contains("no web summary")
+        || err.contains("timed out")
+        || err.contains("could not resolve host")
+        || err.contains("connection refused")
+        || err.contains("network")
+        || err.contains("curl failed")
+        || err.contains("offline")
+        || matches!(eng.as_str(), "web" | "clip" | "ask" | "mesh")
+    {
+        return "network_error";
+    }
+
+    if explicit_path.is_some()
+        || err.contains("no matches")
+        || err.contains("no such file")
+        || err.contains("notfound")
+        || err.contains("not found")
+        || matches!(eng.as_str(), "find" | "fs")
+    {
+        return "missing_file";
+    }
+
+    if err.contains("invalidinput")
+        || err.contains("invalid ")
+        || err.contains("unknown command")
+        || err.contains("missing field")
+        || err.contains("no file path found")
+        || err.contains("parse")
+    {
+        return "invalid_command";
+    }
+
+    "missing_file"
+}
+
+fn infer_app_name(engine: &str, error: &str) -> Option<String> {
+    let eng = engine.to_ascii_lowercase();
+    let err = error.to_ascii_lowercase();
+    if eng == "pixelmator" || err.contains("pixelmator") {
+        return Some("Pixelmator Pro".to_string());
+    }
+    if eng.starts_with("notes") || err.contains("\"notes\"") {
+        return Some("Notes".to_string());
+    }
+    if eng.starts_with("music") || err.contains("\"music\"") {
+        return Some("Music".to_string());
+    }
+    if eng.starts_with("safari") || err.contains("\"safari\"") {
+        return Some("Safari".to_string());
+    }
+    if eng.starts_with("finder") || err.contains("\"finder\"") {
+        return Some("Finder".to_string());
+    }
+    if eng.starts_with("calendar") || err.contains("\"calendar\"") {
+        return Some("Calendar".to_string());
+    }
+    if eng.starts_with("mail") || err.contains("\"mail\"") {
+        return Some("Mail".to_string());
+    }
+    if let Some((_, name)) = engine.split_once('/') {
+        let mut chars = name.chars();
+        if let Some(first) = chars.next() {
+            return Some(format!("{}{}", first.to_ascii_uppercase(), chars.as_str()));
+        }
+    }
+    None
+}
+
 fn now_ms() -> u64 {
     SystemTime::now()
         .duration_since(UNIX_EPOCH)
@@ -662,5 +876,33 @@ mod tests {
         assert_eq!(res2["recovered_path"], real.to_string_lossy().as_ref());
 
         let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn classifies_non_file_errors_without_scanning_disk() {
+        assert_eq!(
+            classify_failure("wm", "IoError: osascript failed (-10827)", None),
+            "permission_denied"
+        );
+        assert_eq!(
+            classify_failure("screen", "Grant Screen Recording permission", None),
+            "permission_denied"
+        );
+        assert_eq!(
+            classify_failure("pixelmator", "Can't get document 1", None),
+            "app_not_running"
+        );
+        assert_eq!(
+            classify_failure("clip", "NotFound: no web summary found", None),
+            "network_error"
+        );
+        assert_eq!(
+            classify_failure("open", "InvalidInput: no file path found", None),
+            "invalid_command"
+        );
+        assert_eq!(
+            infer_app_name("pixelmator", "Can't get document 1").as_deref(),
+            Some("Pixelmator Pro")
+        );
     }
 }
