@@ -86,21 +86,19 @@ Every crate includes an automated `aiep_core::conformance::verify_engine` unit t
 
 ## 5. Pinhead Brain (`aiep-hive`) & Scaling to 1B Neurons
 
-### Current Measured Architecture (Phase 2 — 1M Neurons)
-`aiep-hive` replaces linear specialist scanning with a sparse **HNSW (Hierarchical Navigable Small World)** vector thalamus:
-- **Embeddings:** 256-dimensional `int8` quantized vectors (`256 bytes` per neuron).
-- **Graph Edges:** 4-byte `u32` neighbor indices (halving graph RAM vs `usize` on 64-bit systems).
-- **Plasticity:** Co-activated neuron pairs strengthen/decay via Hebbian weights stored in `data/synapses.json`, with periodic sleep pruning.
-- **Measured Benchmark (Apple Silicon laptop, single process):**
-  - **Neurons:** `1,000,010` (`33` core + `32` drones + `999,945` cortex shards)
-  - **RAM:** `431.48 MB` (`450.81 MB` persisted at `data/thalamus.hnsw.bin`)
-  - **Query Latency:** `0.96 ms` (`159.65×` faster than brute-force scan)
-  - **Active Sparsity:** `0.07%` of neurons touched per thought
+### Current Measured Architecture (Phase 3 — 10M Neurons in < 1 GB RAM)
+`aiep-hive` replaces linear specialist scanning with a sparse **1-bit Binary Quantized HNSW (`HNSW0004`)** vector thalamus:
+- **Embeddings:** 256-bit binary vectors (`[u64; 4]` = `32 bytes` per neuron, 8.1× smaller than `int8`) scored via 4-instruction CPU `XOR + popcount` Hamming distance.
+- **Graph Edges:** Cache-contiguous flat `u32` Layer-0 arena (`L0_STRIDE = 12`, `48 bytes`) + 4-byte packed `NeuronMeta` (`93 bytes/neuron` total).
+- **Live Hebbian Plasticity (`hebbian.rs`):** Every real command executed by `swarm-host` updates `data/synapses.json` in `<1 ms` (chain LTP `+0.08`, 120s temporal session LTP `+0.05`, mild failure LTD `-0.03`).
+- **Measured Benchmarks (Apple Silicon laptop, pure Rust CPU, zero GPU):**
+  - **1,000,068 neurons:** `88.91 MB` RAM (`85.26 MB` on disk), **`0.105 ms`** query latency, `0.11%` sparsity (`6.9 s` build).
+  - **10,000,068 neurons:** **`888.93 MB` RAM** (`852.53 MB` on disk), **`0.799 ms`** query latency (`30.57×` faster than brute force), **`0.01%` active sparsity** (1,215 of 10M neurons visited).
 
-### Research Roadmap: Scaling to 10M → 1B Neurons
-Because `int8` embeddings + `u32` HNSW scale linearly at ~`430 bytes/neuron`:
-- **10M neurons** ≈ `4.3 GB` RAM (fits in a single workstation; comparable parameter-routing capacity to a small dense LLM while activating <0.01% per query).
-- **1B neurons** ≈ `430 GB` RAM (exceeds consumer desktops).
+### Research Roadmap: Scaling to 100M → 1B Neurons
+At **`93 bytes/neuron`**:
+- **100M neurons** ≈ `8.9 GB` RAM (fits on any 16–32 GB laptop/desktop).
+- **1B neurons** ≈ **`89 GB` RAM** — fits inside a **single 128 GB Mac Studio or Linux server** without even requiring multi-node sharding!
 
 **Recommended Academic / Cluster Research Tracks:**
 1. **Distributed Sharded HNSW over `aiep-mesh`:** Partition the 1B-neuron cortex into $K$ regional shards (e.g. 16 nodes × 62.5M neurons ≈ 27 GB/node) with a lightweight L1 coarse router broadcasting queries in parallel and merging top-$k$ activations.
@@ -119,5 +117,5 @@ Because `int8` embeddings + `u32` HNSW scale linearly at ~`430 bytes/neuron`:
 | **Self-Hatching & Learning** | `aiep-queen`, `aiep-drone`, `aiep-scout`, `aiep-coach`, `aiep-dream`, `aiep-teach` |
 | **OS & File Control** | `aiep-fs`, `aiep-find`, `aiep-open`, `aiep-settings`, `aiep-wm`, `aiep-sys`, `aiep-proc`, `aiep-events` |
 | **Language, Voice & Web** | `aiep-dictate`, `aiep-spell`, `aiep-voice`, `aiep-web`, `aiep-clip`, `aiep-ask` |
-| **Creative & Security** | `aiep-pixelmator`, `aiep-guard`, `aiep-medic` |
+| **Creative, Vision & Security** | `aiep-pixelmator`, `aiep-screen`, `aiep-guard`, `aiep-medic` |
 | **Networking** | `aiep-mesh` |

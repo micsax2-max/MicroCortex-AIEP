@@ -1095,6 +1095,43 @@
       "enabled": true
     },
     {
+      "name": "screen",
+      "domain": "screen",
+      "description": "Screen & Vision OCR Specialist: 100% local on-device macOS screen/window capture and Apple Vision text recognition",
+      "command": "./target/release/aiep-screen",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/screen_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "screen",
+        "screenshot",
+        "ocr",
+        "vision",
+        "read my screen",
+        "read this window",
+        "copy screen text",
+        "capture screen"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "ocr": "read_only",
+          "read": "write",
+          "capture": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
       "name": "wuerfel",
       "domain": "music",
       "description": "Wuerfel 10M Q8 combinatorial & proportional symbolic music composition AI",

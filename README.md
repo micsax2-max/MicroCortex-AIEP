@@ -9,9 +9,10 @@
 **MicroCortex AIEP** explores an alternative to monolithic, cloud-hosted LLMs: instead of sending every keystroke to a massive 100B+ parameter model, it orchestrates a **colony of tiny, specialized micro-AI models** (`.mai` Q8 quantized weights, ~130 KB – 5.3 MB each) over deterministic **AIEP v0.2** Rust engines, coordinated by a **sparse HNSW neural router ("Pinhead Brain")**.
 
 Today, the system runs **100% locally on a single laptop** with:
-- **35 core specialist engines** (files, Finder, system settings, Pixelmator Pro, web search, clipping, dictation, spelling, voice TTS, security guard, medic, multi-step planner, and more)
+- **36 core specialist engines** (files, Finder, system settings, Pixelmator Pro, local Apple Vision screen OCR, web search, clipping, dictation, spelling, voice TTS, security guard, self-healing medic v2, multi-step planner, and more)
 - **32+ self-hatched drones** automatically generated from installed macOS `.sdef` scripting dictionaries and CLI `--help` docs
-- **1,000,010 sparse neurons** in **`431.48 MB` RAM** (`0.96 ms` HNSW lookup, **`159.65×` faster** than brute force, **`0.07%` active sparsity**)
+- **10,000,068 sparse neurons (Phase 3 Binary Quantized HNSW)** in **`888.93 MB` RAM** (`93 bytes/neuron`, **`0.799 ms`** HNSW lookup, **`30.57×` faster** than brute force, **`0.01%` active sparsity**)
+- **Real-time Hebbian learning (`hebbian.rs`)** that strengthens pathways automatically as you use the colony (`hive habits`, `what follows <specialist>`)
 - **A native macOS HUD (`SwarmWidget.app`)** with `⌥Space` quick prompt, on-device `"Hey Swarm"` wake word, and live dictation, backed by a **Colony Control Centre** web dashboard (`swarm-ui`).
 
 ---
@@ -25,12 +26,12 @@ We are releasing **MicroCortex AIEP** under a permissive **MIT / Apache-2.0** li
 2. Research **sparse, biologically-inspired routing** (`aiep-hive`), **Hebbian synaptic plasticity**, **autonomous self-hatching & coaching** (`aiep-queen`, `aiep-scout`, `aiep-coach`, `aiep-dream`), and **AI immune systems** (`aiep-guard`, cryptographic lockfiles, probation/quarantine).
 3. Scale `aiep-hive` + `aiep-mesh` to **10M → 100M → 1B+ distributed neurons** across high-memory machines or LAN clusters.
 
-| Scale Target | Neurons | Est. RAM (4-byte `u32` HNSW + `int8` 256-dim) | Target Hardware |
+| Scale Target | Neurons | RAM (Phase 3: 1-bit Binary `[u64; 4]` + Flat `u32` Arena) | Target Hardware |
 | :--- | ---: | ---: | :--- |
-| **Proven Today** | 1,000,010 | **431.48 MB** (measured) | Any modern laptop |
-| **Near-Term** | 10,000,000 | ~4.3 GB | 16–32 GB workstation |
-| **Lab Scale** | 100,000,000 | ~43 GB | 64–128 GB Mac Studio / Linux server |
-| **Research Goal** | 1,000,000,000 | ~430 GB (sharded over `aiep-mesh`) | Multi-node university cluster / 512 GB+ node |
+| **Proven Today (1M)** | 1,000,068 | **88.91 MB** (measured, `0.105 ms`) | Any laptop or Raspberry Pi |
+| **Proven Today (10M)** | 10,000,068 | **888.93 MB** (measured, `0.799 ms`, `0.01%` sparsity) | **Standard Mac / laptop (< 1 GB!)** |
+| **Near-Term (100M)** | 100,000,000 | ~8.9 GB | 16–32 GB workstation |
+| **Research Goal (1B)** | 1,000,000,000 | **~89 GB** | **Single 128 GB Mac Studio / Linux server** |
 
 ---
 
@@ -66,8 +67,9 @@ flowchart TD
   - `swarm.lock.json` pins SHA-256 digests of every specialist binary and `.mai` model.
   - `aiep-guard` enforces behavioral anomaly detection, risk tiers (`read_only` / `write` / `destructive`), and automatic quarantine for rogue or malfunctioning agents.
   - `aiep-medic` diagnoses failed file lookups/commands, recovers via fuzzy scan, and stores working solutions in memory.
-- **Pinhead Brain (`aiep-hive`):**
-  - 256-dimensional `int8` embeddings indexed by a 4-byte `u32` HNSW graph (`data/thalamus.hnsw.bin`) with Hebbian co-activation weights (`data/synapses.json`) and sleep pruning.
+- **Local On-Device Vision (`aiep-screen`):** Captures the full screen or active window and runs 100% local Apple Vision OCR (`read my screen`, `read this window`, `copy screen text`, `ocr <image>`).
+- **Real-Time Hebbian Plasticity (`swarm-host` ↔ `aiep-hive`):** Every successful multi-step chain and back-to-back workflow strengthens directed synapses in `data/synapses.json` in `<1 ms` (`hive habits`, `what follows find`).
+- **Self-Healing `aiep-medic` v2:** Classifies failures (`permission_denied`, `app_not_running`, `network_error`, `invalid_command`, `missing_file`), auto-launches closed macOS apps and retries automatically, and recalls learned file fixes from memory.
 - **Desktop & Voice Experience:**
   - `swarm-ui`: Browser-based **Colony Control Centre** (`http://127.0.0.1:7420`) with live Activity-vs-Uptime SVG telemetry, clean summaries + JSON `Details {}` toggle, and LAN mesh sync.
   - `SwarmWidget.app`: Native macOS dark HUD (`⌥Space`), `"Hey Swarm"` on-device wake word, spoken confirmations (`NSSpeechSynthesizer`), and **Live Dictation Mode** (`aiep-dictate`).
