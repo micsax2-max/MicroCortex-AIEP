@@ -1,4 +1,5 @@
 pub mod hnsw;
+pub mod knowledge;
 
 use std::collections::{BTreeMap, HashSet};
 use std::fs;
@@ -111,6 +112,21 @@ pub enum HiveCmd {
         #[serde(default = "default_min_weight")]
         min_weight: f32,
     },
+    IngestFolder {
+        path: String,
+        #[serde(default = "default_bench_queries")]
+        max_files: usize,
+    },
+    StudyTopic {
+        topic: String,
+        #[serde(default = "default_limit")]
+        limit: usize,
+    },
+    Recall {
+        query: String,
+        #[serde(default = "default_top_k")]
+        top_k: usize,
+    },
     Nl {
         text: String,
     },
@@ -130,6 +146,7 @@ pub struct HiveEngine {
     mem_path: PathBuf,
     synapse_path: PathBuf,
     hnsw_path: PathBuf,
+    knowledge_path: PathBuf,
     index: HnswIndex,
     graph: SynapticGraph,
     last_thought: Option<Value>,
@@ -194,6 +211,7 @@ impl HiveEngine {
         synapse_path: PathBuf,
         hnsw_path: PathBuf,
     ) -> Self {
+        let knowledge_path = synapse_path.with_file_name("knowledge.jsonl");
         let index = HnswIndex::load(&hnsw_path).unwrap_or_default();
         let mut eng = Self {
             config_path,
@@ -201,6 +219,7 @@ impl HiveEngine {
             mem_path,
             synapse_path,
             hnsw_path,
+            knowledge_path,
             index,
             graph: SynapticGraph::default(),
             last_thought: None,
@@ -644,6 +663,38 @@ impl HiveEngine {
             self.reload_graph();
             return Ok(self.habits_json(trimmed));
         }
+        if low.starts_with("ingest folder ") || low.starts_with("learn folder ") || low.starts_with("ingest ") {
+            let p = trimmed
+                .splitn(2, ' ')
+                .nth(1)
+                .unwrap_or("")
+                .trim()
+                .strip_prefix("folder ")
+                .or_else(|| trimmed.splitn(2, ' ').nth(1).map(str::trim))
+                .unwrap_or("")
+                .trim();
+            return self.exec_ingest_folder(p, 100);
+        }
+        if low.starts_with("study topic ") || low.starts_with("hive study ") {
+            let topic = trimmed[12..].trim().trim_start_matches("topic ").trim();
+            return self.exec_study_topic(topic, 15);
+        }
+        if low.starts_with("what do you know about ")
+            || low.starts_with("hive recall ")
+            || low.starts_with("recall ")
+            || low == "knowledge stats"
+        {
+            let q = if low == "knowledge stats" {
+                ""
+            } else if low.starts_with("what do you know about ") {
+                trimmed[23..].trim().trim_end_matches('?').trim()
+            } else if low.starts_with("hive recall ") {
+                trimmed[12..].trim()
+            } else {
+                trimmed[7..].trim()
+            };
+            return Ok(self.exec_recall(q, default_top_k()));
+        }
         if low.contains("benchmark") {
             return Ok(self.exec_benchmark(default_bench_queries(), default_top_k()));
         }
@@ -715,6 +766,98 @@ impl HiveEngine {
             "total_thoughts": self.graph.total_thoughts,
             "hnsw_file": self.hnsw_path.to_string_lossy(),
             "synapse_file": self.synapse_path.to_string_lossy(),
+        })
+    }
+
+    fn exec_ingest_folder(&mut self, raw_path: &str, max_files: usize) -> Result<Value, EngineError> {
+        let p = expand_tilde(raw_path);
+        let (engrams, added) = knowledge::ingest_folder(&p, &self.knowledge_path, max_files)
+            .map_err(EngineError::io)?;
+        self.wire_engrams(&engrams);
+        let total = knowledge::load_engrams(&self.knowledge_path).len();
+        Ok(json!({
+            "ingested": true,
+            "path": p.to_string_lossy(),
+            "engrams_extracted": engrams.len(),
+            "new_engrams_added": added,
+            "total_knowledge_engrams": total,
+            "knowledge_file": self.knowledge_path.to_string_lossy(),
+            "summary": format!("Ingested {} new knowledge engram(s) from {} ({} total in brain)", added, p.display(), total),
+        }))
+    }
+
+    fn exec_study_topic(&mut self, topic: &str, limit: usize) -> Result<Value, EngineError> {
+        if topic.trim().is_empty() {
+            return Err(EngineError::invalid("topic must not be empty"));
+        }
+        let (engrams, added) = knowledge::study_wikipedia_topic(topic, limit, &self.knowledge_path)
+            .map_err(EngineError::io)?;
+        self.wire_engrams(&engrams);
+        let total = knowledge::load_engrams(&self.knowledge_path).len();
+        let sample_titles: Vec<String> = engrams.iter().take(6).map(|e| e.title.clone()).collect();
+        Ok(json!({
+            "studied": true,
+            "topic": topic,
+            "articles_fetched": engrams.len(),
+            "new_engrams_added": added,
+            "total_knowledge_engrams": total,
+            "sample_titles": sample_titles,
+            "summary": format!("Studied '{}' -> learned {} new engram(s) ({} total in brain)", topic, added, total),
+        }))
+    }
+
+    fn wire_engrams(&mut self, engrams: &[knowledge::Engram]) {
+        self.reload_graph();
+        for e in engrams {
+            let corpus = format!("{} {} {}", e.title, e.topic, e.fact);
+            self.index.insert(
+                e.id.clone(),
+                "knowledge".to_string(),
+                e.topic.clone(),
+                &embed_text(&corpus),
+            );
+        }
+        for win in engrams.windows(2) {
+            let key = format!("{}->{}", win[0].id, win[1].id);
+            let w = self.graph.edges.entry(key).or_insert(0.25);
+            *w = (*w + 0.10).min(3.0);
+        }
+        self.graph.updated_ms = now_ms();
+        self.save_graph();
+    }
+
+    fn exec_recall(&self, query: &str, top_k: usize) -> Value {
+        let total = knowledge::load_engrams(&self.knowledge_path).len();
+        if query.trim().is_empty() {
+            return json!({
+                "total_knowledge_engrams": total,
+                "knowledge_file": self.knowledge_path.to_string_lossy(),
+                "summary": format!("Brain holds {} offline knowledge engram(s)", total),
+            });
+        }
+        let hits = knowledge::recall_knowledge(&self.knowledge_path, query, top_k);
+        let summary = if hits.is_empty() {
+            format!("No offline engrams found for '{query}' yet (try `study topic {query}` or `ingest folder <path>`).")
+        } else {
+            hits.iter()
+                .take(3)
+                .map(|(_, e)| format!("• {}: {}", e.title, e.fact))
+                .collect::<Vec<_>>()
+                .join("\n")
+        };
+        json!({
+            "query": query,
+            "offline": true,
+            "total_knowledge_engrams": total,
+            "matches": hits.into_iter().map(|(score, e)| json!({
+                "score": ((score as f64) * 100.0).round() / 100.0,
+                "title": e.title,
+                "topic": e.topic,
+                "fact": e.fact,
+                "source": e.source,
+            })).collect::<Vec<_>>(),
+            "corrected": summary,
+            "summary": summary,
         })
     }
 
@@ -864,6 +1007,16 @@ fn now_ms() -> u64 {
         .unwrap_or(0)
 }
 
+fn expand_tilde(raw: &str) -> PathBuf {
+    let trimmed = raw.trim().trim_matches(|c| c == '"' || c == '\'');
+    if let Some(rest) = trimmed.strip_prefix("~/") {
+        if let Ok(home) = std::env::var("HOME") {
+            return PathBuf::from(home).join(rest);
+        }
+    }
+    PathBuf::from(trimmed)
+}
+
 fn parse_neuron_count(tok: &str) -> Option<usize> {
     let clean = tok.trim().replace(',', "").to_ascii_lowercase();
     if let Some(num) = clean.strip_suffix('m') {
@@ -929,6 +1082,9 @@ impl AiEngine for HiveEngine {
                 Ok(json!({ "wired": true, "edge": key, "weight": new_w }))
             }
             HiveCmd::SleepPrune { decay, min_weight } => Ok(self.exec_sleep_prune(decay, min_weight)),
+            HiveCmd::IngestFolder { path, max_files } => self.exec_ingest_folder(&path, max_files),
+            HiveCmd::StudyTopic { topic, limit } => self.exec_study_topic(&topic, limit),
+            HiveCmd::Recall { query, top_k } => Ok(self.exec_recall(&query, top_k)),
             HiveCmd::Nl { text } => self.exec_nl(&text),
         }
     }

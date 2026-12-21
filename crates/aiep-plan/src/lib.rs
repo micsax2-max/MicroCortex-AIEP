@@ -180,7 +180,7 @@ pub fn split_compound_clauses(prompt: &str) -> Vec<String> {
             i += 1;
             continue;
         }
-        if in_single || in_double {
+        if in_single || in_double || b >= 0x80 || !lower.is_char_boundary(i) {
             i += 1;
             continue;
         }
@@ -254,6 +254,14 @@ fn extract_open_file_intent(clause: &str) -> Option<(String, Option<String>)> {
         return None;
     }
     let lower = trimmed.to_ascii_lowercase();
+    if lower.contains("ui builder")
+        || lower.contains("ui_builder")
+        || lower.contains("space basic")
+        || lower.contains("space_basic")
+        || lower.contains("video editor")
+    {
+        return None;
+    }
     let prefixes = [
         "open my file called ",
         "open the file called ",

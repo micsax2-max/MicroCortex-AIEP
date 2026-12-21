@@ -1,0 +1,16 @@
+[package]
+name = "card-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Universal Rust card-playing engine ported and extended from card-framework, supporting Traditional/Casino, Rummy/Meld, Trick-Taking, Solitaire, Party, Shedding/Climbing, and TCG/CCG games."
+
+[lib]
+name = "card_engine"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "card-engine-cli"
+path = "src/main.rs"
+
+[dependencies]

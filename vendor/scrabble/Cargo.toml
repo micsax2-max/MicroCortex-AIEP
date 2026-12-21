@@ -1,0 +1,15 @@
+[package]
+name = "scrabble"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "scrabble"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "scrabble-cli"
+path = "src/main.rs"
+
+[dependencies]

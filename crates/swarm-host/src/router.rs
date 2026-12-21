@@ -74,9 +74,113 @@ pub fn parse_find_and_open_chain(prompt: &str, engines: &[EngineSpec]) -> Option
     let has_spell = engines.iter().any(|e| e.enabled && e.name == "spell");
     let has_dictate = engines.iter().any(|e| e.enabled && e.name == "dictate");
     let has_plan = engines.iter().any(|e| e.enabled && e.name == "plan");
+    let has_screen = engines.iter().any(|e| e.enabled && e.name == "screen");
+    let has_play = engines.iter().any(|e| e.enabled && e.name == "play");
+    let has_studio = engines.iter().any(|e| e.enabled && e.name == "studio");
 
     let trimmed = prompt.trim();
     let lower = trimmed.to_ascii_lowercase();
+
+    // 000000l. Custom Rust Creative Studio Bridge ("open ui builder", "open space basic", "open video editor", "scaffold chess ui", "list studio projects")
+    if has_studio && !lower.starts_with("ask ") {
+        let is_studio = lower == "studio info"
+            || lower == "list studio apps"
+            || lower == "list studio projects"
+            || lower == "list ui builder projects"
+            || lower == "list space basic projects"
+            || lower.contains("ui builder")
+            || lower.contains("ui_builder")
+            || lower.contains("egui_studio")
+            || lower.contains("space basic")
+            || lower.contains("space_basic")
+            || lower.contains("video editor")
+            || lower.contains("simple-video-editor")
+            || lower.starts_with("scaffold ")
+            || lower.starts_with("create ui project ");
+        if is_studio {
+            let nl_json = serde_json::json!({ "cmd": "nl", "text": trimmed }).to_string();
+            return Some(vec![RouteStep {
+                target: "studio".to_string(),
+                task: nl_json,
+                save_as: None,
+                parallel: Vec::new(),
+            }]);
+        }
+    }
+
+    // 000000k. Crow's Playground & Self-Play RL Gym ("play tictactoe", "self play ...", "move 5", "guess 1234", "take 2")
+    if has_play && !lower.starts_with("ask ") {
+        let is_play = lower == "play stats"
+            || lower == "game stats"
+            || lower == "play info"
+            || lower == "new game"
+            || lower.starts_with("new game ")
+            || lower.starts_with("play tictactoe")
+            || lower.starts_with("play tic tac toe")
+            || lower.starts_with("play noughts")
+            || lower.starts_with("play codebreaker")
+            || lower.starts_with("play mastermind")
+            || lower.starts_with("play nim")
+            || lower.starts_with("play blackjack")
+            || lower.starts_with("play cards")
+            || lower.starts_with("play scrabble")
+            || lower.starts_with("self play")
+            || lower.starts_with("self-play")
+            || lower.starts_with("train game")
+            || lower.starts_with("guess ")
+            || (lower.starts_with("move ") && trimmed.len() <= 8 && trimmed.chars().any(|c| ('1'..='9').contains(&c)))
+            || (lower.starts_with("take ") && trimmed.len() <= 8 && trimmed.chars().any(|c| ('1'..='3').contains(&c)));
+        if is_play {
+            let nl_json = serde_json::json!({ "cmd": "nl", "text": trimmed }).to_string();
+            return Some(vec![RouteStep {
+                target: "play".to_string(),
+                task: nl_json,
+                save_as: None,
+                parallel: Vec::new(),
+            }]);
+        }
+    }
+
+    // 000000j. Screen & Vision OCR Specialist ("read my screen", "read this window", "copy screen text", "take a screenshot", "ocr <path>")
+    if has_screen && !lower.starts_with("ask ") {
+        let is_screen = lower == "screen info"
+            || lower.starts_with("ocr ")
+            || lower.starts_with("read my screen")
+            || lower.starts_with("read the screen")
+            || lower.starts_with("read screen")
+            || lower.starts_with("see my screen")
+            || lower.starts_with("look at my screen")
+            || lower.starts_with("what is on my screen")
+            || lower.starts_with("what's on my screen")
+            || lower.starts_with("whats on my screen")
+            || lower.starts_with("read active window")
+            || lower.starts_with("read this window")
+            || lower.starts_with("read the window")
+            || lower.starts_with("what is in this window")
+            || lower.starts_with("what's in this window")
+            || lower.starts_with("copy screen text")
+            || lower.starts_with("copy text from screen")
+            || lower.starts_with("copy text from my screen")
+            || lower.starts_with("copy text on screen")
+            || lower.starts_with("copy window text")
+            || lower.starts_with("take a screenshot")
+            || lower.starts_with("take screenshot")
+            || lower.starts_with("capture screen")
+            || lower.starts_with("screenshot")
+            || lower.starts_with("proofread scans")
+            || lower.starts_with("proofread scanned")
+            || lower.starts_with("batch ocr")
+            || lower.starts_with("ocr folder");
+        if is_screen {
+            let nl_json = serde_json::json!({ "cmd": "nl", "text": trimmed }).to_string();
+            return Some(vec![RouteStep {
+                target: "screen".to_string(),
+                task: nl_json,
+                save_as: None,
+                parallel: Vec::new(),
+            }]);
+        }
+    }
 
     // 000000i. Task-Splitter / Planner preview ("plan: ...", "split: ...", "split task ...", "break down ...")
     if has_plan && !lower.starts_with("ask ") {
@@ -148,6 +252,18 @@ pub fn parse_find_and_open_chain(prompt: &str, engines: &[EngineSpec]) -> Option
             || lower == "brain stats"
             || lower == "show synapses"
             || lower == "synapses"
+            || lower == "hive habits"
+            || lower == "learned habits"
+            || lower == "learned workflows"
+            || lower.starts_with("what follows ")
+            || lower.starts_with("ingest folder ")
+            || lower.starts_with("learn folder ")
+            || lower.starts_with("study topic ")
+            || lower.starts_with("hive study ")
+            || lower.starts_with("what do you know about ")
+            || lower.starts_with("hive recall ")
+            || lower.starts_with("recall ")
+            || lower == "knowledge stats"
             || lower.starts_with("sleep prune")
             || (lower.starts_with("wire ") && lower.contains(" to "));
         if is_hive {

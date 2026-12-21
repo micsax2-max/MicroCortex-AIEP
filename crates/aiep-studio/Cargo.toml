@@ -1,0 +1,10 @@
+[package]
+name = "aiep-studio"
+version = "0.1.0"
+edition = "2021"
+description = "AIEP v0.2 Creative Studio Bridge for ui_builder (egui_studio), space_basic, and simple-video-editor"
+
+[dependencies]
+aiep-core = { path = "../../vendor/aiep" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

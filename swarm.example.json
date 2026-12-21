@@ -1015,6 +1015,9 @@
           "think": "write",
           "wire": "write",
           "sleep_prune": "write",
+          "ingest_folder": "write",
+          "study_topic": "write",
+          "recall": "read_only",
           "nl": "write"
         },
         "deny_commands": [],
@@ -1124,6 +1127,81 @@
           "ocr": "read_only",
           "read": "write",
           "capture": "write",
+          "proofread_scans": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "play",
+      "domain": "play",
+      "description": "Crow's Playground & Self-Play RL Gym: interactive Tic-Tac-Toe, Codebreaker, Nim & autonomous Q-learning",
+      "command": "./target/release/aiep-play",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/play_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "play",
+        "tictactoe",
+        "codebreaker",
+        "mastermind",
+        "nim",
+        "self play",
+        "game",
+        "puzzle",
+        "guess"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "stats": "read_only",
+          "new_game": "write",
+          "move_play": "write",
+          "self_play": "write",
+          "nl": "write"
+        },
+        "deny_commands": [],
+        "allowed_paths": []
+      },
+      "enabled": true
+    },
+    {
+      "name": "studio",
+      "domain": "studio",
+      "description": "Creative Studio Bridge: controls ui_builder (egui_studio), space_basic, and simple-video-editor",
+      "command": "./target/release/aiep-studio",
+      "args": [
+        "pipe"
+      ],
+      "model": "./models/studio_nano_q8.mai",
+      "nl_fallback_cmd": "nl",
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "keywords": [
+        "studio",
+        "ui builder",
+        "egui_studio",
+        "space basic",
+        "video editor",
+        "scaffold"
+      ],
+      "policy": {
+        "default_tier": "write",
+        "max_auto_tier": "write",
+        "command_tiers": {
+          "info": "read_only",
+          "list_projects": "read_only",
+          "launch": "write",
+          "scaffold_ui": "write",
           "nl": "write"
         },
         "deny_commands": [],

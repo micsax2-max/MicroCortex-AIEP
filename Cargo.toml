@@ -30,6 +30,8 @@ members = [
     "crates/aiep-dictate",
     "crates/aiep-plan",
     "crates/aiep-screen",
+    "crates/aiep-studio",
+    "crates/aiep-play",
     "crates/swarm-ui",
     "vendor/micro-ai",
 ]

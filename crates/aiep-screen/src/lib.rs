@@ -23,9 +23,10 @@ Read-only:
 - ocr:     { "cmd":"ocr", "path":"~/Desktop/image.png" }
 
 Write:
-- capture: { "cmd":"capture", "mode":"screen|window", "save_path":"~/Desktop/screen.png" }
-- read:    { "cmd":"read", "mode":"screen|window", "copy":false, "keep_image":false }
-- nl:      { "cmd":"nl", "text":"read my screen" }
+- capture:         { "cmd":"capture", "mode":"screen|window", "save_path":"~/Desktop/screen.png" }
+- read:            { "cmd":"read", "mode":"screen|window", "copy":false, "keep_image":false }
+- proofread_scans: { "cmd":"proofread_scans", "folder":"~/Desktop/scans", "combined_doc":true }
+- nl:              { "cmd":"nl", "text":"proofread scans in ~/Desktop/scans" }
 "#;
 
 #[derive(Clone, Debug, Default, Deserialize, Serialize)]
@@ -276,6 +277,16 @@ impl ScreenEngine {
             return self.exec_command(ScreenCmd::Info);
         }
 
+        // Batch scanned-document OCR + offline spell-check proofreading
+        if low.starts_with("proofread scans")
+            || low.starts_with("proofread scanned")
+            || low.starts_with("batch ocr")
+            || low.starts_with("ocr folder")
+        {
+            let folder = extract_folder_arg(trimmed).unwrap_or_else(|| "~/Desktop/scans".to_string());
+            return self.exec_proofread_scans(&folder, None, true, dry_run);
+        }
+
         // Check if an explicit image path was passed ("ocr /path/to/img.png" or "read text from ~/Desktop/foo.png")
         if let Some(img_path) = extract_image_path(trimmed) {
             let copy = low.contains("copy");
@@ -296,6 +307,170 @@ impl ScreenEngine {
         let copy = low.contains("copy") || low.contains("clipboard");
         let keep_image = low.contains("save");
         self.exec_read(mode, copy, keep_image, dry_run)
+    }
+
+    fn exec_proofread_scans(
+        &mut self,
+        folder: &str,
+        out_dir: Option<&str>,
+        combined_doc: bool,
+        dry_run: bool,
+    ) -> Result<Value, EngineError> {
+        let src_dir = expand_tilde(folder);
+        if !src_dir.is_dir() {
+            return Err(EngineError::not_found(format!(
+                "scan folder not found: {}",
+                src_dir.display()
+            )));
+        }
+
+        let mut images: Vec<PathBuf> = fs::read_dir(&src_dir)
+            .map_err(|e| EngineError::io(format!("read scan folder: {e}")))?
+            .flatten()
+            .map(|e| e.path())
+            .filter(|p| p.is_file() && is_scan_image(p))
+            .collect();
+        images.sort();
+
+        let dest_dir = match out_dir {
+            Some(d) if !d.trim().is_empty() => expand_tilde(d),
+            _ => src_dir.join("proofread_output"),
+        };
+
+        if dry_run {
+            return Ok(json!({
+                "dry_run": true,
+                "folder": src_dir.to_string_lossy(),
+                "output_dir": dest_dir.to_string_lossy(),
+                "scans_found": images.len(),
+                "files": images.iter().filter_map(|p| p.file_name().map(|n| n.to_string_lossy().to_string())).collect::<Vec<_>>(),
+                "summary": format!("Found {} scanned image(s) in {} ready for offline OCR + proofreading", images.len(), src_dir.display()),
+            }));
+        }
+
+        if images.is_empty() {
+            return Ok(json!({
+                "folder": src_dir.to_string_lossy(),
+                "pages_processed": 0,
+                "total_fixes_applied": 0,
+                "summary": format!("No scanned images (.png/.jpg/.tiff/.webp/.heic) found in {}", src_dir.display()),
+            }));
+        }
+
+        fs::create_dir_all(&dest_dir)
+            .map_err(|e| EngineError::io(format!("create output dir: {e}")))?;
+
+        let mut speller = aiep_spell::SpellEngine::new();
+        let mut page_reports = Vec::new();
+        let mut combined_buf = String::new();
+        let mut total_fixes = 0usize;
+        let mut total_chars = 0usize;
+        let mut failed = 0usize;
+
+        for (idx, img_path) in images.iter().enumerate() {
+            let fname = img_path
+                .file_name()
+                .map(|n| n.to_string_lossy().to_string())
+                .unwrap_or_else(|| format!("page_{}.png", idx + 1));
+            let stem = img_path
+                .file_stem()
+                .map(|n| n.to_string_lossy().to_string())
+                .unwrap_or_else(|| format!("page_{}", idx + 1));
+
+            match self.run_ocr(img_path) {
+                Ok((raw_text, lines)) => {
+                    let mut corrected_lines = Vec::with_capacity(lines.len());
+                    let mut page_fixes = 0usize;
+                    for line in &lines {
+                        if let Ok(val) = speller.exec_command(aiep_spell::SpellCommand::Fix {
+                            text: line.clone(),
+                            grammar: true,
+                        }) {
+                            let fixed = val
+                                .get("corrected")
+                                .and_then(Value::as_str)
+                                .unwrap_or(line.as_str())
+                                .to_string();
+                            let fixes = val
+                                .get("fixes_applied")
+                                .and_then(Value::as_u64)
+                                .unwrap_or(0) as usize;
+                            page_fixes += fixes;
+                            corrected_lines.push(fixed);
+                        } else {
+                            corrected_lines.push(line.clone());
+                        }
+                    }
+                    let final_text = if corrected_lines.is_empty() {
+                        raw_text
+                    } else {
+                        corrected_lines.join("\n")
+                    };
+                    let out_file = dest_dir.join(format!("{stem}_proofread.txt"));
+                    let _ = fs::write(&out_file, &final_text);
+
+                    total_fixes += page_fixes;
+                    total_chars += final_text.chars().count();
+                    self.captures += 1;
+
+                    if combined_doc {
+                        combined_buf.push_str(&format!(
+                            "## Page {} — {}\n\n{}\n\n",
+                            idx + 1,
+                            fname,
+                            final_text
+                        ));
+                    }
+
+                    page_reports.push(json!({
+                        "page": idx + 1,
+                        "file": fname,
+                        "lines": lines.len(),
+                        "fixes_applied": page_fixes,
+                        "output_file": out_file.to_string_lossy(),
+                        "ok": true,
+                    }));
+                }
+                Err(e) => {
+                    failed += 1;
+                    page_reports.push(json!({
+                        "page": idx + 1,
+                        "file": fname,
+                        "ok": false,
+                        "error": e.message,
+                    }));
+                }
+            }
+        }
+
+        let combined_path = if combined_doc && !combined_buf.is_empty() {
+            let cp = dest_dir.join("proofread_combined.md");
+            let _ = fs::write(&cp, &combined_buf);
+            Some(cp.to_string_lossy().to_string())
+        } else {
+            None
+        };
+
+        let ok_pages = images.len().saturating_sub(failed);
+        let summary = format!(
+            "Proofread {ok_pages}/{} scan(s) ({total_fixes} OCR typo fix(es)) -> {}",
+            images.len(),
+            dest_dir.display()
+        );
+
+        Ok(json!({
+            "folder": src_dir.to_string_lossy(),
+            "output_dir": dest_dir.to_string_lossy(),
+            "combined_file": combined_path,
+            "pages_total": images.len(),
+            "pages_processed": ok_pages,
+            "pages_failed": failed,
+            "total_fixes_applied": total_fixes,
+            "total_chars": total_chars,
+            "pages": page_reports,
+            "corrected": summary,
+            "summary": summary,
+        }))
     }
 }
 
@@ -326,6 +501,15 @@ pub enum ScreenCmd {
         #[serde(default)]
         dry_run: bool,
     },
+    ProofreadScans {
+        folder: String,
+        #[serde(default)]
+        out_dir: Option<String>,
+        #[serde(default = "default_true")]
+        combined_doc: bool,
+        #[serde(default)]
+        dry_run: bool,
+    },
     Nl {
         text: String,
         #[serde(default)]
@@ -335,6 +519,37 @@ pub enum ScreenCmd {
 
 fn default_mode() -> String {
     "screen".to_string()
+}
+
+fn default_true() -> bool {
+    true
+}
+
+fn is_scan_image(p: &Path) -> bool {
+    let ext = p
+        .extension()
+        .and_then(|e| e.to_str())
+        .unwrap_or("")
+        .to_ascii_lowercase();
+    matches!(
+        ext.as_str(),
+        "png" | "jpg" | "jpeg" | "tiff" | "tif" | "webp" | "heic" | "bmp"
+    )
+}
+
+fn extract_folder_arg(text: &str) -> Option<String> {
+    let low = text.to_ascii_lowercase();
+    for marker in [" in ", " from ", " folder ", " ocr "] {
+        if let Some(idx) = low.rfind(marker) {
+            let rest = text[idx + marker.len()..]
+                .trim()
+                .trim_matches(|c: char| matches!(c, '"' | '\'' | '.' | '?' | '!'));
+            if !rest.is_empty() {
+                return Some(rest.to_string());
+            }
+        }
+    }
+    None
 }
 
 fn now_secs() -> u64 {
@@ -504,6 +719,12 @@ impl AiEngine for ScreenEngine {
                 keep_image,
                 dry_run,
             } => self.exec_read(&mode, copy, keep_image, dry_run),
+            ScreenCmd::ProofreadScans {
+                folder,
+                out_dir,
+                combined_doc,
+                dry_run,
+            } => self.exec_proofread_scans(&folder, out_dir.as_deref(), combined_doc, dry_run),
             ScreenCmd::Nl { text, dry_run } => self.exec_nl(&text, dry_run),
         }
     }
