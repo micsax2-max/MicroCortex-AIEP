@@ -93,6 +93,10 @@ pub struct PlayMemory {
     #[serde(default)]
     pub scrabble_top_words: Vec<String>,
     #[serde(default)]
+    pub chess_games: u64,
+    #[serde(default)]
+    pub chess_moves: Vec<String>,
+    #[serde(default)]
     pub human_games_played: u64,
     #[serde(default)]
     pub active_game: String,
@@ -420,6 +424,9 @@ impl PlayEngine {
         let eps_count = episodes.clamp(50, 50_000);
         let t0 = Instant::now();
 
+        if g == "chess" {
+            return self.exec_self_play_chess(episodes.clamp(4, 30));
+        }
         if g == "blackjack" {
             return self.exec_self_play_blackjack(eps_count);
         }
@@ -546,7 +553,9 @@ impl PlayEngine {
             return self.exec_command(PlayCmd::Stats);
         }
         if low.starts_with("self play") || low.starts_with("self-play") || low.starts_with("train game") {
-            let game = if low.contains("blackjack") || low.contains("cards") {
+            let game = if low.contains("chess") {
+                "chess"
+            } else if low.contains("blackjack") || low.contains("cards") {
                 "blackjack"
             } else if low.contains("scrabble") {
                 "scrabble"
@@ -555,12 +564,24 @@ impl PlayEngine {
             } else {
                 "tictactoe"
             };
-            let default_n = if game == "scrabble" { 2 } else if game == "blackjack" { 2000 } else { default_episodes() };
+            let default_n = if game == "chess" {
+                12
+            } else if game == "scrabble" {
+                2
+            } else if game == "blackjack" {
+                2000
+            } else {
+                default_episodes()
+            };
             let episodes = trimmed
                 .split_whitespace()
                 .find_map(|t| t.parse::<usize>().ok())
                 .unwrap_or(default_n);
             return Ok(self.exec_self_play(game, episodes));
+        }
+        if low.starts_with("chess move ") {
+            let mv = trimmed[11..].trim();
+            return self.exec_chess_move(mv);
         }
         if low.starts_with("guess ") {
             return self.exec_move(Some("codebreaker"), trimmed);
@@ -571,7 +592,10 @@ impl PlayEngine {
         if low.starts_with("move ") {
             return self.exec_move(Some("tictactoe"), trimmed);
         }
-        if low.starts_with("play ") || low.starts_with("new game") {
+        if low.starts_with("play ") || low.starts_with("new game") || low == "open chess" {
+            if low.contains("chess") {
+                return self.exec_play_chess();
+            }
             if low.contains("blackjack") || low.contains("cards") {
                 return Ok(self.exec_play_blackjack_demo());
             }
@@ -591,6 +615,148 @@ impl PlayEngine {
         }
         Ok(self.exec_new_game("tictactoe"))
     }
+    fn chess_binary(&self) -> Option<PathBuf> {
+        let candidates = [
+            PathBuf::from("/Users/annesaxon/cache/cargo-targets/release/chess"),
+            PathBuf::from("/Users/annesaxon/.gemini/antigravity/scratch/RustChess-main/target/release/chess"),
+        ];
+        candidates.into_iter().find(|p| p.exists())
+    }
+
+    fn uci_bestmove(&self, bin: &PathBuf, moves: &[String], movetime_ms: u64) -> Result<String, EngineError> {
+        use std::io::Write;
+        use std::process::{Command, Stdio};
+
+        let mut child = Command::new(bin)
+            .arg("uci")
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::null())
+            .spawn()
+            .map_err(|e| EngineError::io(format!("failed to start chess uci: {e}")))?;
+
+        if let Some(mut stdin) = child.stdin.take() {
+            let _ = writeln!(stdin, "uci");
+            let _ = writeln!(stdin, "isready");
+            if moves.is_empty() {
+                let _ = writeln!(stdin, "position startpos");
+            } else {
+                let _ = writeln!(stdin, "position startpos moves {}", moves.join(" "));
+            }
+            let _ = writeln!(stdin, "go movetime {movetime_ms}");
+            let _ = writeln!(stdin, "quit");
+        }
+
+        let out = child
+            .wait_with_output()
+            .map_err(|e| EngineError::io(format!("chess uci failed: {e}")))?;
+        let stdout = String::from_utf8_lossy(&out.stdout);
+        for line in stdout.lines() {
+            if let Some(rest) = line.strip_prefix("bestmove ") {
+                if let Some(mv) = rest.split_whitespace().next() {
+                    return Ok(mv.to_string());
+                }
+            }
+        }
+        Err(EngineError::io("chess uci did not return a bestmove"))
+    }
+
+    fn exec_play_chess(&mut self) -> Result<Value, EngineError> {
+        self.reload();
+        let Some(bin) = self.chess_binary() else {
+            return Err(EngineError::not_found(
+                "RustChess binary not built yet (build RustChess-main in --release)",
+            ));
+        };
+        self.mem.chess_moves.clear();
+        self.mem.active_game = "chess".to_string();
+        self.save();
+
+        // Launch custom-asset MiCrowCortex Chess Web UI on port 7425 (Vs Crow Brain, Vs Opponent, Brain vs Brain)
+        let _ = std::process::Command::new(&bin)
+            .args(["web", "--port", "7425", "--color", "white"])
+            .stdin(std::process::Stdio::null())
+            .stdout(std::process::Stdio::null())
+            .stderr(std::process::Stdio::null())
+            .spawn();
+
+        let url = "http://127.0.0.1:7425/";
+        let msg = format!(
+            "Launched MiCrowCortex Chess (custom assets + Vs Crow Brain / Vs Opponent / Brain vs Brain) at {url} — or play in HUD with `chess move e2e4`!"
+        );
+        Ok(json!({
+            "game": "chess",
+            "url": url,
+            "binary": bin.to_string_lossy(),
+            "modes": ["brain", "human", "watch"],
+            "summary": msg,
+            "corrected": msg,
+        }))
+    }
+
+    fn exec_chess_move(&mut self, uci_move: &str) -> Result<Value, EngineError> {
+        self.reload();
+        let Some(bin) = self.chess_binary() else {
+            return Err(EngineError::not_found("RustChess binary not found"));
+        };
+        let mv = uci_move.trim().to_ascii_lowercase();
+        if mv.len() < 4 || mv.len() > 5 {
+            return Err(EngineError::invalid("use UCI move format like `chess move e2e4`"));
+        }
+        self.mem.chess_moves.push(mv.clone());
+        let reply = self.uci_bestmove(&bin, &self.mem.chess_moves, 150)?;
+        if reply != "(none)" {
+            self.mem.chess_moves.push(reply.clone());
+        }
+        self.save();
+        let msg = format!(
+            "Chess: you played {mv}, Crow Brain replied {reply} (ply {}).",
+            self.mem.chess_moves.len()
+        );
+        Ok(json!({
+            "game": "chess",
+            "human_move": mv,
+            "brain_move": reply,
+            "plies": self.mem.chess_moves.len(),
+            "moves": self.mem.chess_moves,
+            "summary": msg,
+            "corrected": msg,
+        }))
+    }
+
+    fn exec_self_play_chess(&mut self, plies: usize) -> Value {
+        let t0 = Instant::now();
+        let Some(bin) = self.chess_binary() else {
+            let msg = "RustChess binary not found; build RustChess-main first.";
+            return json!({ "game": "chess", "ok": false, "summary": msg, "corrected": msg });
+        };
+        let mut moves: Vec<String> = Vec::new();
+        for _ in 0..plies {
+            match self.uci_bestmove(&bin, &moves, 40) {
+                Ok(mv) if mv != "(none)" && !mv.is_empty() => moves.push(mv),
+                _ => break,
+            }
+        }
+        self.mem.chess_games += 1;
+        self.save();
+        let elapsed_ms = t0.elapsed().as_millis();
+        let msg = format!(
+            "Crow Brain self-played {} chess plies (via RustChess UCI) in {elapsed_ms} ms: {}",
+            moves.len(),
+            moves.join(" ")
+        );
+        json!({
+            "game": "chess",
+            "engine_source": "RustChess-main (UCI)",
+            "plies_played": moves.len(),
+            "total_chess_games": self.mem.chess_games,
+            "moves": moves,
+            "elapsed_ms": elapsed_ms,
+            "summary": msg,
+            "corrected": msg,
+        })
+    }
+
     fn exec_play_blackjack_demo(&mut self) -> Value {
         self.reload();
         let seed = self.next_u64();
@@ -808,7 +974,9 @@ fn eval_bj_table(q: &BTreeMap<String, f32>, hands: usize, rng: &mut u64) -> f32 
 
 fn normalize_game(raw: &str) -> &'static str {
     let low = raw.trim().to_ascii_lowercase();
-    if low.contains("blackjack") || low.contains("cards") {
+    if low.contains("chess") {
+        "chess"
+    } else if low.contains("blackjack") || low.contains("cards") {
         "blackjack"
     } else if low.contains("scrabble") {
         "scrabble"

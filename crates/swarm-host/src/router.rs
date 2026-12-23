@@ -124,6 +124,9 @@ pub fn parse_find_and_open_chain(prompt: &str, engines: &[EngineSpec]) -> Option
             || lower.starts_with("play blackjack")
             || lower.starts_with("play cards")
             || lower.starts_with("play scrabble")
+            || lower.starts_with("play chess")
+            || lower == "open chess"
+            || lower.starts_with("chess move ")
             || lower.starts_with("self play")
             || lower.starts_with("self-play")
             || lower.starts_with("train game")

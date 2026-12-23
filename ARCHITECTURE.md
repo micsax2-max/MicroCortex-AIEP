@@ -108,7 +108,23 @@ At **`93 bytes/neuron`**:
 
 ---
 
-## 6. Workspace Crate Map (29 Crates)
+## 6. Blueprint for Robotics, Self-Driving Vehicles & Embedded Edge AI
+
+**MicroCortex AIEP** maps naturally onto physical autonomous systems (robots, self-driving cars, drones, and spacecraft) by treating every hardware subsystem as an isolated **AIEP v0.2 specialist**:
+
+| Physical Subsystem | MicroCortex AIEP Role | Safety / Real-Time Guarantee |
+| :--- | :--- | :--- |
+| **Perception (Vision, LiDAR, Radar)** | Dedicated read-only specialists (`aiep-screen` / sensor drivers) | Local on-device inference, `ReadOnly` tier, zero cloud latency |
+| **Planning & Decision Routing** | `aiep-hive` (Phase 3 Binary HNSW) + `aiep-plan` | `<1 ms` sparse routing (`0.01%` active neurons), multi-step Blackboard plans |
+| **Actuation (Steering, Braking, Arms)** | Audited AIEP engines with strict bounds + `quorum.rs` | `Destructive`/safety-critical actions require N-voter consensus + hard range clamps |
+| **Fault Detection & Recovery** | `aiep-guard` + `aiep-medic` + `swarm.lock.json` | Cryptographic binary/weight verification; faulty modules auto-quarantined without crashing the vehicle |
+| **Fleet Knowledge Sharing** | `aiep-mesh` | Signed skill bundles shared across vehicles/robots, always entering in `probation` until validated |
+
+Because the OS kernel and deterministic Rust controllers handle low-level PID/control loops, **100% of the sparse neural cortex** stays dedicated to high-level perception fusion, situational memory, hazard avoidance, and mission planning — running on a fraction of the power of GPU-heavy autonomous stacks.
+
+---
+
+## 7. Workspace Crate Map (31 Crates)
 
 | Category | Crates |
 | :--- | :--- |

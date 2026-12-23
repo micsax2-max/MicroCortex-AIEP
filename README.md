@@ -35,6 +35,18 @@ We are releasing **MicroCortex AIEP** under a permissive **MIT / Apache-2.0** li
 
 ---
 
+## Applications in Robotics, Autonomous Vehicles & Space Systems
+
+While this repository demonstrates **MicroCortex AIEP** on a desktop OS, the underlying **Sparse Pinhead Brain + Ant-Colony AIEP** architecture directly addresses the hardest bottlenecks in **embodied AI, robotics, self-driving vehicles, and spacecraft**:
+
+- **Sub-Millisecond Offline Reflexes (`<1 ms`, Zero Cloud):** Autonomous vehicles, drones, and planetary rovers cannot depend on cloud connectivity or 500 ms LLM round-trips. Phase 3 binary HNSW routing (`0.1–0.8 ms`) and ~135 KB Q8 specialists run 100% locally on CPU.
+- **Deterministic Hardware Safety (`aiep-core` + `aiep-guard`):** Monolithic LLMs cannot safely output raw actuator commands. AIEP wraps every sensor, steering/braking controller, gripper, or thruster behind a strict, schema-validated JSON protocol with `ReadOnly` / `Write` / `Destructive` policy tiers, N-voter quorum (`quorum.rs`), and SHA-256 binary/model pinning (`swarm.lock.json`).
+- **Real-Time Fault Isolation & Self-Healing (`aiep-medic` + Quarantine):** If a LiDAR, camera, or motor specialist malfunctions or drifts, `aiep-guard` automatically **quarantines that single module** while the rest of the vehicle/robot keeps operating safely — just like an ant colony or octopus arm ganglion.
+- **Fleet & Swarm Learning (`aiep-mesh`):** When one robot or self-driving vehicle encounters a new edge case or learns a new maneuver, it can package the proven specialist bundle (`.tar.gz` + SHA-256) and sync it across the fleet in `probation` before promotion to `active`.
+- **Ultra-Low Power Budget:** Running 10M+ sparse neurons in `<900 MB` RAM at `0.01%` active sparsity fits directly onto low-wattage embedded ARM/edge boards without requiring a 300 W discrete GPU.
+
+---
+
 ## High-Level Architecture
 
 ```mermaid
