@@ -1,6 +1,6 @@
 # MicroCortex AIEP (`microcortex-aiep`)
 
-> **A local-first, ant-colony-inspired Rust operating system controller and sparse 1M+ neuron "Pinhead Brain" architecture.**
+> **A local-first, ant-colony-inspired Rust operating system controller and sparse 10M+ neuron "Pinhead Brain" architecture.**
 
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue.svg)](./LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-2021-orange.svg)](https://www.rust-lang.org/)
